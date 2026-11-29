@@ -4555,6 +4555,12 @@ const EN_LABELS = {
 
 // Reviewed story/theme summaries only. Operational descriptions are never a fallback.
 const SHOW_SYNOPSES = {
+  "anna-k-williamstown": {
+    "en": "TV journalist Anna Kay is about to break the biggest story of her career when her decision to leave her marriage makes her the story. Suzie Miller reimagines Anna Karenina in a newsroom where Anna’s private choices put her credibility on trial.",
+    "zh": "电视记者安娜·凯即将揭开职业生涯中最重要的新闻，却因决定结束婚姻，自己成了新闻人物。苏茜·米勒将《安娜·卡列尼娜》的故事搬进当代新闻界：当安娜的私生活成为公众话题，她作为记者的公信力也受到质疑。",
+    "sourceUrl": "https://www.wlt.org.au/anna-k",
+    "checkedAt": "2026-11-29"
+  },
   "how-to-succeed": {
     "en": "A window cleaner uses a career guide to work his way up the corporate ladder in this musical satire about office ambition.",
     "zh": "一名擦窗工利用一本职场指南步步晋升。这部讽刺音乐剧以办公室野心与人际关系为题。"

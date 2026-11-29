@@ -12988,3 +12988,116 @@ for(const s of MELBOURNE_SHOWS)if(mtcAccessReview20261126[s.id])Object.assign(s,
 if(!MELBOURNE_VENUES.some(v=>v.id==="mel-fringe-common-rooms"))MELBOURNE_VENUES.push({"id": "mel-fringe-common-rooms", "name": "Fringe Common Rooms", "area": "Carlton", "address": "Trades Hall, corner Lygon and Victoria Streets, Carlton VIC 3053", "url": "https://www.melbournefringe.com.au/common-rooms/upcoming-events", "programme": "https://www.melbournefringe.com.au/common-rooms/upcoming-events", "note": "Year-round performance venue at Trades Hall; check the individual event for its room and access arrangements."});
 MELBOURNE_VENUE_NOTES_ZH["mel-fringe-common-rooms"]="Trades Hall 内全年举办节目的演出空间；具体房间与无障碍安排请查看当场活动。";
 MELBOURNE_SHOWS.push({"id": "tricksy-collins-filming-special-2026", "title": "Tricksy Collins: Assigned Magician at Birth – Filming Special", "genre": "喜剧", "scale": "独立制作", "company": "Tricksy Collins / Nicola Pohl", "venue": "mel-fringe-common-rooms", "space": "Fringe Common Rooms", "start": "2026-11-26", "end": "2026-11-26", "source": "https://www.melbournefringe.com.au/common-rooms/upcoming-events", "booking": "https://events.humanitix.com/tricksy-collins-assigned-magician-at-birth-filming-special", "bookingLabel": "Official tickets", "desc": "Tricksy Collins combines stand-up, sketches, puppetry and magic to explore deception, identity, gender and the masks people wear. This filmed live performance turns stage illusion into a playful examination of being yourself.", "descZh": "Tricksy Collins 将单口喜剧、小品、木偶与魔术结合，探索欺骗、身份、性别，以及人们在生活中戴上的面具。这场现场录制演出借舞台幻术，追问如何成为真实的自己。", "translationPending": false, "image": "https://api.melbournefringe.com.au/media/4mvpezpw/tricksy-collins.png?anchor=center&mode=crop&width=800&height=602&format=png&quality=90", "imageSource": "https://www.melbournefringe.com.au/common-rooms/upcoming-events", "sessions": [["2026-11-26", "19:00", "Programme start", "节目开始"]], "calendarCoverage": "partial", "dateNeedsReview": false, "checkedAt": "2026-11-26", "detailChecked": true, "price": null, "priceText": "Check official ticket prices", "duration": "70-minute main performance; opening act is listed separately", "calendarSource": "https://www.melbournefringe.com.au/common-rooms/upcoming-events", "calendarCheckedAt": "2026-11-26", "bookingNote": "Doors open at 18:45 and the programme starts at 19:00. The venue and organiser give different main-act times; confirm the final running order with the organiser. The listed time is the programme start.", "bookingNoteZh": "18:45 开门，19:00 节目开始。剧院与主办方对主秀起止时间的描述不同，请向主办方确认最终流程；此处列出的是整场节目开始时间。", "evidenceUrls": ["https://www.melbournefringe.com.au/common-rooms/upcoming-events", "https://events.humanitix.com/tricksy-collins-assigned-magician-at-birth-filming-special"]});
+
+MELBOURNE_VENUES.push({
+  "id": "mel-williamstown-little",
+  "name": "Williamstown Little Theatre",
+  "area": "Williamstown",
+  "address": "2–4 Albert Street, Williamstown VIC 3016",
+  "url": "https://www.wlt.org.au/",
+  "programme": "https://www.wlt.org.au/anna-k",
+  "note": "Home of Williamstown Little Theatre."
+});
+MELBOURNE_VENUE_NOTES_ZH["mel-williamstown-little"]="Williamstown Little Theatre 剧团的演出场地。";
+MELBOURNE_SHOWS.push({
+  "id": "anna-k-williamstown",
+  "title": "Anna K",
+  "genre": "话剧",
+  "scale": "社区剧团",
+  "company": "Williamstown Little Theatre",
+  "venue": "mel-williamstown-little",
+  "start": "2027-02-10",
+  "end": "2027-02-27",
+  "source": "https://www.wlt.org.au/anna-k",
+  "booking": "https://www.wlt.org.au/book-tickets",
+  "bookingLabel": "Official ticket information",
+  "desc": "TV journalist Anna Kay is about to break the biggest story of her career when her decision to leave her marriage makes her the story. Suzie Miller reimagines Anna Karenina in a newsroom where Anna’s private choices put her credibility on trial.",
+  "descZh": "电视记者安娜·凯即将揭开职业生涯中最重要的新闻，却因决定结束婚姻，自己成了新闻人物。苏茜·米勒将《安娜·卡列尼娜》的故事搬进当代新闻界：当安娜的私生活成为公众话题，她作为记者的公信力也受到质疑。",
+  "image": "https://static.wixstatic.com/media/d11590_7d32761e8aba4a1ba0b2456978fca54e~mv2.jpg/v1/fill/w_425,h_601,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Anna%20K%20A4.jpg",
+  "imageSource": "https://www.wlt.org.au/anna-k",
+  "sessions": [
+    [
+      "2027-02-10",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-11",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-12",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-13",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-14",
+      "17:00",
+      ""
+    ],
+    [
+      "2027-02-17",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-18",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-19",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-20",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-21",
+      "17:00",
+      ""
+    ],
+    [
+      "2027-02-24",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-25",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-26",
+      "20:00",
+      ""
+    ],
+    [
+      "2027-02-27",
+      "20:00",
+      ""
+    ]
+  ],
+  "calendarCoverage": "published",
+  "calendarSource": "https://vdl.org.au/vdl-play/anna-k/",
+  "calendarCheckedAt": "2026-11-29",
+  "checkedAt": "2026-11-29",
+  "dateNeedsReview": false,
+  "price": 31,
+  "priceText": "A$31 adult / A$29 concession",
+  "detailChecked": true,
+  "evidenceUrls": [
+    "https://www.wlt.org.au/anna-k",
+    "https://vdl.org.au/vdl-play/anna-k/",
+    "https://www.wlt.org.au/book-tickets"
+  ]
+});
