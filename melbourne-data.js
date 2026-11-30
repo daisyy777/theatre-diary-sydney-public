@@ -13101,3 +13101,325 @@ MELBOURNE_SHOWS.push({
     "https://www.wlt.org.au/book-tickets"
   ]
 });
+
+MELBOURNE_SHOWS.push(...[
+  {
+    "id": "joan-must-die-i-never-liked-her-anyway-chapel",
+    "title": "Joan Must Die* (*I Never Liked Her Anyway)",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "JMC Academy",
+    "venue": "mel-chapel",
+    "space": "The Loft",
+    "start": "2026-12-10",
+    "end": "2026-12-12",
+    "source": "https://chapeloffchapel.com.au/show/joan-must-die-i-never-liked-her-anyway/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/171517",
+    "bookingLabel": "Official tickets",
+    "desc": "At fourteen, Joan hears a voice and asks a king for an army. Daniel Evans follows her from a troupe of performers to a battlefield and a courtroom, where everyone has a different use for her story.",
+    "descZh": "十四岁的贞德听到一个声音，向国王请求一支军队。丹尼尔·埃文斯笔下的她从表演团走上战场，又走进法庭。身边的人都想借她的经历讲自己的故事。",
+    "translationPending": false,
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/11/JMD_Website_Wide_SMWimage-scaled.jpg",
+    "imageSource": "https://chapeloffchapel.com.au/show/joan-must-die-i-never-liked-her-anyway/",
+    "sessions": [
+      [
+        "2026-12-10",
+        "19:00",
+        ""
+      ],
+      [
+        "2026-12-11",
+        "19:00",
+        ""
+      ],
+      [
+        "2026-12-12",
+        "14:00",
+        ""
+      ],
+      [
+        "2026-12-12",
+        "19:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "calendarSource": "https://chapeloffchapel.com.au/show/joan-must-die-i-never-liked-her-anyway/",
+    "calendarCheckedAt": "2026-11-30",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-11-30",
+    "price": 49,
+    "priceText": "A$49 standard / A$45 concession",
+    "duration": "120 min incl. interval",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/joan-must-die-i-never-liked-her-anyway/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/171517"
+    ]
+  },
+  {
+    "id": "deep-heat-rivalry-chapel",
+    "title": "Deep-Heat Rivalry",
+    "genre": "音乐剧",
+    "scale": "独立制作",
+    "company": "Trevor Ashley",
+    "venue": "mel-chapel",
+    "space": "The Chapel",
+    "start": "2027-01-21",
+    "end": "2027-02-06",
+    "source": "https://chapeloffchapel.com.au/show/deep-heat-rivalry/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/169882",
+    "bookingLabel": "Official tickets",
+    "desc": "Hockey stars Shane Hollandaise and Ilya Stroganoff have built careers on their rivalry. Keeping up the feud gets harder when they fall for each other in Trevor Ashley’s musical parody.",
+    "descZh": "冰球明星谢恩和伊利亚靠场上的敌对关系成名。两人偏偏爱上了对方，在特雷弗·阿什利的音乐恶搞剧里，他们还得设法把这对宿敌演下去。",
+    "translationPending": false,
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/10/DHR_COC_DHR_Facebook_COC.jpg",
+    "imageSource": "https://chapeloffchapel.com.au/show/deep-heat-rivalry/",
+    "sessions": [
+      [
+        "2027-01-21",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-22",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "16:30",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-24",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-01-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-28",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-29",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-30",
+        "16:30",
+        ""
+      ],
+      [
+        "2027-01-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-31",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-02-02",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-03",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-04",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-06",
+        "16:30",
+        ""
+      ],
+      [
+        "2027-02-06",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "calendarSource": "https://chapeloffchapel.com.au/show/deep-heat-rivalry/",
+    "calendarCheckedAt": "2026-11-30",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-11-30",
+    "price": 59,
+    "priceText": "A$59 / A$69 Fri–Sun",
+    "duration": "150 min incl. interval",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/deep-heat-rivalry/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/169882",
+      "https://www.midsumma.org.au/media/qq4ixnba/8687-midsumma-festival_2027-festival-program_fa_web_spreads.pdf"
+    ],
+    "festival": "Midsumma Festival 2027"
+  },
+  {
+    "id": "welcome-to-burlesque-live-cabaret-show-chapel",
+    "title": "Welcome to Burlesque – Live Cabaret Show",
+    "genre": "歌舞秀",
+    "scale": "独立制作",
+    "company": "Goddess of Pop – A Tribute to CHER",
+    "venue": "mel-chapel",
+    "space": "The Loft",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "source": "https://chapeloffchapel.com.au/show/welcome-to-burlesque-live-cabaret-show/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/171897",
+    "bookingLabel": "Official tickets",
+    "desc": "The performers revisit the soundtrack of the 2010 film Burlesque, pairing live vocals and burlesque choreography with new arrangements and contemporary pop.",
+    "descZh": "演员以现场演唱和滑稽歌舞重访 2010 年电影《滑稽戏》的配乐，用新编曲把电影歌曲与当代流行乐串在一起。",
+    "translationPending": false,
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/11/Welcome-To-Burlesque-Live-Cabaret-Show-1203-x-631.png",
+    "imageSource": "https://chapeloffchapel.com.au/show/welcome-to-burlesque-live-cabaret-show/",
+    "sessions": [
+      [
+        "2027-01-30",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "calendarSource": "https://chapeloffchapel.com.au/show/welcome-to-burlesque-live-cabaret-show/",
+    "calendarCheckedAt": "2026-11-30",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-11-30",
+    "price": 65,
+    "priceText": "A$65 standard / A$60 concession",
+    "duration": "90 min incl. interval",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/welcome-to-burlesque-live-cabaret-show/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/171897",
+      "https://www.midsumma.org.au/media/qq4ixnba/8687-midsumma-festival_2027-festival-program_fa_web_spreads.pdf"
+    ],
+    "festival": "Midsumma Festival 2027"
+  },
+  {
+    "id": "janice-robinson-dreamer-chapel",
+    "title": "Janice Robinson – Dreamer",
+    "genre": "音乐剧场",
+    "scale": "独立制作",
+    "company": "Hot TKT Entertainment",
+    "venue": "mel-chapel",
+    "space": "The Loft",
+    "start": "2026-12-04",
+    "end": "2026-12-05",
+    "source": "https://chapeloffchapel.com.au/show/janice-robinson-dreamer/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/169765",
+    "bookingLabel": "Official tickets",
+    "desc": "Janice Robinson tells the story behind Livin’ Joy’s dance hit Dreamer. In this solo show she retraces her path from church singing to touring and recalls how she rebuilt her career after international success.",
+    "descZh": "珍妮丝·罗宾逊在这场独角演出里讲述舞曲《Dreamer》的来历。她从教堂里最初的歌声讲到巡演岁月，也回望作品走红后自己如何重新出发。",
+    "translationPending": false,
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/09/Dreamer-Facebook.jpg",
+    "imageSource": "https://chapeloffchapel.com.au/show/janice-robinson-dreamer/",
+    "sessions": [
+      [
+        "2026-12-04",
+        "19:30",
+        ""
+      ],
+      [
+        "2026-12-05",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "calendarSource": "https://chapeloffchapel.com.au/show/janice-robinson-dreamer/",
+    "calendarCheckedAt": "2026-11-30",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-11-30",
+    "price": 65,
+    "priceText": "A$65 standard / A$50 concession",
+    "duration": "80 min, no interval",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/janice-robinson-dreamer/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/169765"
+    ]
+  },
+  {
+    "id": "dinoworldlive-round",
+    "title": "Dinosaur World Live",
+    "genre": "亲子剧",
+    "scale": "商业巡演",
+    "company": "Andrew Kay & Associates Pty Ltd",
+    "venue": "mel-round",
+    "space": "The Round – Theatre",
+    "start": "2027-01-05",
+    "end": "2027-01-06",
+    "source": "https://www.theround.com.au/DinoWorldLive",
+    "booking": "https://tickets.theround.com.au/tiny/DinoWorldLive",
+    "bookingLabel": "Official tickets",
+    "desc": "Explorer Miranda guides families through a prehistoric world inhabited by dinosaur puppets. The audience meets creatures ranging from a tiny Microraptor to a Tyrannosaurus rex.",
+    "descZh": "探险家米兰达带领观众进入由恐龙偶构成的史前世界。从小巧的微盗龙到巨大的霸王龙，孩子们可以跟着她认识不同的恐龙。",
+    "translationPending": false,
+    "image": "https://www.theround.com.au/sites/theround/files/styles/metatag_image_default/public/2026-08/dinosaur-world-939x512.jpg?itok=958XDVf-",
+    "imageSource": "https://www.theround.com.au/DinoWorldLive",
+    "sessions": [
+      [
+        "2027-01-05",
+        "15:00",
+        ""
+      ],
+      [
+        "2027-01-05",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-01-06",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-01-06",
+        "12:30",
+        ""
+      ],
+      [
+        "2027-01-06",
+        "15:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "calendarSource": "https://www.theround.com.au/DinoWorldLive",
+    "calendarCheckedAt": "2026-11-30",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-11-30",
+    "price": 69.9,
+    "priceText": "A$69.90 full / A$64.90 group of 4+",
+    "duration": "50 min plus post-show meet and greet",
+    "evidenceUrls": [
+      "https://www.theround.com.au/DinoWorldLive",
+      "https://tickets.theround.com.au/tiny/DinoWorldLive"
+    ]
+  }
+]);

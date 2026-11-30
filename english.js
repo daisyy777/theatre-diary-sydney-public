@@ -4555,6 +4555,36 @@ const EN_LABELS = {
 
 // Reviewed story/theme summaries only. Operational descriptions are never a fallback.
 const SHOW_SYNOPSES = {
+  "joan-must-die-i-never-liked-her-anyway-chapel": {
+    "en": "At fourteen, Joan hears a voice and asks a king for an army. Daniel Evans follows her from a troupe of performers to a battlefield and a courtroom, where everyone has a different use for her story.",
+    "zh": "十四岁的贞德听到一个声音，向国王请求一支军队。丹尼尔·埃文斯笔下的她从表演团走上战场，又走进法庭。身边的人都想借她的经历讲自己的故事。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/joan-must-die-i-never-liked-her-anyway/",
+    "checkedAt": "2026-11-30"
+  },
+  "deep-heat-rivalry-chapel": {
+    "en": "Hockey stars Shane Hollandaise and Ilya Stroganoff have built careers on their rivalry. Keeping up the feud gets harder when they fall for each other in Trevor Ashley’s musical parody.",
+    "zh": "冰球明星谢恩和伊利亚靠场上的敌对关系成名。两人偏偏爱上了对方，在特雷弗·阿什利的音乐恶搞剧里，他们还得设法把这对宿敌演下去。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/deep-heat-rivalry/",
+    "checkedAt": "2026-11-30"
+  },
+  "welcome-to-burlesque-live-cabaret-show-chapel": {
+    "en": "The performers revisit the soundtrack of the 2010 film Burlesque, pairing live vocals and burlesque choreography with new arrangements and contemporary pop.",
+    "zh": "演员以现场演唱和滑稽歌舞重访 2010 年电影《滑稽戏》的配乐，用新编曲把电影歌曲与当代流行乐串在一起。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/welcome-to-burlesque-live-cabaret-show/",
+    "checkedAt": "2026-11-30"
+  },
+  "janice-robinson-dreamer-chapel": {
+    "en": "Janice Robinson tells the story behind Livin’ Joy’s dance hit Dreamer. In this solo show she retraces her path from church singing to touring and recalls how she rebuilt her career after international success.",
+    "zh": "珍妮丝·罗宾逊在这场独角演出里讲述舞曲《Dreamer》的来历。她从教堂里最初的歌声讲到巡演岁月，也回望作品走红后自己如何重新出发。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/janice-robinson-dreamer/",
+    "checkedAt": "2026-11-30"
+  },
+  "dinoworldlive-round": {
+    "en": "Explorer Miranda guides families through a prehistoric world inhabited by dinosaur puppets. The audience meets creatures ranging from a tiny Microraptor to a Tyrannosaurus rex.",
+    "zh": "探险家米兰达带领观众进入由恐龙偶构成的史前世界。从小巧的微盗龙到巨大的霸王龙，孩子们可以跟着她认识不同的恐龙。",
+    "sourceUrl": "https://www.theround.com.au/DinoWorldLive",
+    "checkedAt": "2026-11-30"
+  },
   "anna-k-williamstown": {
     "en": "TV journalist Anna Kay is about to break the biggest story of her career when her decision to leave her marriage makes her the story. Suzie Miller reimagines Anna Karenina in a newsroom where Anna’s private choices put her credibility on trial.",
     "zh": "电视记者安娜·凯即将揭开职业生涯中最重要的新闻，却因决定结束婚姻，自己成了新闻人物。苏茜·米勒将《安娜·卡列尼娜》的故事搬进当代新闻界：当安娜的私生活成为公众话题，她作为记者的公信力也受到质疑。",
