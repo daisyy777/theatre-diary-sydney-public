@@ -13423,3 +13423,47 @@ MELBOURNE_SHOWS.push(...[
     ]
   }
 ]);
+
+MELBOURNE_SHOWS.push({
+  "id": "love-me-please-love-me-common-rooms-2027",
+  "title": "Love Me, Please Love Me or sad space",
+  "genre": "实验戏剧",
+  "scale": "独立制作",
+  "company": "Ebony Muller",
+  "venue": "mel-fringe-common-rooms",
+  "space": "Fringe Common Rooms",
+  "start": "2027-02-23",
+  "end": "2027-02-23",
+  "source": "https://www.melbournefringe.com.au/whats-on/common-room-events/love-me-please-love-me-or-sad-space/",
+  "booking": "https://www.melbournefringe.com.au/whats-on/common-room-events/love-me-please-love-me-or-sad-space/",
+  "bookingLabel": "Official event page",
+  "desc": "Ebony Muller turns Trades Hall into a nightclub for sad songs. Performances, writing and installations invite visitors to dance, linger or share a quiet moment over lost love.",
+  "descZh": "埃博尼·穆勒把 Trades Hall 变成一间只放伤心歌的夜店。观众可以在表演、文字与装置之间穿行，为失去的爱情跳一支舞，也可以在角落安静坐一会儿。",
+  "translationPending": false,
+  "image": "https://d1vlmco8ur52ud.cloudfront.net/11-17-2026-000227-1702.jpg",
+  "imageSource": "https://www.melbournefringe.com.au/whats-on/common-room-events/love-me-please-love-me-or-sad-space/",
+  "sessions": [
+    [
+      "2027-02-23",
+      "18:00",
+      "Art party opens",
+      "艺术派对开始"
+    ]
+  ],
+  "calendarCoverage": "partial",
+  "calendarSource": "https://api.melbournefringe.com.au/api/WhatsOn/Event?Id=25c865d1-8acd-4a0c-a387-d0ebaf01f8c3",
+  "calendarCheckedAt": "2026-12-10",
+  "dateNeedsReview": false,
+  "detailChecked": true,
+  "checkedAt": "2026-12-10",
+  "price": 34,
+  "priceText": "A$34",
+  "duration": "18:00–22:00",
+  "bookingNote": "The organiser lists the opening time. Its booking section currently shows no sessions.",
+  "bookingNoteZh": "主办方已公布活动开始时间，官网购票区暂未列出可订场次。",
+  "evidenceUrls": [
+    "https://www.melbournefringe.com.au/whats-on/common-room-events/love-me-please-love-me-or-sad-space/",
+    "https://api.melbournefringe.com.au/api/WhatsOn/Event?Id=25c865d1-8acd-4a0c-a387-d0ebaf01f8c3",
+    "https://www.melbournefringe.com.au/common-rooms/upcoming-events"
+  ]
+});

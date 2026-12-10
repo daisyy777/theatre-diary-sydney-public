@@ -4555,6 +4555,12 @@ const EN_LABELS = {
 
 // Reviewed story/theme summaries only. Operational descriptions are never a fallback.
 const SHOW_SYNOPSES = {
+  "love-me-please-love-me-common-rooms-2027": {
+    "en": "Ebony Muller turns Trades Hall into a nightclub for sad songs. Performances, writing and installations invite visitors to dance, linger or share a quiet moment over lost love.",
+    "zh": "埃博尼·穆勒把 Trades Hall 变成一间只放伤心歌的夜店。观众可以在表演、文字与装置之间穿行，为失去的爱情跳一支舞，也可以在角落安静坐一会儿。",
+    "sourceUrl": "https://www.melbournefringe.com.au/whats-on/common-room-events/love-me-please-love-me-or-sad-space/",
+    "checkedAt": "2026-12-10"
+  },
   "joan-must-die-i-never-liked-her-anyway-chapel": {
     "en": "At fourteen, Joan hears a voice and asks a king for an army. Daniel Evans follows her from a troupe of performers to a battlefield and a courtroom, where everyone has a different use for her story.",
     "zh": "十四岁的贞德听到一个声音，向国王请求一支军队。丹尼尔·埃文斯笔下的她从表演团走上战场，又走进法庭。身边的人都想借她的经历讲自己的故事。",
@@ -5235,7 +5241,7 @@ EN_SHOWS['mrs-doubtfire-capitol-2027'].bookingLabel = 'Official performances and
 
 // Reviewed official updates, 26 November 2026.
 Object.assign(EN_SHOWS["coconut-children"], {"duration": "Approx. 2 hours 40 minutes, including a 20-minute interval", "schedule": "Explicit public performances from the official page are listed below. School and invitation-only opening performances are excluded. The season now runs to 23 December; check the official page for any further dates."});
-Object.assign(EN_SHOWS["pal-joey-belvoir-2027"], {"schedule": "Seven performances are currently listed by Belvoir, through 7 February 2027. Confirm availability and changes with the organiser."});
+Object.assign(EN_SHOWS["pal-joey-belvoir-2027"], {"schedule": "Belvoir’s box office lists eight performances. The final performance is Sunday 7 February 2027 at 6pm."});
 Object.assign(EN_SHOWS["rapunzel"], {"bookingLabel": "Official tickets", "schedule": "All eight performances explicitly listed by the producer are shown below. Booking is open.", "desc": "A princess trapped in a tower and her chameleon companion meet Flynn, a podcaster investigating its mystery. Their search for her parents becomes a family pantomime filled with reworked songs, jokes and audience participation."});
 Object.assign(EN_SHOWS["hay-fever"], {"bookingLabel": "Official tickets (sold out)", "priceText": "A$33–36 · standard", "priceNote": "The producer lists A$33 for Wednesday/Sunday and A$36 for Friday/Saturday. The official booking page currently says sold out.", "schedule": "The official booking page says sold out. Confirmed individual performances are listed below, including the final performance on 28 November at 8pm. Other dates have not been inferred from the weekly pattern.", "desc": "Each member of the unconventional Bliss family invites a guest for a country weekend. Their visitors become caught in a domestic melodrama of flirtation, mismatched affections and unexpected revelations."});
 Object.assign(SHOW_SYNOPSES, {"rapunzel": {"en": "A princess trapped in a tower and her chameleon companion meet Flynn, a podcaster investigating its mystery. Their search for her parents becomes a family pantomime filled with reworked songs, jokes and audience participation.", "zh": "被困高塔的长发公主与她的变色龙伙伴，遇上了想揭开“空塔”秘密的播客主持人 Flynn。两人试图逃离女巫、找到公主的亲生父母；熟悉的童话在歌曲改编、笑料和观众互动中变成一出家庭哑剧。", "sourceUrl": "https://beams.org.au/", "checkedAt": "2026-11-26"}, "hay-fever": {"en": "Each member of the unconventional Bliss family invites a guest for a country weekend. Their visitors become caught in a domestic melodrama of flirtation, mismatched affections and unexpected revelations.", "zh": "Bliss 一家各自邀请客人到乡间度周末，却把来访者卷进一场情感闹剧。暗中的调情、错配的关系和突如其来的揭露，让宾客在这个毫无顾忌的家庭面前手足无措。", "sourceUrl": "https://www.artstheatrecronulla.com.au/2026season", "checkedAt": "2026-11-26"}});
