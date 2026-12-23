@@ -22,11 +22,11 @@ const MELBOURNE_SHOWS=[
   ['beautiful-noise-mel','A Beautiful Noise','音乐剧','商业巡演','Princess Theatre','mel-princess','2026-08-05','2026-11-07','https://marrinergroup.com.au/shows/a-beautiful-noise','The Neil Diamond musical.'],
   ['sleeping-beauty-mel','The Sleeping Beauty','舞蹈','专业制作','The Australian Ballet','mel-regent','2026-10-09','2026-10-18','https://marrinergroup.com.au/shows/the-australian-ballet-the-sleeping-beauty','The Stuttgart Ballet production presented by The Australian Ballet.'],
   ['la-boheme-mel','La Bohème','歌剧','专业制作','Opera Australia','mel-regent','2026-11-07','2026-11-18','https://marrinergroup.com.au/shows/opera-australia-la-boheme','Puccini’s opera presented by Opera Australia.'],
-  ['mrs-doubtfire-mel','Mrs. Doubtfire – The Musical','音乐剧','商业巡演','Mrs. Doubtfire – The Musical','mel-princess','2026-11-25','2027-02-14','https://marrinergroup.com.au/shows/mrs-doubtfire-the-musical','After his divorce, actor Daniel Hillard finds an unlikely role that lets him see his children again. Disguised as a Scottish nanny, he goes to work in his own family’s home.'],
+  ['mrs-doubtfire-mel','Mrs. Doubtfire – The Musical','音乐剧','商业巡演','Mrs. Doubtfire – The Musical','mel-princess','2026-11-25','2027-02-28','https://marrinergroup.com.au/shows/mrs-doubtfire-the-musical','After his divorce, actor Daniel Hillard finds an unlikely role that lets him see his children again. Disguised as a Scottish nanny, he goes to work in his own family’s home.'],
   ['opera-up-late-mel','Opera Up Late','歌剧','专业制作','Opera Australia','mel-regent','2026-11-15','2026-11-15','https://marrinergroup.com.au/shows/opera-australia-opera-up-late','A late-night opera and musical theatre performance.'],
   ['trumpet-swan-mel','The Trumpet of the Swan','亲子剧','专业制作','Opera Australia','mel-regent','2026-11-20','2026-11-22','https://marrinergroup.com.au/shows/opera-australia-the-trumpet-of-the-swan','Actors and Orchestra Victoria bring E. B. White’s story to the stage.'],
   ['nutcracker-mel','The Nutcracker','舞蹈','专业制作','BIG Live','mel-regent','2026-12-04','2026-12-31','https://marrinergroup.com.au/shows/the-nutcracker','A festive ballet season at the Regent Theatre.'],
-  ['dinosaur-world-mel','Dinosaur World Live','亲子剧','商业巡演','Dinosaur World Live','mel-comedy','2026-12-30','2027-01-03','https://marrinergroup.com.au/shows/dinosaur-world-live','An interactive family theatre experience.'],
+  ['dinosaur-world-mel','Dinosaur World Live','亲子剧','商业巡演','Dinosaur World Live','mel-comedy','2026-12-31','2027-01-03','https://marrinergroup.com.au/shows/dinosaur-world-live','An interactive family theatre experience.'],
   ['dracula-mel','Dracula: Ballet at its Darkest','舞蹈','专业制作',"Her Majesty's Theatre",'mel-her-majestys','2026-10-01','2026-10-25','https://hmt.com.au/dracula-ballet-at-its-darkest/','A dark ballet interpretation of Dracula.'],
   ['koreaboo-mel','Koreaboo','话剧','专业制作','Malthouse Theatre','mel-malthouse','2026-09-24','2026-10-10','https://www.malthousetheatre.com.au/whats-on/season-2026/koreaboo','A contemporary Malthouse Theatre production.'],
   ['all-about-eve-mel','All About Eve','话剧','专业制作','Malthouse Theatre','mel-malthouse','2026-11-20','2026-12-12','https://www.malthousetheatre.com.au/whats-on/season-2026/all-about-eve','A stage adaptation in Malthouse Theatre’s 2026 season.'],
@@ -870,7 +870,7 @@ MELBOURNE_SHOWS.push(...[
     "company": "See You Sunday",
     "venue": "mel-chapel",
     "start": "2026-10-29",
-    "end": "2026-11-21",
+    "end": "2026-11-22",
     "source": "https://chapeloffchapel.com.au/show/american-psycho-a-musical-thriller/",
     "booking": "https://chapel.sales.ticketsearch.com/sales/salesevent/166891",
     "bookingLabel": "Official tickets / show page",
@@ -878,11 +878,11 @@ MELBOURNE_SHOWS.push(...[
     "descZh": "在 1980 年代的曼哈顿，富有的投资银行家 Patrick Bateman 在名牌西装之下隐藏着暴力的另一面。这部黑色喜剧音乐剧追随他在贪婪、特权与道德崩塌中的沉沦。",
     "price": 69.9,
     "calendarCoverage": "partial",
-    "sessions": [["2026-10-29","19:30","Preview"],["2026-10-30","19:30","Preview"],["2026-10-31","19:30",""],["2026-11-01","17:00",""],["2026-11-04","19:30",""],["2026-11-08","17:00",""],["2026-11-11","19:30",""],["2026-11-12","19:30",""],["2026-11-13","19:30",""],["2026-11-14","19:30",""],["2026-11-15","17:00",""],["2026-11-21","14:00",""]],
+    "sessions": [["2026-10-29","19:30","Preview"],["2026-10-30","19:30","Preview"],["2026-10-31","19:30",""],["2026-11-01","17:00",""],["2026-11-04","19:30",""],["2026-11-05","19:30",""],["2026-11-06","19:30",""],["2026-11-07","14:00",""],["2026-11-07","19:30",""],["2026-11-08","17:00",""],["2026-11-11","19:30",""],["2026-11-12","19:30",""],["2026-11-13","19:30",""],["2026-11-14","14:00",""],["2026-11-14","19:30",""],["2026-11-15","17:00",""],["2026-11-17","19:30",""],["2026-11-18","19:30",""],["2026-11-19","19:30",""],["2026-11-20","19:30",""],["2026-11-21","14:00",""],["2026-11-21","19:30",""],["2026-11-22","15:00",""]],
     "dateNeedsReview": false,
-    "checkedAt": "2026-09-28",
+    "checkedAt": "2026-12-23",
     "space": "The Chapel",
-    "calendarCheckedAt": "2026-09-28T13:00:00+10:00",
+    "calendarCheckedAt": "2026-12-23",
     "calendarSource": "https://chapeloffchapel.com.au/show/american-psycho-a-musical-thriller/",
     "bookingNote": "From $69.90 applies to concession, restricted-view or preview tickets; standard tickets are $84.90. Only individually confirmed times are listed here; check the official calendar for all performances.",
     "bookingNoteZh": "$69.90 起适用于优惠票、视线受限席位或预演场；标准票为 $84.90。这里只列出明确核实的场次，全部场次请以官方日历为准。"
@@ -13388,11 +13388,6 @@ MELBOURNE_SHOWS.push(...[
         ""
       ],
       [
-        "2027-01-05",
-        "18:00",
-        ""
-      ],
-      [
         "2027-01-06",
         "10:00",
         ""
@@ -13401,19 +13396,14 @@ MELBOURNE_SHOWS.push(...[
         "2027-01-06",
         "12:30",
         ""
-      ],
-      [
-        "2027-01-06",
-        "15:00",
-        ""
       ]
     ],
     "calendarCoverage": "published",
     "calendarSource": "https://www.theround.com.au/DinoWorldLive",
-    "calendarCheckedAt": "2026-11-30",
+    "calendarCheckedAt": "2026-12-23",
     "dateNeedsReview": false,
     "detailChecked": true,
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-23",
     "price": 69.9,
     "priceText": "A$69.90 full / A$64.90 group of 4+",
     "duration": "50 min plus post-show meet and greet",

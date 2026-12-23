@@ -5266,3 +5266,130 @@ Object.assign(EN_SHOWS["scenes-from-a-friendship-oldfitz"], {"priceText": "A$56�
 
 Object.assign(EN_SHOWS, {"brief-candle-reading-oldfitz": {"title": "Brief Candle by Simon Thomson", "priceText": "See the official box office for prices", "priceNote": "The public programme API does not include a price; no amount was verified in this review.", "duration": "Approx. 88 minutes", "desc": "Struggling actor Matt is stuck between unemployment and bad short films when the role of a lifetime arrives with a Faustian bargain. This play reading explores artistic ambition, fame and moral choice as the prospect of success comes with potentially apocalyptic consequences.", "schedule": "One explicit public performance: 2026-12-11 at 13:00, Sydney local time. This event is a play reading.", "access": "Check with the theatre for access arrangements, age guidance and content advice.", "bookingLabel": "Official performances and tickets", "imageCredit": "Official promotional artwork © Old Fitz Theatre / producer"}, "viola-and-sebastian-reading-oldfitz": {"title": "Viola and Sebastian by Ames May Nunn", "priceText": "See the official box office for prices", "priceNote": "The public programme API does not include a price; no amount was verified in this review.", "duration": "Approx. 90 minutes", "desc": "Before the storm that opens Twelfth Night, twenty-year-old twins Viola and Sebastian watch the sea consume their lighthouse island. They accept a mysterious captain’s offer of passage on a magical ship, only to question his promises of safety in Illyria. This reading with music explores queer coming of age and the climate anxieties inherited by young people.", "schedule": "One explicit public performance: 2026-12-10 at 13:30, Sydney local time. This event is a play reading.", "access": "Check with the theatre for access arrangements, age guidance and content advice.", "bookingLabel": "Official performances and tickets", "imageCredit": "Official promotional artwork © Old Fitz Theatre / producer"}, "scene-dating-oldfitz": {"title": "Scene Dating", "priceText": "See the official box office for prices", "priceNote": "The public programme API does not include a price; no amount was verified in this review.", "duration": "Approx. 80 minutes", "desc": "Writers, directors and actors meet, create and rehearse new short scenes within a single day, then perform them for an audience at the Old Fitz that evening. The result is a varied showcase of original theatre made in just a few hours, revealing creative collaborations as they begin.", "schedule": "One explicit public performance: 2026-12-14 at 19:00, Sydney local time.", "access": "Check with the theatre for access arrangements, age guidance and content advice.", "bookingLabel": "Official performances and tickets", "imageCredit": "Official promotional artwork © Old Fitz Theatre / producer"}});
 Object.assign(SHOW_SYNOPSES, {"comet-boombox-oldfitz": {"en": "Teen influencer Retro and her childhood robot Comet host a popular podcast about human–AI relationships until a concealed betrayal erupts into public scandal. As tensions between people and AI grow, their friendship exposes questions of control, ownership and whether companions can allow each other to change.", "zh": "少女网红 Retro 与从小陪伴她的机器人 Comet 共同主持人机关系播客，一次隐秘的背叛却引爆公开丑闻。在人类与人工智能对立加深时，两位朋友必须面对友谊中的控制与依赖：如果一方决定另一方如何成长，彼此还能平等相处吗？", "sourceUrl": "https://api.system.spektrix.com/oldfitztheatre/api/v3/events", "checkedAt": "2026-11-26"}, "scenes-from-a-friendship-oldfitz": {"en": "Jess and Billy meet in 1987 and quickly become inseparable friends. Over four decades, love, loss, family and changing circumstances test their bond. Jane Upton’s play follows a lasting platonic relationship and the people who witness, shape and preserve different versions of our lives.", "zh": "Jess 与 Billy 在 1987 年相识，很快成为无话不谈的挚友。此后四十年，爱情、失去、家庭与生活变化不断考验两人的关系。Jane Upton 的话剧追随这段长久的非浪漫亲密关系，讲述见证彼此人生的人如何帮助我们记住和重新认识自己。", "sourceUrl": "https://api.system.spektrix.com/oldfitztheatre/api/v3/events", "checkedAt": "2026-11-26"}, "brief-candle-reading-oldfitz": {"en": "Struggling actor Matt is stuck between unemployment and bad short films when the role of a lifetime arrives with a Faustian bargain. This play reading explores artistic ambition, fame and moral choice as the prospect of success comes with potentially apocalyptic consequences.", "zh": "演员 Matt 长期没有像样的工作，只能不断出演糟糕的短片。当一个梦寐以求的角色突然送上门，他也被卷入浮士德式的交易：名望与成功触手可及，代价却可能是末日。这场剧本朗读追问艺术家的野心、命运与道德选择。", "sourceUrl": "https://api.system.spektrix.com/oldfitztheatre/api/v3/events", "checkedAt": "2026-11-26"}, "viola-and-sebastian-reading-oldfitz": {"en": "Before the storm that opens Twelfth Night, twenty-year-old twins Viola and Sebastian watch the sea consume their lighthouse island. They accept a mysterious captain’s offer of passage on a magical ship, only to question his promises of safety in Illyria. This reading with music explores queer coming of age and the climate anxieties inherited by young people.", "zh": "在《第十二夜》开场风暴之前，二十岁的双胞胎 Viola 与 Sebastian 眼看家乡灯塔所在的岛屿被海水吞噬。一位神秘船长提出带他们乘魔法船离开，两人踏上前往 Illyria 的旅程，也开始怀疑这位向导的承诺。带有音乐的剧本朗读，以酷儿成长故事回应年轻人在气候变化下继承的焦虑。", "sourceUrl": "https://api.system.spektrix.com/oldfitztheatre/api/v3/events", "checkedAt": "2026-11-26"}, "scene-dating-oldfitz": {"en": "Writers, directors and actors meet, create and rehearse new short scenes within a single day, then perform them for an audience at the Old Fitz that evening. The result is a varied showcase of original theatre made in just a few hours, revealing creative collaborations as they begin.", "zh": "编剧、导演与演员在一天内相识、合作并排演全新的短剧，当晚就在 Old Fitz 向观众呈现。每个片段都在数小时内成形，组成一场风格各异的原创短剧展示，邀请观众见证创作与合作刚刚发生的时刻。", "sourceUrl": "https://api.system.spektrix.com/oldfitztheatre/api/v3/events", "checkedAt": "2026-11-26"}});
+
+EN_VENUES["wharf1"] = "Sydney Theatre Company’s Wharf 1 Theatre at Walsh Bay.";
+Object.assign(EN_SHOWS, {
+  "emma-oldfitz": {
+    "desc": "Emma Woodhouse builds a matchmaking app and promises love in three weeks. In this adaptation of Jane Austen, the final tester threatens to derail her launch.",
+    "bookingLabel": "Official performances and tickets",
+    "priceText": "A$56–86 · adult",
+    "priceNote": "Previews A$34.50. The theatre lists concessions and dynamic prices.",
+    "duration": "Approx. 120 minutes",
+    "schedule": "These public performances appear in both the theatre calendar and the box office listing. Invitation-only openings are excluded.",
+    "access": "See the production page for content advice and access information."
+  },
+  "come-here-to-die-oldfitz": {
+    "desc": "Anne Boleyn returns with a chance to kill Henry, the man who had her executed. Kala Gare and Sophie Davis imagine what happens when revenge and the desire to heal pull her in different directions.",
+    "bookingLabel": "Official performances and tickets",
+    "priceText": "A$56–86 · adult",
+    "priceNote": "Previews A$34.50. The theatre lists concessions and dynamic prices.",
+    "duration": "Approx. 65 minutes",
+    "schedule": "These public performances appear in both the theatre calendar and the box office listing. Invitation-only openings are excluded.",
+    "access": "See the production page for content advice and access information."
+  },
+  "snakeskin-oldfitz": {
+    "desc": "Sick Boy is exhausted by pain and a healthcare system that has let him down. A stranger called Snakeskin offers him a life without illness, for a price.",
+    "bookingLabel": "Official performances and tickets",
+    "priceText": "A$56–86 · adult",
+    "priceNote": "Previews A$34.50. The theatre lists concessions and dynamic prices.",
+    "duration": "Approx. 65 minutes",
+    "schedule": "These public performances appear in both the theatre calendar and the box office listing. Invitation-only openings are excluded.",
+    "access": "See the production page for content advice and access information."
+  },
+  "hell-is-other-people-oldfitz": {
+    "desc": "On election night a political strategist, a disgraced news anchor and a megachurch preacher find themselves locked together. Van Badham reimagines Sartre’s No Exit for three people used to controlling the story.",
+    "bookingLabel": "Official performances and tickets",
+    "priceText": "A$56–86 · adult",
+    "priceNote": "Previews A$34.50. The theatre lists concessions and dynamic prices.",
+    "duration": "Approx. 75 minutes",
+    "schedule": "These public performances appear in both the theatre calendar and the box office listing. Invitation-only openings are excluded.",
+    "access": "See the production page for content advice and access information."
+  },
+  "the-virgins-oldfitz": {
+    "desc": "Six teenagers have a house to themselves on Friday night. As the drinks and unsolicited advice flow, Miriam Battye’s play follows the distance between wanting to be desired and being ready for intimacy.",
+    "bookingLabel": "Official performances and tickets",
+    "priceText": "A$29.50 · general admission",
+    "priceNote": "Previews A$24.50. Check the booking page for fees.",
+    "duration": "Approx. 85 minutes",
+    "schedule": "These public performances appear in both the theatre calendar and the box office listing. Invitation-only openings are excluded.",
+    "access": "See the production page for content advice and access information."
+  },
+  "a-tryal-of-witches-oldfitz": {
+    "desc": "In England in 1645, villagers turn to Anne Alderman for help with childbirth and illness. The arrival of witchfinder Matthew Hopkins turns those ties of trust into grounds for accusation.",
+    "bookingLabel": "Official performances and tickets",
+    "priceText": "A$56–86 · adult",
+    "priceNote": "Previews A$34.50. The theatre lists concessions and dynamic prices.",
+    "duration": "Approx. 140 minutes",
+    "schedule": "These public performances appear in both the theatre calendar and the box office listing. Invitation-only openings are excluded.",
+    "access": "See the production page for content advice and access information."
+  },
+  "a-loved-woman-wharf": {
+    "desc": "On stage together, performance artist Emma Maye Gibson and her mother Karmyn, a former bodybuilding champion, revisit the fights, separations and stage costumes of their shared past. They ask what a mother passes on to her daughter and what it takes to forgive.",
+    "duration": "Approx. 80 minutes, no interval",
+    "priceText": "A$49.90–69.90 · adult",
+    "priceNote": "Transaction fees apply.",
+    "schedule": "This Wharf 1 listing includes three explicitly dated accessible performances.",
+    "access": "Audio described, relaxed and Auslan interpreted performances are listed.",
+    "bookingLabel": "Official dates and tickets",
+    "dateNote": "Griffin lists both venues together. Wharf 1 runs 8–12 January and PHIVE runs 21–23 January."
+  },
+  "a-loved-woman-phive": {
+    "desc": "On stage together, performance artist Emma Maye Gibson and her mother Karmyn, a former bodybuilding champion, revisit the fights, separations and stage costumes of their shared past. They ask what a mother passes on to her daughter and what it takes to forgive.",
+    "duration": "Approx. 80 minutes, no interval",
+    "priceText": "From A$53 · non-member",
+    "priceNote": "Transaction fees apply.",
+    "schedule": "This is the Parramatta PHIVE engagement. Griffin lists Thursday to Saturday at 7pm. Confirm the selected date with Riverside.",
+    "access": "Wheelchair accessible, with assistive hearing and Companion Card accepted.",
+    "bookingLabel": "Official dates and tickets"
+  }
+});
+Object.assign(SHOW_SYNOPSES, {
+  "emma-oldfitz": {
+    "en": "Emma Woodhouse builds a matchmaking app and promises love in three weeks. In this adaptation of Jane Austen, the final tester threatens to derail her launch.",
+    "zh": "艾玛·伍德豪斯开发了一款配对软件，承诺三周内找到真爱。在这部改编自简·奥斯汀小说的喜剧里，最后一名测试者却让她的上线计划陷入混乱。",
+    "checkedAt": "2026-12-23",
+    "sourceUrl": "https://oldfitztheatre.com.au/whats-on/e-m-m-a/"
+  },
+  "come-here-to-die-oldfitz": {
+    "en": "Anne Boleyn returns with a chance to kill Henry, the man who had her executed. Kala Gare and Sophie Davis imagine what happens when revenge and the desire to heal pull her in different directions.",
+    "zh": "安妮·博林重返人世，有机会向下令处死自己的亨利复仇。卡拉·加尔与索菲·戴维斯笔下的安妮必须面对一个问题：杀死加害者，能否终结暴力？",
+    "checkedAt": "2026-12-23",
+    "sourceUrl": "https://oldfitztheatre.com.au/whats-on/come-here-to-die/"
+  },
+  "snakeskin-oldfitz": {
+    "en": "Sick Boy is exhausted by pain and a healthcare system that has let him down. A stranger called Snakeskin offers him a life without illness, for a price.",
+    "zh": "Sick Boy 饱受病痛折磨，也对医疗体系失去了信心。名叫 Snakeskin 的陌生人提出让他从此告别疾病，但这场交易自有代价。",
+    "checkedAt": "2026-12-23",
+    "sourceUrl": "https://oldfitztheatre.com.au/whats-on/snakeskin/"
+  },
+  "hell-is-other-people-oldfitz": {
+    "en": "On election night a political strategist, a disgraced news anchor and a megachurch preacher find themselves locked together. Van Badham reimagines Sartre’s No Exit for three people used to controlling the story.",
+    "zh": "选举之夜，一名政治顾问、一名声名狼藉的新闻主播和一名牧师被关在同一间屋子里。范·巴德姆改写萨特的《禁闭》，让三个惯于左右舆论的人直面彼此。",
+    "checkedAt": "2026-12-23",
+    "sourceUrl": "https://oldfitztheatre.com.au/whats-on/hell-is-other-people/"
+  },
+  "the-virgins-oldfitz": {
+    "en": "Six teenagers have a house to themselves on Friday night. As the drinks and unsolicited advice flow, Miriam Battye’s play follows the distance between wanting to be desired and being ready for intimacy.",
+    "zh": "周五晚上，六个青少年独占一栋房子。随着酒意渐浓、关于性的建议满天飞，米里亚姆·巴蒂的剧本追问：渴望被喜欢，与准备好面对亲密关系之间，还隔着多远？",
+    "checkedAt": "2026-12-23",
+    "sourceUrl": "https://oldfitztheatre.com.au/whats-on/the-virgins/"
+  },
+  "a-tryal-of-witches-oldfitz": {
+    "en": "In England in 1645, villagers turn to Anne Alderman for help with childbirth and illness. The arrival of witchfinder Matthew Hopkins turns those ties of trust into grounds for accusation.",
+    "zh": "1645 年的英格兰，村民遇到疾病或分娩难题便向安妮·奥尔德曼求助。猎巫人马修·霍普金斯到来后，这些原本出于信任的往来竟成了指控她的理由。",
+    "checkedAt": "2026-12-23",
+    "sourceUrl": "https://oldfitztheatre.com.au/whats-on/a-tryal-of-witches/"
+  },
+  "a-loved-woman-wharf": {
+    "en": "On stage together, performance artist Emma Maye Gibson and her mother Karmyn, a former bodybuilding champion, revisit the fights, separations and stage costumes of their shared past. They ask what a mother passes on to her daughter and what it takes to forgive.",
+    "zh": "表演艺术家艾玛·梅·吉布森与曾获健美冠军的母亲卡明同台，翻出两代人共同经历的争吵、离别和演出服。母亲把什么传给了女儿？两人又能怎样原谅彼此？",
+    "sourceUrl": "https://griffintheatre.com.au/whats-on/a-loved-woman/",
+    "checkedAt": "2026-12-23"
+  },
+  "a-loved-woman-phive": {
+    "en": "On stage together, performance artist Emma Maye Gibson and her mother Karmyn, a former bodybuilding champion, revisit the fights, separations and stage costumes of their shared past. They ask what a mother passes on to her daughter and what it takes to forgive.",
+    "zh": "表演艺术家艾玛·梅·吉布森与曾获健美冠军的母亲卡明同台，翻出两代人共同经历的争吵、离别和演出服。母亲把什么传给了女儿？两人又能怎样原谅彼此？",
+    "sourceUrl": "https://griffintheatre.com.au/whats-on/a-loved-woman/",
+    "checkedAt": "2026-12-23"
+  }
+});

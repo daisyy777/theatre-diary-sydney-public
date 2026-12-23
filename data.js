@@ -23220,3 +23220,691 @@ SHOWS.push({"id": "hayes-carols-by-cabaret-2026", "title": "Carols by Cabaret 20
 
 // Old Fitz public API and official show pages reviewed 26 November 2026.
 SHOWS.push({"id": "brief-candle-reading-oldfitz", "title": "Brief Candle by Simon Thomson", "venue": "oldfitz", "genre": "话剧", "scale": "独立制作", "company": "", "start": "2026-12-11", "end": "2026-12-11", "price": null, "priceText": "票价以官方售票页为准", "priceNote": "公开节目 API 未提供票价；本次未核实具体金额。", "duration": "约 88 分钟", "desc": "演员 Matt 长期没有像样的工作，只能不断出演糟糕的短片。当一个梦寐以求的角色突然送上门，他也被卷入浮士德式的交易：名望与成功触手可及，代价却可能是末日。这场剧本朗读追问艺术家的野心、命运与道德选择。", "source": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=6601", "booking": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=6601", "bookingLabel": "查看官方场次与购票", "sessions": [["2026-12-11", "13:00", ""]], "sessionsComplete": true, "schedule": "官方公开票务列出单场：2026-12-11 13:00（悉尼当地时间）。本场为剧本朗读。", "access": "无障碍、适龄与内容提示请向剧院确认。", "verifiedAt": "2026-11-26", "image": "https://system.spektrix.com/oldfitztheatre/files/19d59900-cc36-44aa-b08f-47d1ecbeffc4.jpg", "imageCredit": "官方宣传图 © Old Fitz Theatre / 制作方", "evidenceUrls": ["https://api.system.spektrix.com/oldfitztheatre/api/v3/events", "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=6601"]},{"id": "viola-and-sebastian-reading-oldfitz", "title": "Viola and Sebastian by Ames May Nunn", "venue": "oldfitz", "genre": "话剧", "scale": "独立制作", "company": "", "start": "2026-12-10", "end": "2026-12-10", "price": null, "priceText": "票价以官方售票页为准", "priceNote": "公开节目 API 未提供票价；本次未核实具体金额。", "duration": "约 90 分钟", "desc": "在《第十二夜》开场风暴之前，二十岁的双胞胎 Viola 与 Sebastian 眼看家乡灯塔所在的岛屿被海水吞噬。一位神秘船长提出带他们乘魔法船离开，两人踏上前往 Illyria 的旅程，也开始怀疑这位向导的承诺。带有音乐的剧本朗读，以酷儿成长故事回应年轻人在气候变化下继承的焦虑。", "source": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7201", "booking": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7201", "bookingLabel": "查看官方场次与购票", "sessions": [["2026-12-10", "13:30", ""]], "sessionsComplete": true, "schedule": "官方公开票务列出单场：2026-12-10 13:30（悉尼当地时间）。本场为剧本朗读。", "access": "无障碍、适龄与内容提示请向剧院确认。", "verifiedAt": "2026-11-26", "image": "https://system.spektrix.com/oldfitztheatre/files/328a06dd-5282-44a0-99b2-0dd1a02cae59.jpg", "imageCredit": "官方宣传图 © Old Fitz Theatre / 制作方", "evidenceUrls": ["https://api.system.spektrix.com/oldfitztheatre/api/v3/events", "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7201"]},{"id": "scene-dating-oldfitz", "title": "Scene Dating", "venue": "oldfitz", "genre": "话剧", "scale": "独立制作", "company": "", "start": "2026-12-14", "end": "2026-12-14", "price": null, "priceText": "票价以官方售票页为准", "priceNote": "公开节目 API 未提供票价；本次未核实具体金额。", "duration": "约 80 分钟", "desc": "编剧、导演与演员在一天内相识、合作并排演全新的短剧，当晚就在 Old Fitz 向观众呈现。每个片段都在数小时内成形，组成一场风格各异的原创短剧展示，邀请观众见证创作与合作刚刚发生的时刻。", "source": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=6801", "booking": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=6801", "bookingLabel": "查看官方场次与购票", "sessions": [["2026-12-14", "19:00", ""]], "sessionsComplete": true, "schedule": "官方公开票务列出单场：2026-12-14 19:00（悉尼当地时间）。", "access": "无障碍、适龄与内容提示请向剧院确认。", "verifiedAt": "2026-11-26", "image": "https://system.spektrix.com/oldfitztheatre/files/5bed6fc1-d02b-4228-99d4-6d6769509dfe.jpg", "imageCredit": "官方宣传图 © Old Fitz Theatre / 制作方", "evidenceUrls": ["https://api.system.spektrix.com/oldfitztheatre/api/v3/events", "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=6801"]});
+
+VENUES.push({
+  "id": "wharf1",
+  "name": "Wharf 1 Theatre",
+  "area": "Walsh Bay",
+  "region": "市区与东区",
+  "address": "Wharf 4/5, Hickson Road, Walsh Bay NSW 2000",
+  "url": "https://www.sydneytheatre.com.au/whats-on/2027/productions/a-loved-woman",
+  "programme": "https://www.sydneytheatre.com.au/whats-on",
+  "note": "悉尼剧团在 Walsh Bay 的 Wharf 1 剧场。"
+});
+SHOWS.push({
+  "id": "emma-oldfitz",
+  "title": "E.M.M.A.",
+  "venue": "oldfitz",
+  "genre": "话剧",
+  "scale": "独立制作",
+  "company": "Wicked Wit Productions & The Artist Experiment",
+  "start": "2027-01-22",
+  "end": "2027-02-13",
+  "price": 56,
+  "priceText": "A$56–86 · 成人票",
+  "priceNote": "预演票 A$34.50；优惠票及动态票价以剧院售票页为准。",
+  "duration": "约 120 分钟",
+  "desc": "艾玛·伍德豪斯开发了一款配对软件，承诺三周内找到真爱。在这部改编自简·奥斯汀小说的喜剧里，最后一名测试者却让她的上线计划陷入混乱。",
+  "source": "https://oldfitztheatre.com.au/whats-on/e-m-m-a/",
+  "booking": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7601",
+  "bookingLabel": "官方场次与购票",
+  "sessions": [
+    [
+      "2027-01-22",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-01-26",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-01-27",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-01-28",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-01-29",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-01-30",
+      "14:00",
+      ""
+    ],
+    [
+      "2027-01-30",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-01-31",
+      "17:00",
+      ""
+    ],
+    [
+      "2027-02-02",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-02-03",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-02-04",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-02-05",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-02-06",
+      "14:00",
+      ""
+    ],
+    [
+      "2027-02-06",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-02-07",
+      "17:00",
+      ""
+    ],
+    [
+      "2027-02-09",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-02-10",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-02-11",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-02-12",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-02-13",
+      "14:00",
+      ""
+    ],
+    [
+      "2027-02-13",
+      "19:00",
+      ""
+    ]
+  ],
+  "sessionsComplete": false,
+  "schedule": "列出剧院日历与公开售票记录共同确认的场次。受邀开幕场不对外列售。",
+  "access": "适龄、内容提示及无障碍安排请查看剧院节目页。",
+  "verifiedAt": "2026-12-23",
+  "evidenceUrls": [
+    "https://oldfitztheatre.com.au/whats-on/e-m-m-a/",
+    "https://oldfitztheatre.com.au/whats-on/",
+    "https://api.system.spektrix.com/oldfitztheatre/api/v3/events"
+  ]
+},
+{
+  "id": "come-here-to-die-oldfitz",
+  "title": "Come Here To Die",
+  "venue": "oldfitz",
+  "genre": "话剧",
+  "scale": "独立制作",
+  "company": "",
+  "start": "2027-02-19",
+  "end": "2027-03-05",
+  "price": 56,
+  "priceText": "A$56–86 · 成人票",
+  "priceNote": "预演票 A$34.50；优惠票及动态票价以剧院售票页为准。",
+  "duration": "约 65 分钟",
+  "desc": "安妮·博林重返人世，有机会向下令处死自己的亨利复仇。卡拉·加尔与索菲·戴维斯笔下的安妮必须面对一个问题：杀死加害者，能否终结暴力？",
+  "source": "https://oldfitztheatre.com.au/whats-on/come-here-to-die/",
+  "booking": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=8401",
+  "bookingLabel": "官方场次与购票",
+  "sessions": [
+    [
+      "2027-02-19",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-02-20",
+      "14:00",
+      ""
+    ],
+    [
+      "2027-02-20",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-02-23",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-02-24",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-02-25",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-02-26",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-02-27",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-02-28",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-03-02",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-03-03",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-03-04",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-03-05",
+      "18:45",
+      ""
+    ]
+  ],
+  "sessionsComplete": false,
+  "schedule": "列出剧院日历与公开售票记录共同确认的场次。受邀开幕场不对外列售。",
+  "access": "适龄、内容提示及无障碍安排请查看剧院节目页。",
+  "verifiedAt": "2026-12-23",
+  "evidenceUrls": [
+    "https://oldfitztheatre.com.au/whats-on/come-here-to-die/",
+    "https://oldfitztheatre.com.au/whats-on/",
+    "https://api.system.spektrix.com/oldfitztheatre/api/v3/events"
+  ]
+},
+{
+  "id": "snakeskin-oldfitz",
+  "title": "Snakeskin",
+  "venue": "oldfitz",
+  "genre": "话剧",
+  "scale": "独立制作",
+  "company": "Senseless Productions",
+  "start": "2027-02-19",
+  "end": "2027-03-05",
+  "price": 56,
+  "priceText": "A$56–86 · 成人票",
+  "priceNote": "预演票 A$34.50；优惠票及动态票价以剧院售票页为准。",
+  "duration": "约 65 分钟",
+  "desc": "Sick Boy 饱受病痛折磨，也对医疗体系失去了信心。名叫 Snakeskin 的陌生人提出让他从此告别疾病，但这场交易自有代价。",
+  "source": "https://oldfitztheatre.com.au/whats-on/snakeskin/",
+  "booking": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7801",
+  "bookingLabel": "官方场次与购票",
+  "sessions": [
+    [
+      "2027-02-19",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-02-20",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-02-23",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-02-24",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-02-25",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-02-26",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-02-27",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-02-28",
+      "14:00",
+      ""
+    ],
+    [
+      "2027-02-28",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-03-02",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-03-03",
+      "20:30",
+      ""
+    ],
+    [
+      "2027-03-04",
+      "18:45",
+      ""
+    ],
+    [
+      "2027-03-05",
+      "20:30",
+      ""
+    ]
+  ],
+  "sessionsComplete": false,
+  "schedule": "列出剧院日历与公开售票记录共同确认的场次。受邀开幕场不对外列售。",
+  "access": "适龄、内容提示及无障碍安排请查看剧院节目页。",
+  "verifiedAt": "2026-12-23",
+  "evidenceUrls": [
+    "https://oldfitztheatre.com.au/whats-on/snakeskin/",
+    "https://oldfitztheatre.com.au/whats-on/",
+    "https://api.system.spektrix.com/oldfitztheatre/api/v3/events"
+  ]
+},
+{
+  "id": "hell-is-other-people-oldfitz",
+  "title": "Hell Is Other People",
+  "venue": "oldfitz",
+  "genre": "话剧",
+  "scale": "独立制作",
+  "company": "New Ghosts Theatre Company",
+  "start": "2027-03-12",
+  "end": "2027-03-27",
+  "price": 56,
+  "priceText": "A$56–86 · 成人票",
+  "priceNote": "预演票 A$34.50；优惠票及动态票价以剧院售票页为准。",
+  "duration": "约 75 分钟",
+  "desc": "选举之夜，一名政治顾问、一名声名狼藉的新闻主播和一名牧师被关在同一间屋子里。范·巴德姆改写萨特的《禁闭》，让三个惯于左右舆论的人直面彼此。",
+  "source": "https://oldfitztheatre.com.au/whats-on/hell-is-other-people/",
+  "booking": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=8001",
+  "bookingLabel": "官方场次与购票",
+  "sessions": [
+    [
+      "2027-03-12",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-13",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-16",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-17",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-18",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-19",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-20",
+      "14:00",
+      ""
+    ],
+    [
+      "2027-03-20",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-21",
+      "17:00",
+      ""
+    ],
+    [
+      "2027-03-23",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-24",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-25",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-26",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-27",
+      "14:00",
+      ""
+    ],
+    [
+      "2027-03-27",
+      "19:00",
+      ""
+    ]
+  ],
+  "sessionsComplete": false,
+  "schedule": "列出剧院日历与公开售票记录共同确认的场次。受邀开幕场不对外列售。",
+  "access": "适龄、内容提示及无障碍安排请查看剧院节目页。",
+  "verifiedAt": "2026-12-23",
+  "evidenceUrls": [
+    "https://oldfitztheatre.com.au/whats-on/hell-is-other-people/",
+    "https://oldfitztheatre.com.au/whats-on/",
+    "https://api.system.spektrix.com/oldfitztheatre/api/v3/events"
+  ]
+},
+{
+  "id": "the-virgins-oldfitz",
+  "title": "The Virgins",
+  "venue": "oldfitz",
+  "genre": "话剧",
+  "scale": "独立制作",
+  "company": "Sharehouse Productions",
+  "start": "2027-03-16",
+  "end": "2027-03-26",
+  "price": 29.5,
+  "priceText": "A$29.50 · 普通票",
+  "priceNote": "预演票 A$24.50，手续费以结账页为准。",
+  "duration": "约 85 分钟",
+  "desc": "周五晚上，六个青少年独占一栋房子。随着酒意渐浓、关于性的建议满天飞，米里亚姆·巴蒂的剧本追问：渴望被喜欢，与准备好面对亲密关系之间，还隔着多远？",
+  "source": "https://oldfitztheatre.com.au/whats-on/the-virgins/",
+  "booking": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=8201",
+  "bookingLabel": "官方场次与购票",
+  "sessions": [
+    [
+      "2027-03-16",
+      "21:00",
+      ""
+    ],
+    [
+      "2027-03-18",
+      "21:00",
+      ""
+    ],
+    [
+      "2027-03-19",
+      "21:00",
+      ""
+    ],
+    [
+      "2027-03-20",
+      "21:00",
+      ""
+    ],
+    [
+      "2027-03-21",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-03-23",
+      "21:00",
+      ""
+    ],
+    [
+      "2027-03-24",
+      "21:00",
+      ""
+    ],
+    [
+      "2027-03-25",
+      "21:00",
+      ""
+    ],
+    [
+      "2027-03-26",
+      "21:00",
+      ""
+    ]
+  ],
+  "sessionsComplete": false,
+  "schedule": "列出剧院日历与公开售票记录共同确认的场次。受邀开幕场不对外列售。",
+  "access": "适龄、内容提示及无障碍安排请查看剧院节目页。",
+  "verifiedAt": "2026-12-23",
+  "evidenceUrls": [
+    "https://oldfitztheatre.com.au/whats-on/the-virgins/",
+    "https://oldfitztheatre.com.au/whats-on/",
+    "https://api.system.spektrix.com/oldfitztheatre/api/v3/events"
+  ]
+},
+{
+  "id": "a-tryal-of-witches-oldfitz",
+  "title": "A Tryal Of Witches",
+  "venue": "oldfitz",
+  "genre": "话剧",
+  "scale": "独立制作",
+  "company": "Secret House",
+  "start": "2027-04-02",
+  "end": "2027-04-17",
+  "price": 56,
+  "priceText": "A$56–86 · 成人票",
+  "priceNote": "预演票 A$34.50；优惠票及动态票价以剧院售票页为准。",
+  "duration": "约 140 分钟",
+  "desc": "1645 年的英格兰，村民遇到疾病或分娩难题便向安妮·奥尔德曼求助。猎巫人马修·霍普金斯到来后，这些原本出于信任的往来竟成了指控她的理由。",
+  "source": "https://oldfitztheatre.com.au/whats-on/a-tryal-of-witches/",
+  "booking": "https://purchase.oldfitztheatre.com.au/EventAvailability?EventId=7802",
+  "bookingLabel": "官方场次与购票",
+  "sessions": [
+    [
+      "2027-04-02",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-03",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-06",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-07",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-08",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-09",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-10",
+      "14:00",
+      ""
+    ],
+    [
+      "2027-04-10",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-11",
+      "17:00",
+      ""
+    ],
+    [
+      "2027-04-13",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-14",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-15",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-16",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-17",
+      "14:00",
+      ""
+    ],
+    [
+      "2027-04-17",
+      "19:30",
+      ""
+    ]
+  ],
+  "sessionsComplete": false,
+  "schedule": "列出剧院日历与公开售票记录共同确认的场次。受邀开幕场不对外列售。",
+  "access": "适龄、内容提示及无障碍安排请查看剧院节目页。",
+  "verifiedAt": "2026-12-23",
+  "evidenceUrls": [
+    "https://oldfitztheatre.com.au/whats-on/a-tryal-of-witches/",
+    "https://oldfitztheatre.com.au/whats-on/",
+    "https://api.system.spektrix.com/oldfitztheatre/api/v3/events"
+  ]
+},
+{
+  "id": "a-loved-woman-wharf",
+  "title": "A Loved Woman",
+  "venue": "wharf1",
+  "genre": "话剧",
+  "scale": "专业制作",
+  "company": "Performing Lines / Griffin Theatre Company",
+  "festival": "Sydney Festival",
+  "start": "2027-01-08",
+  "end": "2027-01-12",
+  "price": 49.9,
+  "priceText": "A$49.90–69.90 · 成人票",
+  "priceNote": "购票手续费另计。",
+  "duration": "约 80 分钟，无中场",
+  "desc": "表演艺术家艾玛·梅·吉布森与曾获健美冠军的母亲卡明同台，翻出两代人共同经历的争吵、离别和演出服。母亲把什么传给了女儿？两人又能怎样原谅彼此？",
+  "source": "https://griffintheatre.com.au/whats-on/a-loved-woman/",
+  "booking": "https://www.sydneytheatre.com.au/whats-on/2027/productions/a-loved-woman",
+  "bookingLabel": "查看场次与购票",
+  "sessions": [
+    [
+      "2027-01-09",
+      "13:00",
+      "Audio described"
+    ],
+    [
+      "2027-01-10",
+      "14:00",
+      "Relaxed performance"
+    ],
+    [
+      "2027-01-12",
+      "19:00",
+      "Auslan interpreted"
+    ]
+  ],
+  "sessionsComplete": false,
+  "schedule": "此条为 Wharf 1 演期，收录三场明确列出的无障碍演出。",
+  "access": "提供口述影像、宽松场和澳洲手语场。",
+  "verifiedAt": "2026-12-23",
+  "evidenceUrls": [
+    "https://griffintheatre.com.au/whats-on/a-loved-woman/",
+    "https://www.sydneytheatre.com.au/whats-on/2027/productions/a-loved-woman"
+  ],
+  "dateNote": "Griffin 的总演期涵盖两地；Wharf 1 为 1 月 8–12 日，PHIVE 为 21–23 日。"
+},
+{
+  "id": "a-loved-woman-phive",
+  "title": "A Loved Woman",
+  "venue": "phive",
+  "genre": "话剧",
+  "scale": "专业制作",
+  "company": "Performing Lines / Griffin Theatre Company",
+  "festival": "Sydney Festival",
+  "start": "2027-01-21",
+  "end": "2027-01-23",
+  "price": 53,
+  "priceText": "A$53 起 · 非会员票价",
+  "priceNote": "购票手续费另计。",
+  "duration": "约 80 分钟，无中场",
+  "desc": "表演艺术家艾玛·梅·吉布森与曾获健美冠军的母亲卡明同台，翻出两代人共同经历的争吵、离别和演出服。母亲把什么传给了女儿？两人又能怎样原谅彼此？",
+  "source": "https://riversideparramatta.com.au/whats-on/a-loved-woman/",
+  "booking": "https://riversideparramatta.com.au/whats-on/a-loved-woman/",
+  "bookingLabel": "查看场次与购票",
+  "sessions": [],
+  "sessionsComplete": false,
+  "schedule": "此条为帕拉马塔 PHIVE 演期。制作方公布周四至周六 19:00，购票时请核对所选日期。",
+  "access": "可使用轮椅席和辅助听力设备；接受 Companion Card。",
+  "verifiedAt": "2026-12-23",
+  "evidenceUrls": [
+    "https://griffintheatre.com.au/whats-on/a-loved-woman/",
+    "https://riversideparramatta.com.au/whats-on/a-loved-woman/"
+  ]
+});
