@@ -1,9 +1,11 @@
-// Private Site map prototype: reuse reviewed catalogue and preserve public navigation.
-const theatreMapStates={sydney:{q:'',period:'all',genre:'all',activeOnly:true,selected:null,center:null,zoom:null,area:null},melbourne:{q:'',period:'all',genre:'all',activeOnly:true,selected:null,center:null,zoom:null,area:null}};
+// The static site and protected Worker share the reviewed venue map.
+const theatreMapStates = Object.fromEntries(citySlugs.map(city => [city, {
+ q:'', period:'all', genre:'all', activeOnly:true, selected:null, center:null, zoom:null, area:null
+}]));
 let theatreMap=null,theatreClusters=null,theatreMarkers=new Map(),mapFromDetail=null,mapSearchTimer=null;
-const mapPath=(kind='map',id='')=>`#/${browseCity==='melbourne'?'melbourne/':''}${kind}${id?'/'+id:''}`;
+const mapPath = (kind='map', id='') => browsePath(kind, id);
 const mapState=()=>theatreMapStates[browseCity];
-const mapPoint=v=>VENUE_MAP_COORDINATES[browseCity]?.[v.id];
+const mapPoint=v=>(currentCity().coordinates || VENUE_MAP_COORDINATES[browseCity])?.[v.id];
 function mapShows(venueId){
  const f=mapState(),today=browseToday();
  return browseShows().filter(s=>s.venue===venueId&&!s.dateNeedsReview&&!['cancelled','withdrawn'].includes(s.status)&&s.end>=today&&(f.genre==='all'||s.genre===f.genre)&&(f.period!=='current'||s.start<=today)&&(f.period!=='next30'||s.start<=addDays(today,30))).sort((a,b)=>(a.start<=today?0:1)-(b.start<=today?0:1)||a.start.localeCompare(b.start)||a.title.localeCompare(b.title));
@@ -84,7 +86,7 @@ function mapLayoutLabels(){
  for(const marker of markers){const el=marker.getTooltip()?.getElement();if(!el)continue;el.style.visibility='';const r=el.getBoundingClientRect();if(!r.width||!r.height)continue;const overlap=used.some(b=>r.left<b.right+4&&r.right>b.left-4&&r.top<b.bottom+4&&r.bottom>b.top-4);if(overlap)el.style.visibility='hidden';else used.push(r);}
 }
 function mapReset(){const f=mapState();Object.assign(f,{q:'',period:'all',genre:'all',activeOnly:true,area:null,selected:null});$('#map-q').value='';$('#map-period').value='all';$('#map-genre').value='all';$('#map-active-only').checked=true;mapList();mapDetail();mapUpdateMarkers();mapFitCity();}
-function mapFitCity(){const pts=mapVenues().map(mapPoint).filter(Boolean);if(theatreMap&&pts.length)theatreMap.fitBounds(pts.map(p=>[p.lat,p.lng]),{padding:[42,42],maxZoom:13});}
+function mapFitCity(){const pts=mapVenues().map(mapPoint).filter(Boolean);if(theatreMap&&pts.length)theatreMap.fitBounds(pts.map(p=>[p.lat,p.lng]),{padding:[42,42],maxZoom:13,animate:false});}
 function mapFiltersChanged(){const f=mapState();if(f.selected&&!mapVenues(true).some(v=>v.id===f.selected))f.selected=null;mapList();mapDetail();mapUpdateMarkers();}
 function theatreMapPage(){
  const f=mapState();document.body.classList.add('map-page');
@@ -100,27 +102,30 @@ function theatreMapPage(){
  $('#map-search-area').onclick=()=>{if(!theatreMap)return;const b=theatreMap.getBounds();f.area={north:b.getNorth(),south:b.getSouth(),east:b.getEast(),west:b.getWest()};if(f.selected&&!mapVenues(true).some(v=>v.id===f.selected))f.selected=null;mapList();mapDetail();$('#map-search-area').hidden=true;};
  mapList();mapDetail();
  if(!window.L||!L.markerClusterGroup){$('#map-error').hidden=false;$('#map-error').textContent=T('The map could not load. You can still browse venues in the list.','地图暂时无法加载，仍可从列表查看剧院与演出。');return;}
- const center=f.center||(browseCity==='melbourne'?[-37.817,144.971]:[-33.874,151.208]);
+ const center=f.center||currentCity().center;
  theatreMap=L.map('theatre-map',{zoomControl:false,scrollWheelZoom:true,minZoom:5,maxZoom:19}).setView(center,f.zoom||13);
  L.control.zoom({position:'bottomright'}).addTo(theatreMap);
  const tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'}).addTo(theatreMap);
  let tileFailures=0;tiles.on('tileerror',()=>{if(++tileFailures>=3){$('#map-error').hidden=false;$('#map-error').textContent=T('The base map is unavailable. Venue pins and listings are still usable.','底图暂时无法加载，剧院标记与列表仍可使用。');}});tiles.on('tileload',()=>{tileFailures=0;$('#map-error').hidden=true;});
  theatreClusters=L.markerClusterGroup({maxClusterRadius:42,showCoverageOnHover:false,spiderfyOnMaxZoom:true,animate:!window.matchMedia('(prefers-reduced-motion: reduce)').matches,iconCreateFunction:c=>L.divIcon({html:`<span class="theatre-map-cluster"><span aria-hidden="true">${c.getChildCount()}</span><span class="sr-only">${T(`${c.getChildCount()} nearby venue locations`,`${c.getChildCount()} 个附近剧院位置`)}</span></span>`,className:'theatre-cluster-wrap',iconSize:[42,42]})}).addTo(theatreMap);
  mapUpdateMarkers();
+ const size=theatreMap.getSize();
+ const viewportChanged = f.size && (size.x!==f.size.x || size.y!==f.size.y);
+ if(currentCity().coordinates && (!f.center || (viewportChanged && !f.selected))) mapFitCity();
+ f.size=size;
  theatreClusters.on('animationend spiderfied unspiderfied',mapLayoutLabels);
  theatreMap.on('zoomend resize',()=>window.requestAnimationFrame(mapLayoutLabels));
  theatreMap.on('click',mapDeselect);
  theatreMap.on('moveend',()=>{const c=theatreMap.getCenter();f.center=[c.lat,c.lng];f.zoom=theatreMap.getZoom();$('#map-search-area').hidden=false;window.requestAnimationFrame(mapLayoutLabels);});
- document.title=T(`Theatre Map · ${browseCity==='melbourne'?'Melbourne':'Sydney'} · Theatre Diary`,`地图找剧 · ${browseCity==='melbourne'?'墨尔本':'悉尼'} · Theatre Diary`);
+ document.title=T(`Theatre Map · ${cityLabel()} · Theatre Diary`,`地图找剧 · ${cityLabel()} · Theatre Diary`);
 }
 const mapOriginalRoute=route;
 route=function(){
  if(theatreMap||document.body.classList.contains('map-page'))mapDispose();
- const parts=(location.hash||'#/').split('?')[0].replace(/^#\/?/,'').split('/'),city=parts[0]==='melbourne'?'melbourne':'sydney',kind=parts[city==='melbourne'?1:0]||'';
- if(kind==='map'){browseCity=city;discoveryChrome();theatreMapPage();currentBrowseHash=location.hash;window.scrollTo(0,0);}
+ const parts=(location.hash||'#/').split('?')[0].replace(/^#\/?/,'').split('/');
+ const {city,kind}=cityRoute(parts);
+ if(kind==='map'){stopPerformanceRefresh();browseCity=city;discoveryChrome();theatreMapPage();currentBrowseHash=location.hash;window.scrollTo(0,0);}
  else {mapOriginalRoute();if(mapFromDetail&&mapFromDetail.city===city&&['show','venue'].includes(kind)){const back=$('.breadcrumb');if(back){back.href=mapFromDetail.hash;back.textContent=T('← Back to map','← 返回地图');}}else mapFromDetail=null;}
  mapChrome();
 };
-const mapOriginalCityChange=$('#city-picker').onchange;
-$('#city-picker').onchange=e=>{if(location.hash.endsWith('/map')){try{localStorage.setItem('theatre-city',e.target.value);}catch{}location.hash=e.target.value==='melbourne'?'#/melbourne/map':'#/map';}else mapOriginalCityChange(e);};
 route();
