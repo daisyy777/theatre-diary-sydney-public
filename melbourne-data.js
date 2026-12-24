@@ -13457,3 +13457,161 @@ MELBOURNE_SHOWS.push({
     "https://www.melbournefringe.com.au/common-rooms/upcoming-events"
   ]
 });
+
+MELBOURNE_SHOWS.push(...[
+  {
+    "id": "from-grindr-to-blindr-chapel",
+    "title": "From GRINDR to BLINDR",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Karan Nagrani",
+    "venue": "mel-chapel",
+    "space": "The Loft",
+    "start": "2027-04-16",
+    "end": "2027-04-16",
+    "source": "https://chapeloffchapel.com.au/show/from-grindr-to-blindr/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/173822",
+    "bookingLabel": "Official tickets",
+    "desc": "Comedian Karan Nagrani draws on his dating disasters and heartbreak to tell the story of finding his place as a blind man. The solo show mixes stand-up with personal stories.",
+    "descZh": "单口喜剧演员卡兰·纳格拉尼把约会时的糗事和失恋经历搬上舞台。他从盲人的生活经验出发，讲自己怎样寻找亲密关系与归属感。",
+    "translationPending": false,
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/12/From-GRINDR-to-BLINDR-Facebook-scaled.jpeg",
+    "imageSource": "https://chapeloffchapel.com.au/show/from-grindr-to-blindr/",
+    "sessions": [
+      [
+        "2027-04-16",
+        "20:00",
+        "Auslan interpreted",
+        "澳大利亚手语传译"
+      ]
+    ],
+    "calendarCoverage": "published",
+    "calendarSource": "https://chapeloffchapel.com.au/show/from-grindr-to-blindr/",
+    "calendarCheckedAt": "2026-12-24",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-24",
+    "price": 30,
+    "priceText": "A$30 standard / A$26 groups of 6+ / A$25 concession",
+    "duration": "60 min, no interval",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/from-grindr-to-blindr/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/173822"
+    ]
+  },
+  {
+    "id": "jonny-woo-suburbia-chapel",
+    "title": "Jonny Woo Suburbia",
+    "genre": "歌舞秀",
+    "scale": "独立制作",
+    "company": "Hot TKT Entertainment",
+    "venue": "mel-chapel",
+    "space": "The Loft",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "source": "https://chapeloffchapel.com.au/show/jonny-woo-suburbia/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/171948",
+    "bookingLabel": "Official tickets",
+    "desc": "Jonny Woo looks back on growing up in Kent, discovering club culture in the 1990s and finding queer community in London. Drag, cabaret and spoken word turn his memories into a solo stage memoir.",
+    "descZh": "乔尼·吴从英格兰肯特郡的童年，讲到九十年代初识夜店，再到伦敦找到自己的酷儿社群。他用变装、歌舞和口述表演，把这些记忆编成一部独角舞台回忆录。",
+    "translationPending": false,
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/11/Jonny-Woo-1203-x-631.png",
+    "imageSource": "https://chapeloffchapel.com.au/show/jonny-woo-suburbia/",
+    "sessions": [
+      [
+        "2027-02-05",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-06",
+        "19:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "calendarSource": "https://chapeloffchapel.com.au/show/jonny-woo-suburbia/",
+    "calendarCheckedAt": "2026-12-24",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-24",
+    "price": 65,
+    "priceText": "A$65 standard / A$55 concession",
+    "duration": "70 min, no interval",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/jonny-woo-suburbia/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/171948",
+      "https://www.midsumma.org.au/whats-on/events/jonny-woo-suburbia/"
+    ],
+    "festival": "Midsumma Festival 2027"
+  },
+  {
+    "id": "the-trojan-war-chapel",
+    "title": "The Trojan War",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "Nicholas Clark Management / A Slightly Isolated Dog",
+    "venue": "mel-chapel",
+    "space": "The Loft",
+    "start": "2027-05-12",
+    "end": "2027-05-15",
+    "source": "https://chapeloffchapel.com.au/show/the-trojan-war-2/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/170426",
+    "bookingLabel": "Official tickets",
+    "desc": "A prophecy says that Paris will destroy Troy. A Slightly Isolated Dog, an ensemble from New Zealand, retells the family’s attempt to avert disaster as an interactive comedy with pop songs.",
+    "descZh": "预言说，帕里斯将给特洛伊带来灭顶之灾。家人为了阻止预言成真所做的决定，却把这座城推向战争。新西兰剧团 A Slightly Isolated Dog 用流行歌曲和观众互动，把这段神话演成喜剧。",
+    "translationPending": false,
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2024/01/Trojan-War-Landscape.jpg",
+    "imageSource": "https://chapeloffchapel.com.au/show/the-trojan-war-2/",
+    "sessions": [
+      [
+        "2027-05-12",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-05-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-13",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-05-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "calendarSource": "https://chapeloffchapel.com.au/show/the-trojan-war-2/",
+    "calendarCheckedAt": "2026-12-24",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-24",
+    "price": 40,
+    "priceText": "A$40 standard / A$30 concession",
+    "duration": "65 min, no interval",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/the-trojan-war-2/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/170426"
+    ]
+  }
+]);

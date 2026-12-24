@@ -189,8 +189,8 @@ const EN_SHOWS = {
   "a-beautiful-noise": {
     "priceText": "See the official listing for prices",
     "priceNote": "The Ticketmaster API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A Beautiful Noise plays at Sydney Lyric from 2026-11-14 to 2027-02-14; the official ticketing page lists 106 performances. This entry is aggregated from the official Ticketmaster listing and has no published synopsis yet.",
+    "duration": "Approx. 2 hours 30 minutes, including a 20-minute interval",
+    "desc": "Neil Diamond helped create this musical about his journey from Brooklyn to the concert stage. Songs from his own catalogue trace the turning points in his career.",
     "schedule": "106 published performances from 2026-11-14 to 2027-02-14. See the calendar below for dates and times; this is not a guaranteed season total.",
     "access": "Accessible seating, latecomer and venue notices: check the official Ticketmaster listing.",
     "imageCredit": "Official promotional artwork © Sydney Lyric"
@@ -4700,10 +4700,10 @@ const SHOW_SYNOPSES = {
     "checkedAt": "2026-09-26"
   },
   "a-beautiful-noise": {
-    "en": "Neil Diamond’s journey from a Brooklyn childhood to musical stardom unfolds through the songs that shaped his life and career.",
-    "zh": "通过贯穿人生与事业的歌曲，讲述 Neil Diamond 从布鲁克林少年成长为音乐巨星的经历。",
-    "sourceUrl": "https://marrinergroup.com.au/shows/a-beautiful-noise",
-    "checkedAt": "2026-09-26"
+    "en": "Neil Diamond helped create this musical about his journey from Brooklyn to the concert stage. Songs from his own catalogue trace the turning points in his career.",
+    "zh": "尼尔·戴蒙德参与创作了这部音乐剧。剧中用他不同时期的歌曲，串起他从布鲁克林少年走上大型演唱会舞台的经历。",
+    "sourceUrl": "https://www.sydneylyric.com.au/a-beautiful-noise-the-neil-diamond-musical",
+    "checkedAt": "2026-12-24"
   },
   "mrs-doubtfire-mel": {
     "en": "After his divorce, actor Daniel Hillard finds an unlikely role that lets him see his children again. Disguised as a Scottish nanny, he goes to work in his own family’s home.",
@@ -5338,7 +5338,7 @@ Object.assign(EN_SHOWS, {
     "duration": "Approx. 80 minutes, no interval",
     "priceText": "From A$53 · non-member",
     "priceNote": "Transaction fees apply.",
-    "schedule": "This is the Parramatta PHIVE engagement. Griffin lists Thursday to Saturday at 7pm. Confirm the selected date with Riverside.",
+    "schedule": "At PHIVE in Parramatta, performances begin at 7pm on 21 and 22 January and 2pm on 23 January.",
     "access": "Wheelchair accessible, with assistive hearing and Companion Card accepted.",
     "bookingLabel": "Official dates and tickets"
   }
@@ -5391,5 +5391,26 @@ Object.assign(SHOW_SYNOPSES, {
     "zh": "表演艺术家艾玛·梅·吉布森与曾获健美冠军的母亲卡明同台，翻出两代人共同经历的争吵、离别和演出服。母亲把什么传给了女儿？两人又能怎样原谅彼此？",
     "sourceUrl": "https://griffintheatre.com.au/whats-on/a-loved-woman/",
     "checkedAt": "2026-12-23"
+  }
+});
+
+Object.assign(SHOW_SYNOPSES, {
+  "from-grindr-to-blindr-chapel": {
+    "en": "Comedian Karan Nagrani draws on his dating disasters and heartbreak to tell the story of finding his place as a blind man. The solo show mixes stand-up with personal stories.",
+    "zh": "单口喜剧演员卡兰·纳格拉尼把约会时的糗事和失恋经历搬上舞台。他从盲人的生活经验出发，讲自己怎样寻找亲密关系与归属感。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/from-grindr-to-blindr/",
+    "checkedAt": "2026-12-24"
+  },
+  "jonny-woo-suburbia-chapel": {
+    "en": "Jonny Woo looks back on growing up in Kent, discovering club culture in the 1990s and finding queer community in London. Drag, cabaret and spoken word turn his memories into a solo stage memoir.",
+    "zh": "乔尼·吴从英格兰肯特郡的童年，讲到九十年代初识夜店，再到伦敦找到自己的酷儿社群。他用变装、歌舞和口述表演，把这些记忆编成一部独角舞台回忆录。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/jonny-woo-suburbia/",
+    "checkedAt": "2026-12-24"
+  },
+  "the-trojan-war-chapel": {
+    "en": "A prophecy says that Paris will destroy Troy. A Slightly Isolated Dog, an ensemble from New Zealand, retells the family’s attempt to avert disaster as an interactive comedy with pop songs.",
+    "zh": "预言说，帕里斯将给特洛伊带来灭顶之灾。家人为了阻止预言成真所做的决定，却把这座城推向战争。新西兰剧团 A Slightly Isolated Dog 用流行歌曲和观众互动，把这段神话演成喜剧。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/the-trojan-war-2/",
+    "checkedAt": "2026-12-24"
   }
 });

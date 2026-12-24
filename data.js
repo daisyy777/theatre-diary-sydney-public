@@ -2740,10 +2740,10 @@ const SHOWS = [
     "price": null,
     "priceText": "票价见官方售票页",
     "priceNote": "Ticketmaster 接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "A Beautiful Noise 在Sydney Lyric上演，演期 2026-11-14 至 2027-02-14，官方售票页已公布 106 场。本条目由 Ticketmaster 官方售票页汇总，暂无官方剧情简介。",
+    "duration": "约 2 小时 30 分钟，含 20 分钟中场",
+    "desc": "尼尔·戴蒙德参与创作了这部音乐剧。剧中用他不同时期的歌曲，串起他从布鲁克林少年走上大型演唱会舞台的经历。",
     "source": "https://www.ticketmaster.com.au/a-beautiful-noise-pyrmont-14-11-2026/event/130064BD999046C8",
-    "booking": "https://www.ticketmaster.com.au/a-beautiful-noise-pyrmont-14-11-2026/event/130064BD999046C8",
+    "booking": "https://www.sydneylyric.com.au/a-beautiful-noise-the-neil-diamond-musical",
     "bookingLabel": "官方场次与购票",
     "sessions": [
       [
@@ -3280,9 +3280,13 @@ const SHOWS = [
     "sessionsComplete": false,
     "schedule": "已公布 106 场（2026-11-14 至 2027-02-14）。具体日期与时间见下方日历；不保证为全季总数。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-24",
     "image": "https://foundation-prod.imgix.net/shows/headers/abn265-syd-foundation-website-refresh-3296x1854-fa-1.jpg",
-    "imageCredit": "官方宣传图 © Sydney Lyric"
+    "imageCredit": "官方宣传图 © Sydney Lyric",
+    "evidenceUrls": [
+      "https://www.sydneylyric.com.au/a-beautiful-noise-the-neil-diamond-musical",
+      "https://www.ticketmaster.com.au/a-beautiful-noise-pyrmont-14-11-2026/event/130064BD999046C8"
+    ]
   },
   {
     "id": "the-nutcracker",
@@ -23898,13 +23902,30 @@ SHOWS.push({
   "source": "https://riversideparramatta.com.au/whats-on/a-loved-woman/",
   "booking": "https://riversideparramatta.com.au/whats-on/a-loved-woman/",
   "bookingLabel": "查看场次与购票",
-  "sessions": [],
+  "sessions": [
+    [
+      "2027-01-21",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-01-22",
+      "19:00",
+      ""
+    ],
+    [
+      "2027-01-23",
+      "14:00",
+      ""
+    ]
+  ],
   "sessionsComplete": false,
-  "schedule": "此条为帕拉马塔 PHIVE 演期。制作方公布周四至周六 19:00，购票时请核对所选日期。",
+  "schedule": "帕拉马塔 PHIVE 的三场演出：1 月 21 日、22 日晚 7 点，23 日下午 2 点。",
   "access": "可使用轮椅席和辅助听力设备；接受 Companion Card。",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-24",
   "evidenceUrls": [
     "https://griffintheatre.com.au/whats-on/a-loved-woman/",
     "https://riversideparramatta.com.au/whats-on/a-loved-woman/"
-  ]
+  ],
+  "calendarCoverage": "published"
 });
