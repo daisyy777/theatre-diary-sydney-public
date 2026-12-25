@@ -792,6 +792,50 @@ const VENUES = [
   }
 ];
 const SHOWS = [
+  {
+    "id": "shawshank",
+    "title": "The Shawshank Redemption",
+    "aliases": [
+      "肖申克的救赎",
+      "肖申克的救贖"
+    ],
+    "genre": "话剧",
+    "scale": "商业巡演",
+    "venue": "royal",
+    "company": "Impresario Productions",
+    "start": "2027-01-02",
+    "end": "2027-01-31",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "2 小时 10 分钟，含 20 分钟中场",
+    "desc": "安迪含冤入狱，在肖申克结识了狱友瑞德。监狱长企图利用他的才干，安迪则悄悄酝酿着一项计划。欧文·奥尼尔和戴夫·约翰斯将斯蒂芬·金的中篇小说改编成舞台剧。",
+    "source": "https://theatreroyalsydney.com/shows/the-shawshank-redemption/",
+    "booking": "https://ticket.theatreroyalsydney.com/en/buyingflow/tickets/220/",
+    "bookingLabel": "剧院官方购票",
+    "access": "含成人内容、粗俗语言、烟雾、香烟、枪械描绘及局部裸露。",
+    "image": "https://theatreroyalsydney.com/wp-content/uploads/2026/07/The-Shawshank-Redemption-in-Sydney-2027.jpg",
+    "imageCredit": "官方宣传图 © Theatre Royal Sydney",
+    "imageSource": "https://theatreroyalsydney.com/shows/the-shawshank-redemption/",
+    "evidenceUrls": [
+      "https://www.shawshanklive.com.au/",
+      "https://theatreroyalsydney.com/shows/the-shawshank-redemption/"
+    ],
+    "sessions": [
+      [
+        "2027-01-13",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-01-28",
+        "13:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-25",
+    "sessionsComplete": false,
+    "schedule": "只列出官方单独注明日期和时间的演出，完整排期请查售票页。"
+  },
 {
   "id": "spamalot-coliseum",
   "title": "Monty Python’s Spamalot",
@@ -1654,7 +1698,7 @@ const SHOWS = [
     "genre": "话剧",
     "scale": "商业巡演",
     "venue": "royal",
-    "company": "See official production credits",
+    "company": "Hugh Bonneville & Lisa McCune · Directed by Christopher Luscombe",
     "start": "2027-02-06",
     "end": "2027-03-14",
     "source": "https://theatreroyalsydney.com/shows/private-lives/",
@@ -1664,13 +1708,20 @@ const SHOWS = [
     "priceText": "票价见官方",
     "duration": "约 2 小时 10 分钟，含 20 分钟中场",
     "access": "内容提示及无障碍安排请查官方页面。",
-    "schedule": "演期已核实；逐场日历尚未录入。",
-    "sessions": [],
+    "schedule": "只列出官方单独注明日期和时间的演出，完整排期请查售票页。",
+    "sessions": [
+      [
+        "2027-03-06",
+        "14:00",
+        ""
+      ]
+    ],
     "sessionsComplete": false,
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-25",
     "evidenceUrls": [
       "https://theatreroyalsydney.com/shows/private-lives/",
-      "https://privatelivesplay.com.au/tickets/sydney/"
+      "https://privatelivesplay.com.au/tickets/sydney/",
+      "https://privatelivesplay.com.au/"
     ],
     "desc": "一对离婚夫妻与各自的新伴侣度蜜月时重逢，旧日感情再度引发混乱。",
     "dateNote": "剧院列出 2 月 6 日至 3 月 14 日；制作方悉尼页面补核年份为 2027。",
@@ -3294,16 +3345,16 @@ const SHOWS = [
     "genre": "舞蹈",
     "scale": "商业巡演",
     "venue": "capitol",
-    "company": "",
+    "company": "BIG Live",
     "start": "2026-12-04",
-    "end": "2026-12-23",
+    "end": "2027-01-03",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "Ticketmaster 接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "The Nutcracker 在Capitol Theatre上演，演期 2026-12-04 至 2026-12-23，官方售票页已公布 21 场。本条目由 Ticketmaster 官方售票页汇总，暂无官方剧情简介。",
-    "source": "https://www.ticketmaster.com.au/the-nutcracker-haymarket-04-12-2026/event/1300650B88CD17BC",
-    "booking": "https://www.ticketmaster.com.au/the-nutcracker-haymarket-04-12-2026/event/1300650B88CD17BC",
+    "priceNote": "票价及费用请查剧院售票页。",
+    "duration": "2 小时 25 分钟，含 25 分钟中场",
+    "desc": "圣诞夜，胡桃夹子带着小女孩走进糖果王国。BIG Live 的悉尼版芭蕾由管弦乐团现场伴奏。",
+    "source": "https://www.capitoltheatre.com.au/the-nutcracker",
+    "booking": "https://www.capitoltheatre.com.au/the-nutcracker",
     "bookingLabel": "官方场次与购票",
     "sessions": [
       [
@@ -3410,14 +3461,74 @@ const SHOWS = [
         "2026-12-23",
         "18:30",
         ""
+      ],
+      [
+        "2026-12-24",
+        "13:00",
+        ""
+      ],
+      [
+        "2026-12-28",
+        "14:00",
+        ""
+      ],
+      [
+        "2026-12-28",
+        "19:00",
+        ""
+      ],
+      [
+        "2026-12-29",
+        "14:00",
+        ""
+      ],
+      [
+        "2026-12-29",
+        "19:00",
+        ""
+      ],
+      [
+        "2026-12-30",
+        "14:00",
+        ""
+      ],
+      [
+        "2026-12-30",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-01-02",
+        "14:30",
+        ""
+      ],
+      [
+        "2027-01-02",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-01-03",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-01-03",
+        "18:00",
+        ""
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 21 场（2026-12-04 至 2026-12-23）。具体日期与时间见下方日历；不保证为全季总数。",
-    "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "schedule": "已核实 32 场，含加演场次。请向剧院确认余票。",
+    "access": "含频闪灯光、烟雾、道具枪及枪声。",
+    "verifiedAt": "2026-12-25",
     "image": "https://foundation-prod.imgix.net/shows/headers/capitol-nutcracker-thumbnail.png",
-    "imageCredit": "官方宣传图 © Capitol Theatre"
+    "imageCredit": "官方宣传图 © Capitol Theatre",
+    "dateNote": "剧院确认加演至 2027 年 1 月 3 日。",
+    "evidenceUrls": [
+      "https://www.ticketmaster.com.au/the-nutcracker-haymarket-04-12-2026/event/1300650B88CD17BC",
+      "https://www.capitoltheatre.com.au/the-nutcracker"
+    ]
   },
   {
     "id": "moulin-rouge-the-musical",
@@ -19437,30 +19548,36 @@ const SHOWS = [
     "imageCredit": "官方宣传图 © Sydney Fringe Festival"
   },
   {
-  "id": "mack-the-knife",
-  "title": "Mack the Knife",
-  "genre": "音乐剧",
-  "scale": "专业制作",
-  "venue": "foundry",
-  "company": "",
-  "start": "2027-10-05",
-  "end": "2027-11-07",
-  "price": null,
-  "priceText": "票价见官方售票页",
-  "priceNote": "售票接口未返回票价，未作估算。",
-  "duration": "",
-  "desc": "以《乞丐歌剧》和《三分钱歌剧》人物为基础的沉浸式音乐剧：观众走进 Peachums 的酒吧与地下世界，卷入 Polly、Macheath 和政客 Tiger Brown 之间的权力交易、爱情与背叛。",
-  "source": "https://hayestheatre.com.au/event/mack-the-knife-foundry/",
-  "booking": "https://www.ticketmaster.com.au/artist/843025",
-  "bookingLabel": "官方场次与购票",
-  "sessions": [],
-  "sessionsComplete": false,
-  "schedule": "2027 年 10 月 5 日至 11 月 7 日，官方已提供购票入口；逐场安排以官方售票为准。",
-  "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-  "verifiedAt": "2026-11-26",
-  "image": "http://hayestheatre.com.au/wp-content/uploads/2026/09/Screenshot-2026-09-09-at-2.18.47-pm-725x1024.png",
-  "imageCredit": "官方宣传图 © Hayes Theatre Co"
-},
+    "id": "mack-the-knife",
+    "title": "Mack the Knife",
+    "genre": "音乐剧",
+    "scale": "专业制作",
+    "venue": "foundry",
+    "company": "Hayes Theatre Co",
+    "start": "2027-10-05",
+    "end": "2027-11-07",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "priceNote": "售票接口未返回票价，未作估算。",
+    "duration": "",
+    "desc": "以《乞丐歌剧》和《三分钱歌剧》人物为基础的沉浸式音乐剧：观众走进 Peachums 的酒吧与地下世界，卷入 Polly、Macheath 和政客 Tiger Brown 之间的权力交易、爱情与背叛。",
+    "source": "https://hayestheatre.com.au/event/mack-the-knife-foundry/",
+    "booking": "https://www.ticketmaster.com.au/artist/843025",
+    "bookingLabel": "官方场次与购票",
+    "sessions": [
+      [
+        "2027-10-05",
+        "18:30",
+        ""
+      ]
+    ],
+    "sessionsComplete": false,
+    "schedule": "只列出官方单独注明日期和时间的演出，完整排期请查售票页。",
+    "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
+    "verifiedAt": "2026-12-25",
+    "image": "http://hayestheatre.com.au/wp-content/uploads/2026/09/Screenshot-2026-09-09-at-2.18.47-pm-725x1024.png",
+    "imageCredit": "官方宣传图 © Hayes Theatre Co"
+  },
   {
     "id": "a-funny-thing-happened-on-the-way-to-the-forum",
     "title": "A Funny Thing Happened on the Way to the Forum",
@@ -19521,22 +19638,28 @@ const SHOWS = [
     "genre": "音乐剧",
     "scale": "专业制作",
     "venue": "hayes",
-    "company": "",
+    "company": "Operantics, Lyric Arts & Hayes Theatre Co",
     "start": "2027-08-13",
     "end": "2027-09-04",
     "price": null,
     "priceText": "票价见官方售票页",
     "priceNote": "售票接口未返回票价，未作估算。",
     "duration": "约 140 分钟",
-    "desc": "Così fan tutte 在Hayes Theatre上演，演期 2027-08-13 至 2027-09-04（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "一场鲁莽的赌局打乱了两对恋人的生活。乔装与误认接连发生，莫扎特的喜歌剧把四个人的爱情都推上了试验台。",
     "source": "https://hayestheatre.com.au/event/cosi-fan-tutte/",
     "booking": "https://hayestheatre.com.au/event/cosi-fan-tutte/",
     "bookingLabel": "查看官方演出公告",
-    "sessions": [],
+    "sessions": [
+      [
+        "2027-08-15",
+        "14:00",
+        ""
+      ]
+    ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-08-13 至 2027-09-04，但尚未开票（2027-05-05 起公开发售）。逐场日历待开票后补充。",
+    "schedule": "单场票将于 2027 年 5 月开售。只列出官方单独注明日期和时间的演出，完整排期请查售票页。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-25",
     "status": "announced",
     "onSaleFrom": "2027-05-05",
     "image": "http://hayestheatre.com.au/wp-content/uploads/2026/09/13.png",
@@ -19575,22 +19698,43 @@ const SHOWS = [
     "genre": "音乐剧",
     "scale": "专业制作",
     "venue": "hayes",
-    "company": "",
+    "company": "Curveball Creative, Strange Duck Productions & Hayes Theatre Co",
     "start": "2027-05-22",
     "end": "2027-06-20",
     "price": null,
     "priceText": "票价见官方售票页",
     "priceNote": "售票接口未返回票价，未作估算。",
     "duration": "",
-    "desc": "Swept Away 在Hayes Theatre上演，演期 2027-05-22 至 2027-06-20（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "1888 年，一艘捕鲸船沉没。两兄弟、船长和大副挤在一条救生艇上，面对生存和忠诚的艰难抉择。音乐剧采用艾维特兄弟的歌曲。",
     "source": "https://hayestheatre.com.au/event/swept-away/",
     "booking": "https://hayestheatre.com.au/event/swept-away/",
     "bookingLabel": "查看官方演出公告",
-    "sessions": [],
+    "sessions": [
+      [
+        "2027-05-23",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-05-23",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-05-30",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-06-20",
+        "13:00",
+        ""
+      ]
+    ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-05-22 至 2027-06-20，但尚未开票（2027-01-20 起公开发售）。逐场日历待开票后补充。",
+    "schedule": "单场票将于 2027 年 1 月开售。只列出官方单独注明日期和时间的演出，完整排期请查售票页。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-25",
     "status": "announced",
     "onSaleFrom": "2027-01-20",
     "image": "http://hayestheatre.com.au/wp-content/uploads/2026/09/15-1.png",
@@ -19629,22 +19773,38 @@ const SHOWS = [
     "genre": "音乐剧",
     "scale": "专业制作",
     "venue": "hayes",
-    "company": "",
+    "company": "Curveball Creative & Hayes Theatre Co",
     "start": "2027-09-14",
     "end": "2027-10-17",
     "price": null,
     "priceText": "票价见官方售票页",
     "priceNote": "售票接口未返回票价，未作估算。",
     "duration": "约 135 分钟",
-    "desc": "Be More Chill 在Hayes Theatre上演，演期 2027-09-14 至 2027-10-17（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "杰里米吞下一枚据说能教他融入同学圈的超级电脑芯片。在它的指挥下，他离受欢迎越来越近，却开始怀疑自己究竟想成为什么样的人。",
     "source": "https://hayestheatre.com.au/event/be-more-chill/",
     "booking": "https://hayestheatre.com.au/event/be-more-chill/",
     "bookingLabel": "查看官方演出公告",
-    "sessions": [],
+    "sessions": [
+      [
+        "2027-09-16",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-09-20",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-17",
+        "13:00",
+        ""
+      ]
+    ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-09-14 至 2027-10-17，但尚未开票（2027-03-10 起公开发售）。逐场日历待开票后补充。",
+    "schedule": "单场票将于 2027 年 3 月开售。只列出官方单独注明日期和时间的演出，完整排期请查售票页。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-25",
     "status": "announced",
     "onSaleFrom": "2027-03-10",
     "image": "http://hayestheatre.com.au/wp-content/uploads/2026/09/14-1.png",
@@ -19708,22 +19868,28 @@ const SHOWS = [
     "genre": "音乐剧",
     "scale": "专业制作",
     "venue": "hayes",
-    "company": "",
+    "company": "Joe Eccleston & Hayes Theatre Co",
     "start": "2027-10-29",
     "end": "2027-11-27",
     "price": null,
     "priceText": "票价见官方售票页",
     "priceNote": "售票接口未返回票价，未作估算。",
     "duration": "约 160 分钟",
-    "desc": "Flowers for Mrs Harris 在Hayes Theatre上演，演期 2027-10-29 至 2027-11-27（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "艾达·哈里斯靠为别人打扫房屋谋生。一次偶然的发现让她决定为自己追求一个梦想，也让她和一路上遇到的人改变了彼此的生活。",
     "source": "https://hayestheatre.com.au/event/flowers-for-mrs-harris/",
     "booking": "https://hayestheatre.com.au/event/flowers-for-mrs-harris/",
     "bookingLabel": "查看官方演出公告",
-    "sessions": [],
+    "sessions": [
+      [
+        "2027-11-21",
+        "12:00",
+        ""
+      ]
+    ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-10-29 至 2027-11-27，但尚未开票（2027-04-28 起公开发售）。逐场日历待开票后补充。",
+    "schedule": "单场票将于 2027 年 4 月开售。只列出官方单独注明日期和时间的演出，完整排期请查售票页。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-25",
     "status": "announced",
     "onSaleFrom": "2027-04-28",
     "image": "https://hayestheatre.com.au/wp-content/uploads/2026/09/9-1.png",

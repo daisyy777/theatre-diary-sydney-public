@@ -13615,3 +13615,1265 @@ MELBOURNE_SHOWS.push(...[
     ]
   }
 ]);
+
+// Melbourne official season and calendar review, 25 December 2026.
+Object.assign(MELBOURNE_SHOWS.find(s => s.id === "dirty-diamonds-mtc"), {
+  "desc": "A bag of stolen diamonds draws Emma, a Kalkadoon forensic investigator, and Jordan, a Noongar DJ, into a chase from Perth to the Kimberley. Their search for the truth leads them back to family secrets.",
+  "descZh": "一腰包失窃的钻石，把卡尔卡杜恩族法证调查员艾玛和努恩加族 DJ 乔丹卷入一场追逐。两人从珀斯一路追到金伯利，追查的线索竟牵出家中的秘密。",
+  "company": "Melbourne Theatre Company / Belvoir St Theatre"
+});
+Object.assign(MELBOURNE_SHOWS.find(s => s.id === "swan-lake-cape-mel"), {
+  "desc": "A curse turns Princess Odette into a swan. Cape Ballet brings the story of her love for Prince Siegfried and the betrayal that threatens it to the Princess Theatre.",
+  "descZh": "诅咒让奥杰塔公主变成了天鹅。开普芭蕾舞团在公主剧院演绎她与齐格弗里德王子的爱情，以及让这份爱情面临考验的背叛。",
+  "duration": "140 min",
+  "bookingNote": "Check Ticketek for performance dates and availability.",
+  "bookingNoteZh": "具体场次和余票请查看 Ticketek。"
+});
+Object.assign(MELBOURNE_SHOWS.find(s => s.id === "dinosaur-world-mel"), {
+  "desc": "Explorer Miranda leads an interactive journey through a prehistoric world, meeting lifelike dinosaur puppets along the way.",
+  "descZh": "探险家 Miranda 带领观众踏上互动的史前旅程，一路遇见栩栩如生的恐龙木偶。",
+  "duration": "50 min"
+});
+MELBOURNE_SHOWS.push(...[
+  {
+    "id": "carrion-la-mama-2027",
+    "title": "Carrion",
+    "venue": "mel-lamama-hq",
+    "genre": "话剧",
+    "company": "Carrion Theatre Company / La Mama",
+    "scale": "独立制作",
+    "start": "2027-02-17",
+    "end": "2027-02-28",
+    "source": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/carrion",
+    "booking": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/carrion",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cms.lamama.com.au/media/jx4jg12c/carrion_lores_1920px_72dpi_darren_gill-0205.jpg?anchor=center&mode=crop&width=1200&height=630&quality=90",
+    "imageSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/carrion",
+    "desc": "Three siblings stand to inherit a crumbling house. When a loan shark claims the deed, the only way to win it back is to enter an underground eating contest.",
+    "descZh": "父亲过世后，三个手足盼着继承那栋破旧的老屋。放贷人却拿出了房契，想把房子赢回来，三人得先参加一场地下大胃王比赛。",
+    "sessions": [
+      [
+        "2027-02-17",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-02-18",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-02-24",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-28",
+        "16:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$18–38",
+    "calendarSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/carrion",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://www.lamama.com.au/whats-on/la-mama-presents-2027/carrion",
+      "https://www.lamama.com.au/your-visit/venue-information"
+    ]
+  },
+  {
+    "id": "gold-mountain-wives-la-mama",
+    "title": "Gold Mountain Wives 金山婆",
+    "venue": "mel-lamama-courthouse",
+    "genre": "音乐剧",
+    "company": "Small Ripples Theatre / La Mama",
+    "scale": "独立制作",
+    "start": "2027-03-05",
+    "end": "2027-03-21",
+    "source": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/gold-mountain-wives-%E9%87%91%E5%B1%B1%E5%A9%86",
+    "booking": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/gold-mountain-wives-%E9%87%91%E5%B1%B1%E5%A9%86",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cms.lamama.com.au/media/rvod2j2e/gold_mountain_wives_lores_1920px_72dpi_darren_gill-0699_extended.jpg?anchor=center&mode=crop&width=1200&height=630&quality=90",
+    "imageSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/gold-mountain-wives-%E9%87%91%E5%B1%B1%E5%A9%86",
+    "desc": "In early twentieth-century Geelong, Mui’s visa is about to expire. Three Chinese women set out to borrow a ceremonial dragon and find a way for Mui to stay in Australia.",
+    "descZh": "二十世纪初，吉朗的华人女子 Mui 签证即将到期。为让她留下，三位女性踏上借舞龙道具的旅途。这部音乐剧用现场演奏的中国乐器，讲述她们如何在异乡安家。",
+    "sessions": [
+      [
+        "2027-03-05",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-10",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-11",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-12",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-14",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-03-17",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-18",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-19",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-21",
+        "16:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$18–38",
+    "calendarSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/gold-mountain-wives-%E9%87%91%E5%B1%B1%E5%A9%86",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://www.lamama.com.au/whats-on/la-mama-presents-2027/gold-mountain-wives-%E9%87%91%E5%B1%B1%E5%A9%86",
+      "https://www.lamama.com.au/your-visit/venue-information"
+    ]
+  },
+  {
+    "id": "enclave-la-mama-2027",
+    "title": "Enclave",
+    "venue": "mel-lamama-hq",
+    "genre": "话剧",
+    "company": "La Mama",
+    "scale": "独立制作",
+    "start": "2027-03-19",
+    "end": "2027-04-09",
+    "source": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/enclave",
+    "booking": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/enclave",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cms.lamama.com.au/media/intd11qs/enclave_hires_4000px_300dpi_darren_gill-0283.jpg?anchor=center&mode=crop&width=1200&height=630&quality=90",
+    "imageSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/enclave",
+    "desc": "Reva and her mother live in a secluded religious community. As punishment and obedience shape daily life, Reva begins to question whether she can choose her own future.",
+    "descZh": "Reva 和母亲住在密林深处的宗教社群里。惩罚与服从成了生活常态，Reva 开始追问，自己还有没有可能选择另一种未来。",
+    "sessions": [
+      [
+        "2027-03-19",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-21",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-03-23",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-24",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-25",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$18–38",
+    "calendarSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/enclave",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://www.lamama.com.au/whats-on/la-mama-presents-2027/enclave",
+      "https://www.lamama.com.au/your-visit/venue-information"
+    ]
+  },
+  {
+    "id": "never-always-ever-was-la-mama",
+    "title": "Never Always Ever Was",
+    "venue": "mel-lamama-courthouse",
+    "genre": "话剧",
+    "company": "29 Scenes Production / La Mama",
+    "scale": "独立制作",
+    "start": "2027-04-07",
+    "end": "2027-04-24",
+    "source": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/never-always-ever-was",
+    "booking": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/never-always-ever-was",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cms.lamama.com.au/media/adrbq5ba/never_always_ever_was_hires_4000px_300dpi_darren_gill-0248.jpg?anchor=center&mode=crop&width=1200&height=630&quality=90",
+    "imageSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/never-always-ever-was",
+    "desc": "Danny leaves Belfast looking for adventure. Julia returns to Port Fairy after university. A chance meeting joins two lives in a family story that spans continents and generations.",
+    "descZh": "丹尼从贝尔法斯特出发寻找冒险，朱莉娅大学毕业后回到家乡仙女港。两人一次偶遇，牵出跨越几大洲和几代人的家庭故事。",
+    "sessions": [
+      [
+        "2027-04-07",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-04-21",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "19:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$18–38",
+    "calendarSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/never-always-ever-was",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://www.lamama.com.au/whats-on/la-mama-presents-2027/never-always-ever-was",
+      "https://www.lamama.com.au/your-visit/venue-information"
+    ]
+  },
+  {
+    "id": "endling-la-mama-2027",
+    "title": "ENDLING",
+    "venue": "mel-lamama-hq",
+    "genre": "话剧",
+    "company": "Rebecca Bower / La Mama",
+    "scale": "独立制作",
+    "start": "2027-04-14",
+    "end": "2027-04-29",
+    "source": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/endling",
+    "booking": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/endling",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cms.lamama.com.au/media/ugbhahxe/favicon-512.png?anchor=center&mode=crop&width=1200&height=630&quality=90",
+    "imageSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/endling",
+    "desc": "Rebecca Bower draws on her family history in a stage encounter with her late grandfather, asking what passes from one generation to the next and what might end with her.",
+    "descZh": "丽贝卡·鲍尔从亲身经历出发，在舞台上与已故的祖父隔空相遇。家人留下的故事里，哪些会一代代传下去，哪些可以在她这里结束？",
+    "sessions": [
+      [
+        "2027-04-14",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-04-20",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-21",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-27",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-28",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-29",
+        "19:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$18–38",
+    "calendarSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/endling",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://www.lamama.com.au/whats-on/la-mama-presents-2027/endling",
+      "https://www.lamama.com.au/your-visit/venue-information"
+    ]
+  },
+  {
+    "id": "child-la-mama-2027",
+    "title": "Child",
+    "venue": "mel-lamama-courthouse",
+    "genre": "话剧",
+    "company": "La Mama",
+    "scale": "独立制作",
+    "start": "2027-05-06",
+    "end": "2027-05-23",
+    "source": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/child",
+    "booking": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/child",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cms.lamama.com.au/media/sldeo3yc/child_lores_1920px_72dpi_darren_gill.jpg?anchor=center&mode=crop&width=1200&height=630&quality=90",
+    "imageSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/child",
+    "desc": "One day in Victoria’s out-of-home care system brings together a sixteen-year-old, a youth worker close to burnout and a minister struggling to keep a family and a public service afloat.",
+    "descZh": "在维州的家庭外安置体系中，十六岁的少年、一名濒临耗竭的青少年工作者和一位忙于兼顾家庭与公务的部长，共同度过了难熬的一天。",
+    "sessions": [
+      [
+        "2027-05-06",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-05-12",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-05-13",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-05-19",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-05-20",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-21",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-23",
+        "16:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$18–38",
+    "calendarSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/child",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://www.lamama.com.au/whats-on/la-mama-presents-2027/child",
+      "https://www.lamama.com.au/your-visit/venue-information"
+    ]
+  },
+  {
+    "id": "public-universal-foe-la-mama",
+    "title": "Public Universal Foe",
+    "venue": "mel-lamama-hq",
+    "genre": "话剧",
+    "company": "La Mama",
+    "scale": "独立制作",
+    "start": "2027-05-12",
+    "end": "2027-05-23",
+    "source": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/public-universal-foe",
+    "booking": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/public-universal-foe",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cms.lamama.com.au/media/mm1l4kma/public_universal_foe_lores_1920px_72dpi_darren_gill-0440_b.jpg?anchor=center&mode=crop&width=1200&height=630&quality=90",
+    "imageSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/public-universal-foe",
+    "desc": "In colonial New England, a preacher known as the Public Universal Friend unsettles ideas of faith and gender. This irreverent account asks who gets to decide what really happened.",
+    "descZh": "殖民时期的新英格兰，一位自称“众生之友”的传教者挑战人们对性别与信仰的理解。舞台上各种说法轮番登场，究竟谁有权书写这段历史？",
+    "sessions": [
+      [
+        "2027-05-12",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-05-13",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-05-19",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-05-20",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-21",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-23",
+        "16:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$18–38",
+    "calendarSource": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/public-universal-foe",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://www.lamama.com.au/whats-on/la-mama-presents-2027/public-universal-foe",
+      "https://www.lamama.com.au/your-visit/venue-information"
+    ]
+  },
+  {
+    "id": "charlie-chapel-2027",
+    "title": "Charlie & the Chocolate Factory",
+    "venue": "mel-chapel",
+    "genre": "音乐剧",
+    "company": "Performers Australia",
+    "scale": "独立制作",
+    "start": "2027-01-15",
+    "end": "2027-01-17",
+    "source": "https://chapeloffchapel.com.au/show/charlie-the-chocolate-factory/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/173259",
+    "bookingLabel": "Official tickets",
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/12/Charlie-the-Choco-755-x-592.png",
+    "imageSource": "https://chapeloffchapel.com.au/show/charlie-the-chocolate-factory/",
+    "desc": "Charlie Bucket wins a golden ticket to Willy Wonka’s factory. A cast of young performers takes the five winners past a chocolate river and into a succession of sweet surprises.",
+    "descZh": "查理找到金奖券，和另外四名孩子一起走进旺卡的工厂。小演员们带着观众越过巧克力河，看看那扇紧闭的大门后还藏着什么。",
+    "sessions": [
+      [
+        "2027-01-15",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-01-17",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$45 / A$35",
+    "duration": "150 min",
+    "calendarSource": "https://chapeloffchapel.com.au/show/charlie-the-chocolate-factory/",
+    "calendarCheckedAt": "2026-12-25",
+    "space": "The Chapel",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/charlie-the-chocolate-factory/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/173259"
+    ]
+  },
+  {
+    "id": "bang-chapel-2027",
+    "title": "Bang!",
+    "venue": "mel-chapel",
+    "genre": "音乐剧",
+    "company": "Little Triangle",
+    "scale": "独立制作",
+    "start": "2027-01-27",
+    "end": "2027-01-28",
+    "source": "https://chapeloffchapel.com.au/show/bang/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/171844",
+    "bookingLabel": "Official tickets",
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/11/Bang-1203-x-631-NEW-1.png",
+    "imageSource": "https://chapeloffchapel.com.au/show/bang/",
+    "desc": "Seven singers and a live band explore queer desire and the complications of intimacy through Stephen Sondheim’s songs.",
+    "descZh": "七位表演者与现场乐队重新编排斯蒂芬·桑德海姆的歌曲，在欲望、误会与笑声中探索酷儿亲密关系。",
+    "sessions": [
+      [
+        "2027-01-27",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-01-28",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$45 / A$40",
+    "duration": "80 min",
+    "festival": "Midsumma Festival",
+    "calendarSource": "https://chapeloffchapel.com.au/show/bang/",
+    "calendarCheckedAt": "2026-12-25",
+    "space": "The Loft",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/bang/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/171844"
+    ]
+  },
+  {
+    "id": "finding-my-voice-chapel",
+    "title": "Finding My Voice",
+    "venue": "mel-chapel",
+    "genre": "卡巴莱",
+    "company": "Artsfusion",
+    "scale": "独立制作",
+    "start": "2027-02-19",
+    "end": "2027-02-19",
+    "source": "https://chapeloffchapel.com.au/show/finding-my-voice/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/174043",
+    "bookingLabel": "Official tickets",
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/12/DOLLY-FacebookImage_1200x630px.jpg",
+    "imageSource": "https://chapeloffchapel.com.au/show/finding-my-voice/",
+    "desc": "Dolly Diamond and accompanist Adam Przewlocki salute the women who stepped out of supporting roles and made the spotlight their own.",
+    "descZh": "多莉·戴蒙德携伴奏亚当·普热沃茨基，以歌声和幽默向那些从配角走到舞台中央的女性致敬。",
+    "sessions": [
+      [
+        "2027-02-19",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$35 / A$30",
+    "duration": "80 min",
+    "calendarSource": "https://chapeloffchapel.com.au/show/finding-my-voice/",
+    "calendarCheckedAt": "2026-12-25",
+    "space": "The Loft",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/finding-my-voice/",
+      "https://Chapel.sales.ticketsearch.com/sales/salesevent/174043"
+    ]
+  },
+  {
+    "id": "home-and-beauty-brighton",
+    "title": "Home and Beauty",
+    "venue": "mel-brighton",
+    "genre": "话剧",
+    "company": "Brighton Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-02-12",
+    "end": "2027-02-27",
+    "source": "https://vdl.org.au/vdl-play/home-and-beauty/",
+    "booking": "https://brightontheatre.com.au/",
+    "bookingLabel": "Official tickets",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/10/Home-Beauty-1-250x354.png",
+    "imageSource": "https://vdl.org.au/vdl-play/home-and-beauty/",
+    "desc": "Victoria marries her husband’s closest friend after he is reported dead in the First World War. His return leaves her with two husbands and a particularly awkward problem of divorce.",
+    "descZh": "第一次世界大战期间，维多利亚以为丈夫已经阵亡，便嫁给了他的好友。谁知丈夫突然归来，她得设法解决自己同时拥有两位丈夫的尴尬处境。",
+    "sessions": [
+      [
+        "2027-02-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-14",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-24",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$32 / A$30",
+    "calendarSource": "https://vdl.org.au/vdl-play/home-and-beauty/",
+    "calendarCheckedAt": "2026-12-25",
+    "bookingNote": "Select Book Tickets on the company website.",
+    "bookingNoteZh": "请在剧团官网选择 Book Tickets。",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/home-and-beauty/",
+      "https://brightontheatre.com.au/"
+    ]
+  },
+  {
+    "id": "bright-star-fortyfive",
+    "title": "Bright Star",
+    "venue": "mel-fortyfive",
+    "genre": "话剧",
+    "company": "fortyfivedownstairs",
+    "scale": "独立制作",
+    "start": "2027-02-13",
+    "end": "2027-03-14",
+    "source": "https://fortyfivedownstairs.com/event/bright-star/",
+    "booking": "https://fortyfivedownstairs.com/book-tickets/",
+    "bookingLabel": "Official tickets",
+    "image": "https://fortyfivedownstairs.com/wp-content/uploads/2025/11/PNC7011_Parenthesy-37-Edit_HR_insta-crop_square-webpage-crop.jpg",
+    "imageSource": "https://fortyfivedownstairs.com/event/bright-star/",
+    "desc": "Fanny Brawne falls in love with poet John Keats. Emmanuelle Mattana brings Jane Campion’s screenplay to the stage in a story of letters, poetry and the little time the couple have together.",
+    "descZh": "范妮·布朗与诗人约翰·济慈相爱。艾玛纽埃尔·马塔纳把简·坎皮恩的电影剧本搬上舞台，让诗和书信串起两人短暂的相处时光。",
+    "sessions": [
+      [
+        "2027-02-17",
+        "19:30",
+        "Preview",
+        "预演"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$55–75",
+    "duration": "90 min",
+    "calendarSource": "https://fortyfivedownstairs.com/event/bright-star/",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://fortyfivedownstairs.com/event/bright-star/",
+      "https://fortyfivedownstairs.com/book-tickets/"
+    ]
+  },
+  {
+    "id": "tartuffe-malthouse-2027",
+    "title": "The Tartuffe™",
+    "venue": "mel-malthouse",
+    "genre": "话剧",
+    "company": "Malthouse Theatre",
+    "scale": "专业制作",
+    "start": "2027-02-19",
+    "end": "2027-03-19",
+    "source": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-tartuffe",
+    "booking": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-tartuffe",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cms.malthousetheatre.com.au/media/m4lfqrpo/the-tartuffe.png?anchor=center&mode=crop&width=768&height=340&format=png&quality=90",
+    "imageSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-tartuffe",
+    "desc": "Orgon and his family turn their lives over to an AI-powered hairdressing robot. Eddie Perfect’s take on Molière imagines what happens when the household’s most trusted adviser has access to everything.",
+    "descZh": "奥尔贡一家把日常生活托付给一台人工智能理发机器人。埃迪·珀费克特把莫里哀的故事移到近未来，看看当全家最信任的顾问拥有一切权限，会发生什么。",
+    "sessions": [
+      [
+        "2027-03-02",
+        "18:30",
+        "Time to Talk",
+        "演后谈场次"
+      ],
+      [
+        "2027-03-06",
+        "14:00",
+        "Captioned",
+        "字幕场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "priceText": "A$49–95",
+    "calendarSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-tartuffe",
+    "calendarCheckedAt": "2026-12-25",
+    "space": "Merlyn Theatre",
+    "evidenceUrls": [
+      "https://www.malthousetheatre.com.au/whats-on/season-2027/the-tartuffe"
+    ]
+  },
+  {
+    "id": "gatsby-hmt-2027",
+    "title": "The Great Gatsby",
+    "venue": "mel-her-majestys",
+    "genre": "话剧",
+    "company": "Shake & Stir Theatre Co / Evolution Productions / PowerArts",
+    "scale": "商业巡演",
+    "start": "2027-01-22",
+    "end": "2027-02-14",
+    "source": "https://hmt.com.au/the-great-gatsby/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=GATSBY27",
+    "bookingLabel": "Official tickets",
+    "image": "https://hmt.com.au/wp-content/uploads/2026/11/TGG-HMT_3800x2000-2-scaled.jpg",
+    "imageSource": "https://hmt.com.au/the-great-gatsby/",
+    "desc": "Nick Carraway enters the glittering world of Jay Gatsby’s parties in 1922 New York. Behind his host’s extraordinary wealth lies a single wish to win back Daisy Buchanan.",
+    "descZh": "1922 年的纽约，尼克·卡拉韦受邀走进盖茨比的奢华派对。财富和流言背后，主人只有一个心愿，想要找回当年的恋人黛西。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "aliases": [
+      "了不起的盖茨比"
+    ],
+    "evidenceUrls": [
+      "https://hmt.com.au/the-great-gatsby/",
+      "https://premier.ticketek.com.au/shows/show.aspx?sh=GATSBY27",
+      "https://greatgatsby.com.au/"
+    ]
+  },
+  {
+    "id": "james-peach-comedy-2027",
+    "title": "James and the Giant Peach",
+    "venue": "mel-comedy",
+    "genre": "亲子剧",
+    "company": "Shake & Stir Theatre Co",
+    "scale": "商业巡演",
+    "start": "2027-01-09",
+    "end": "2027-01-17",
+    "source": "https://marrinergroup.com.au/shows/james-and-the-giant-peach",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=JTGPEACH27",
+    "bookingLabel": "Official tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/JATGP_3840_2160_no_text_e9f697ef8a.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/james-and-the-giant-peach",
+    "desc": "James and his insect friends leave the garden in a giant peach and embark on an airborne voyage from Dover to New York.",
+    "descZh": "詹姆斯和一群昆虫朋友搭上巨桃，飞出后花园，从多佛出发，踏上一趟横跨大西洋、飞往纽约的冒险旅程。",
+    "sessions": [
+      [
+        "2027-01-17",
+        "14:00",
+        "Audio described",
+        "口述影像场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "duration": "55 min",
+    "calendarSource": "https://marrinergroup.com.au/accessible-performances",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/james-and-the-giant-peach",
+      "https://premier.ticketek.com.au/shows/show.aspx?sh=JTGPEACH27",
+      "https://shakeandstir.com.au/mainstage/james-and-the-giant-peach",
+      "https://marrinergroup.com.au/accessible-performances"
+    ]
+  },
+  {
+    "id": "cosentino-tricked-mel",
+    "title": "Cosentino – TRICKED",
+    "venue": "mel-comedy",
+    "genre": "其他",
+    "company": "Cosentino",
+    "scale": "商业巡演",
+    "start": "2027-01-30",
+    "end": "2027-01-31",
+    "source": "https://marrinergroup.com.au/shows/cosentino-tricked",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=TRICKED27",
+    "bookingLabel": "Official tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/Hi_Res_JPEG_13321dec0b.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/cosentino-tricked",
+    "desc": "Illusionist Cosentino invites the audience into an evening of sleight of hand, large-scale illusions and escapes.",
+    "descZh": "魔术师科森蒂诺邀请观众一同参与，用近距离手法、大型幻术和逃脱表演挑战眼前所见。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "duration": "110 min",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/cosentino-tricked",
+      "https://premier.ticketek.com.au/shows/show.aspx?sh=TRICKED27"
+    ]
+  },
+  {
+    "id": "parsifal-regent-mel",
+    "title": "Parsifal",
+    "venue": "mel-regent",
+    "genre": "歌剧",
+    "company": "Melbourne Opera",
+    "scale": "专业制作",
+    "start": "2027-02-03",
+    "end": "2027-02-07",
+    "source": "https://marrinergroup.com.au/shows/parsifal",
+    "booking": "https://marrinergroup.com.au/shows/parsifal",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/Parsifal_image_3840_x_2160_px_bd16ca671a.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/parsifal",
+    "desc": "A young stranger stumbles into a brotherhood guarding the Holy Grail. Suzanne Chaundy directs Wagner’s final opera, with Anthony Negus conducting Melbourne Opera’s chorus and orchestra.",
+    "descZh": "一位年轻人误入守护圣杯的骑士团。苏珊娜·昌迪执导瓦格纳最后一部歌剧，安东尼·内格斯执棒墨尔本歌剧院的合唱团与乐团。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "duration": "300 min",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/parsifal"
+    ]
+  },
+  {
+    "id": "luke-mcgregor-micf-2027",
+    "title": "Luke McGregor — GOOOOOD",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Luke McGregor",
+    "scale": "独立制作",
+    "start": "2027-03-25",
+    "end": "2027-04-04",
+    "source": "https://marrinergroup.com.au/shows/luke-mcgregor",
+    "booking": "https://marrinergroup.com.au/shows/luke-mcgregor",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/LUK_27_MAR_2426x1365_cbe7e93987.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/luke-mcgregor",
+    "desc": "Luke McGregor imagines a year in which all the problems that keep him awake have been solved, including the price of petrol and the power of billionaires.",
+    "descZh": "卢克·麦格雷戈想象了一个万事大吉的新年，油价和亿万富翁的影响力，似乎都不用再操心了。",
+    "sessions": [
+      [
+        "2027-04-01",
+        "18:00",
+        "Auslan interpreted",
+        "澳大利亚手语传译场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "calendarSource": "https://marrinergroup.com.au/accessible-performances",
+    "festival": "Melbourne International Comedy Festival",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/luke-mcgregor",
+      "https://marrinergroup.com.au/accessible-performances"
+    ]
+  },
+  {
+    "id": "tommy-little-micf-2027",
+    "title": "Tommy Little — Shafted",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Tommy Little",
+    "scale": "独立制作",
+    "start": "2027-03-25",
+    "end": "2027-04-08",
+    "source": "https://marrinergroup.com.au/shows/tommy-little",
+    "booking": "https://marrinergroup.com.au/shows/tommy-little",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/LIT_27_MAR_2426x1365_31d0b8bcdc.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/tommy-little",
+    "desc": "Faced with an unexpected stretch of free time, Tommy Little turns his most spectacular setbacks into an hour of stand-up.",
+    "descZh": "突然多出一大段空闲时间，汤米·利特尔干脆把生活中最狼狈的经历写成一小时的单口喜剧。",
+    "sessions": [
+      [
+        "2027-04-08",
+        "19:30",
+        "Auslan interpreted",
+        "澳大利亚手语传译场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "calendarSource": "https://marrinergroup.com.au/accessible-performances",
+    "festival": "Melbourne International Comedy Festival",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/tommy-little",
+      "https://marrinergroup.com.au/accessible-performances"
+    ]
+  },
+  {
+    "id": "anne-edmonds-micf-2027",
+    "title": "Anne Edmonds — The End Is Nigh lol",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Anne Edmonds",
+    "scale": "独立制作",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://marrinergroup.com.au/shows/anne-edmonds",
+    "booking": "https://marrinergroup.com.au/shows/anne-edmonds",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/ANN_27_MAR_2426x1365_7b9d29c6f7.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/anne-edmonds",
+    "desc": "Anne Edmonds returns to stand-up with a question for the room. Does anyone else feel as though the end of the world might be just around the corner?",
+    "descZh": "安妮·埃德蒙兹带着新的单口专场回归。她有个问题想和观众聊聊，难道只有她觉得世界末日就快到了？",
+    "sessions": [
+      [
+        "2027-04-14",
+        "18:00",
+        "Auslan interpreted",
+        "澳大利亚手语传译场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-25",
+    "detailChecked": true,
+    "calendarSource": "https://marrinergroup.com.au/accessible-performances",
+    "festival": "Melbourne International Comedy Festival",
+    "calendarCheckedAt": "2026-12-25",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/anne-edmonds",
+      "https://marrinergroup.com.au/accessible-performances"
+    ]
+  }
+]);
+
+MELBOURNE_VENUES.push({
+  "id": "mel-darebin",
+  "name": "Darebin Arts Centre",
+  "area": "Preston",
+  "address": "401 Bell Street, Preston VIC 3072",
+  "url": "https://www.victorianopera.com.au/darebinartscentre-2/",
+  "programme": "https://www.victorianopera.com.au/shows-tickets/whats-on/",
+  "note": "Preston theatre in Melbourne’s north."
+});
+MELBOURNE_SHOWS.push({
+  "id": "happy-prince-darebin-vo",
+  "title": "The Happy Prince — Darebin Arts Centre",
+  "productionId": "the-happy-prince-vo-2027",
+  "venue": "mel-darebin",
+  "start": "2027-05-14",
+  "end": "2027-05-14",
+  "genre": "歌剧",
+  "scale": "专业制作",
+  "company": "Victorian Opera",
+  "source": "https://www.victorianopera.com.au/production/the-happy-prince/",
+  "booking": "https://www.victorianopera.com.au/production/the-happy-prince/",
+  "bookingLabel": "Official show / tickets",
+  "desc": "A jewelled statue and a swallow help the town’s struggling people by giving away the Prince’s riches, discovering the value of compassion and sacrifice.",
+  "descZh": "镶满珠宝的王子雕像与一只燕子，将王子的财富送给镇上受苦的人们，在付出中发现同情与牺牲的价值。",
+  "image": "https://www.victorianopera.com.au/wp-content/uploads/2026/09/VO2027-The-Happy-Prince-1080-x-1080-2.png",
+  "imageSource": "https://www.victorianopera.com.au/production/the-happy-prince/",
+  "sessions": [
+    [
+      "2027-05-14",
+      "18:30",
+      ""
+    ]
+  ],
+  "calendarCoverage": "published",
+  "calendarSource": "https://www.victorianopera.com.au/production/the-happy-prince/",
+  "calendarCheckedAt": "2026-12-24T23:00:27.969735+00:00",
+  "checkedAt": "2026-12-25",
+  "dateNeedsReview": false,
+  "bookingNote": "See the official page for current package and individual-ticket availability. Listed performance times do not confirm tickets are on sale.",
+  "bookingNoteZh": "套票及单场票开放情况请以官网为准；已公布演出时间不代表当前已开票。",
+  "duration": "50 min",
+  "evidenceUrls": [
+    "https://www.victorianopera.com.au/production/the-happy-prince/",
+    "https://www.victorianopera.com.au/darebinartscentre-2/"
+  ],
+  "detailChecked": true
+});
+MELBOURNE_VENUE_NOTES_ZH["mel-darebin"]="位于墨尔本北郊普雷斯顿的表演艺术中心。";

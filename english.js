@@ -1,4 +1,13 @@
 const EN_SHOWS = {
+  "shawshank": {
+    "priceText": "See the official ticket page",
+    "duration": "2 hours 10 minutes including a 20-minute interval",
+    "desc": "Wrongly imprisoned, Andy Dufresne finds an ally in Red. As the warden tries to exploit his talents, Andy quietly sets a plan in motion. Owen O’Neill and Dave Johns adapt Stephen King’s novella for the stage.",
+    "bookingLabel": "Book at Theatre Royal Sydney",
+    "imageCredit": "Official promotional artwork © Theatre Royal Sydney",
+    "access": "Adult content, strong language, haze, cigarettes, depictions of firearms and partial nudity.",
+    "schedule": "Only performances with individually confirmed dates and times are listed. Check the box office for the full schedule."
+  },
   "how-to-succeed": {
     "priceText": "A$89–105 · standard adult",
     "priceNote": "The official page also lists A$75 previews. Check which performances, concessions and fees apply.",
@@ -110,7 +119,7 @@ const EN_SHOWS = {
     "priceText": "See official prices",
     "duration": "Approx. 2 hours 10 minutes, including a 20-minute interval",
     "access": "See the official page for content advice and access arrangements.",
-    "schedule": "Season dates checked; individual performances have not yet been entered.",
+    "schedule": "Only performances with individually confirmed dates and times are listed. Check the box office for the full schedule.",
     "desc": "A divorced couple meet again while honeymooning with their new partners in Noël Coward’s comedy.",
     "dateNote": "The venue lists 6 February–14 March; the production’s Sydney page confirms the year as 2027.",
     "imageCredit": "Official promotional artwork © Theatre Royal Sydney"
@@ -197,12 +206,13 @@ const EN_SHOWS = {
   },
   "the-nutcracker": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The Ticketmaster API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "The Nutcracker plays at Capitol Theatre from 2026-12-04 to 2026-12-23; the official ticketing page lists 21 performances. This entry is aggregated from the official Ticketmaster listing and has no published synopsis yet.",
-    "schedule": "21 published performances from 2026-12-04 to 2026-12-23. See the calendar below for dates and times; this is not a guaranteed season total.",
-    "access": "Accessible seating, latecomer and venue notices: check the official Ticketmaster listing.",
-    "imageCredit": "Official promotional artwork © Capitol Theatre"
+    "priceNote": "Check the venue for current prices and fees.",
+    "duration": "2 hours 25 minutes including a 25-minute interval",
+    "desc": "On Christmas Eve a young girl follows the Nutcracker into the Land of Sweets. A live orchestra accompanies BIG Live’s Sydney staging of the ballet.",
+    "schedule": "32 performances have been verified, including the extension. Check ticket availability with the theatre.",
+    "access": "Includes strobe lighting, haze, prop guns and a gunshot effect.",
+    "imageCredit": "Official promotional artwork © Capitol Theatre",
+    "dateNote": "Extended through 3 January 2027."
   },
   "moulin-rouge-the-musical": {
     "priceText": "See the official listing for prices",
@@ -3702,8 +3712,8 @@ const EN_SHOWS = {
     "priceText": "See the official listing for prices",
     "priceNote": "The ticketing API returned no price, so none is shown.",
     "duration": "Approx. 140 minutes",
-    "desc": "A production at Hayes Theatre, announced for 2027-08-13 to 2027-09-04, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-08-13 to 2027-09-04 but tickets are not on sale yet (public on sale 2027-05-05). The performance calendar is added once booking opens.",
+    "desc": "A wager sets two couples on a collision course. Disguises and mistaken identities put the young lovers’ promises to the test in Mozart’s comic opera.",
+    "schedule": "Single tickets go on sale in May 2027. Only performances with individually confirmed dates and times are listed. Check the box office for the full schedule.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Hayes Theatre Co"
   },
@@ -3720,8 +3730,8 @@ const EN_SHOWS = {
     "priceText": "See the official listing for prices",
     "priceNote": "The ticketing API returned no price, so none is shown.",
     "duration": "",
-    "desc": "A production at Hayes Theatre, announced for 2027-05-22 to 2027-06-20, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-05-22 to 2027-06-20 but tickets are not on sale yet (public on sale 2027-01-20). The performance calendar is added once booking opens.",
+    "desc": "A whaling ship goes down in 1888. Two brothers, the captain and his first mate share a lifeboat, where survival puts their loyalties to the test. Songs by the Avett Brothers carry the story.",
+    "schedule": "Single tickets go on sale in January 2027. Only performances with individually confirmed dates and times are listed. Check the box office for the full schedule.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Hayes Theatre Co"
   },
@@ -3738,8 +3748,8 @@ const EN_SHOWS = {
     "priceText": "See the official listing for prices",
     "priceNote": "The ticketing API returned no price, so none is shown.",
     "duration": "Approx. 135 minutes",
-    "desc": "A production at Hayes Theatre, announced for 2027-09-14 to 2027-10-17, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-09-14 to 2027-10-17 but tickets are not on sale yet (public on sale 2027-03-10). The performance calendar is added once booking opens.",
+    "desc": "Jeremy takes a supercomputer chip that promises to coach him through high school. The closer he gets to the popular crowd, the harder it becomes to tell whose choices he is making.",
+    "schedule": "Single tickets go on sale in March 2027. Only performances with individually confirmed dates and times are listed. Check the box office for the full schedule.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Hayes Theatre Co"
   },
@@ -3766,8 +3776,8 @@ const EN_SHOWS = {
     "priceText": "See the official listing for prices",
     "priceNote": "The ticketing API returned no price, so none is shown.",
     "duration": "Approx. 160 minutes",
-    "desc": "A production at Hayes Theatre, announced for 2027-10-29 to 2027-11-27, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-10-29 to 2027-11-27 but tickets are not on sale yet (public on sale 2027-04-28). The performance calendar is added once booking opens.",
+    "desc": "Ada Harris makes her living cleaning other people’s homes. An unexpected discovery sends her in pursuit of a dream of her own, changing the lives of the people she meets along the way.",
+    "schedule": "Single tickets go on sale in April 2027. Only performances with individually confirmed dates and times are listed. Check the box office for the full schedule.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Hayes Theatre Co"
   },
@@ -4555,6 +4565,36 @@ const EN_LABELS = {
 
 // Reviewed story/theme summaries only. Operational descriptions are never a fallback.
 const SHOW_SYNOPSES = {
+  "flowers-for-mrs-harris": {
+    "en": "Ada Harris makes her living cleaning other people’s homes. An unexpected discovery sends her in pursuit of a dream of her own, changing the lives of the people she meets along the way.",
+    "zh": "艾达·哈里斯靠为别人打扫房屋谋生。一次偶然的发现让她决定为自己追求一个梦想，也让她和一路上遇到的人改变了彼此的生活。",
+    "sourceUrl": "https://hayestheatre.com.au/event/flowers-for-mrs-harris/"
+  },
+  "be-more-chill": {
+    "en": "Jeremy takes a supercomputer chip that promises to coach him through high school. The closer he gets to the popular crowd, the harder it becomes to tell whose choices he is making.",
+    "zh": "杰里米吞下一枚据说能教他融入同学圈的超级电脑芯片。在它的指挥下，他离受欢迎越来越近，却开始怀疑自己究竟想成为什么样的人。",
+    "sourceUrl": "https://hayestheatre.com.au/event/be-more-chill/"
+  },
+  "cos-fan-tutte": {
+    "en": "A wager sets two couples on a collision course. Disguises and mistaken identities put the young lovers’ promises to the test in Mozart’s comic opera.",
+    "zh": "一场鲁莽的赌局打乱了两对恋人的生活。乔装与误认接连发生，莫扎特的喜歌剧把四个人的爱情都推上了试验台。",
+    "sourceUrl": "https://hayestheatre.com.au/event/cosi-fan-tutte/"
+  },
+  "swept-away": {
+    "en": "A whaling ship goes down in 1888. Two brothers, the captain and his first mate share a lifeboat, where survival puts their loyalties to the test. Songs by the Avett Brothers carry the story.",
+    "zh": "1888 年，一艘捕鲸船沉没。两兄弟、船长和大副挤在一条救生艇上，面对生存和忠诚的艰难抉择。音乐剧采用艾维特兄弟的歌曲。",
+    "sourceUrl": "https://hayestheatre.com.au/event/swept-away/"
+  },
+  "shawshank": {
+    "en": "Wrongly imprisoned, Andy Dufresne finds an ally in Red. As the warden tries to exploit his talents, Andy quietly sets a plan in motion. Owen O’Neill and Dave Johns adapt Stephen King’s novella for the stage.",
+    "zh": "安迪含冤入狱，在肖申克结识了狱友瑞德。监狱长企图利用他的才干，安迪则悄悄酝酿着一项计划。欧文·奥尼尔和戴夫·约翰斯将斯蒂芬·金的中篇小说改编成舞台剧。",
+    "sourceUrl": "https://theatreroyalsydney.com/shows/the-shawshank-redemption/"
+  },
+  "the-nutcracker": {
+    "en": "On Christmas Eve a young girl follows the Nutcracker into the Land of Sweets. A live orchestra accompanies BIG Live’s Sydney staging of the ballet.",
+    "zh": "圣诞夜，胡桃夹子带着小女孩走进糖果王国。BIG Live 的悉尼版芭蕾由管弦乐团现场伴奏。",
+    "sourceUrl": "https://www.capitoltheatre.com.au/the-nutcracker"
+  },
   "love-me-please-love-me-common-rooms-2027": {
     "en": "Ebony Muller turns Trades Hall into a nightclub for sad songs. Performances, writing and installations invite visitors to dance, linger or share a quiet moment over lost love.",
     "zh": "埃博尼·穆勒把 Trades Hall 变成一间只放伤心歌的夜店。观众可以在表演、文字与装置之间穿行，为失去的爱情跳一支舞，也可以在角落安静坐一会儿。",
@@ -5246,7 +5286,7 @@ Object.assign(EN_SHOWS["rapunzel"], {"bookingLabel": "Official tickets", "schedu
 Object.assign(EN_SHOWS["hay-fever"], {"bookingLabel": "Official tickets (sold out)", "priceText": "A$33–36 · standard", "priceNote": "The producer lists A$33 for Wednesday/Sunday and A$36 for Friday/Saturday. The official booking page currently says sold out.", "schedule": "The official booking page says sold out. Confirmed individual performances are listed below, including the final performance on 28 November at 8pm. Other dates have not been inferred from the weekly pattern.", "desc": "Each member of the unconventional Bliss family invites a guest for a country weekend. Their visitors become caught in a domestic melodrama of flirtation, mismatched affections and unexpected revelations."});
 Object.assign(SHOW_SYNOPSES, {"rapunzel": {"en": "A princess trapped in a tower and her chameleon companion meet Flynn, a podcaster investigating its mystery. Their search for her parents becomes a family pantomime filled with reworked songs, jokes and audience participation.", "zh": "被困高塔的长发公主与她的变色龙伙伴，遇上了想揭开“空塔”秘密的播客主持人 Flynn。两人试图逃离女巫、找到公主的亲生父母；熟悉的童话在歌曲改编、笑料和观众互动中变成一出家庭哑剧。", "sourceUrl": "https://beams.org.au/", "checkedAt": "2026-11-26"}, "hay-fever": {"en": "Each member of the unconventional Bliss family invites a guest for a country weekend. Their visitors become caught in a domestic melodrama of flirtation, mismatched affections and unexpected revelations.", "zh": "Bliss 一家各自邀请客人到乡间度周末，却把来访者卷进一场情感闹剧。暗中的调情、错配的关系和突如其来的揭露，让宾客在这个毫无顾忌的家庭面前手足无措。", "sourceUrl": "https://www.artstheatrecronulla.com.au/2026season", "checkedAt": "2026-11-26"}});
 
-Object.assign(EN_SHOWS["mack-the-knife"], {"bookingLabel": "Official performances and tickets", "desc": "An immersive musical inspired by The Beggar’s Opera and The Threepenny Opera brings the audience into the Peachums’ bar and criminal world, where Polly, Macheath and Mayor Tiger Brown pursue love, power and shifting loyalties.", "schedule": "5 October–7 November 2027. An official ticket link is available; check the box office for individual performances."});
+Object.assign(EN_SHOWS["mack-the-knife"], {"bookingLabel": "Official performances and tickets", "desc": "An immersive musical inspired by The Beggar’s Opera and The Threepenny Opera brings the audience into the Peachums’ bar and criminal world, where Polly, Macheath and Mayor Tiger Brown pursue love, power and shifting loyalties.", "schedule": "Only performances with individually confirmed dates and times are listed. Check the box office for the full schedule."});
 
 Object.assign(EN_SHOWS["lucky-stiff"], {"bookingLabel": "Official performances and tickets", "desc": "English shoe salesman Harry Witherspoon can inherit his uncle’s fortune only by taking the embalmed body on holiday to Monte Carlo. Pretending his uncle is alive, he tries to evade an armed former lover and a determined animal-shelter representative in this musical farce.", "schedule": "12 February–13 March 2027. An official ticket link is available; check the box office for individual performances."});
 
@@ -5412,5 +5452,155 @@ Object.assign(SHOW_SYNOPSES, {
     "zh": "预言说，帕里斯将给特洛伊带来灭顶之灾。家人为了阻止预言成真所做的决定，却把这座城推向战争。新西兰剧团 A Slightly Isolated Dog 用流行歌曲和观众互动，把这段神话演成喜剧。",
     "sourceUrl": "https://chapeloffchapel.com.au/show/the-trojan-war-2/",
     "checkedAt": "2026-12-24"
+  }
+});
+
+Object.assign(SHOW_SYNOPSES, {
+  "carrion-la-mama-2027": {
+    "en": "Three siblings stand to inherit a crumbling house. When a loan shark claims the deed, the only way to win it back is to enter an underground eating contest.",
+    "zh": "父亲过世后，三个手足盼着继承那栋破旧的老屋。放贷人却拿出了房契，想把房子赢回来，三人得先参加一场地下大胃王比赛。",
+    "sourceUrl": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/carrion",
+    "checkedAt": "2026-12-25"
+  },
+  "gold-mountain-wives-la-mama": {
+    "en": "In early twentieth-century Geelong, Mui’s visa is about to expire. Three Chinese women set out to borrow a ceremonial dragon and find a way for Mui to stay in Australia.",
+    "zh": "二十世纪初，吉朗的华人女子 Mui 签证即将到期。为让她留下，三位女性踏上借舞龙道具的旅途。这部音乐剧用现场演奏的中国乐器，讲述她们如何在异乡安家。",
+    "sourceUrl": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/gold-mountain-wives-%E9%87%91%E5%B1%B1%E5%A9%86",
+    "checkedAt": "2026-12-25"
+  },
+  "enclave-la-mama-2027": {
+    "en": "Reva and her mother live in a secluded religious community. As punishment and obedience shape daily life, Reva begins to question whether she can choose her own future.",
+    "zh": "Reva 和母亲住在密林深处的宗教社群里。惩罚与服从成了生活常态，Reva 开始追问，自己还有没有可能选择另一种未来。",
+    "sourceUrl": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/enclave",
+    "checkedAt": "2026-12-25"
+  },
+  "never-always-ever-was-la-mama": {
+    "en": "Danny leaves Belfast looking for adventure. Julia returns to Port Fairy after university. A chance meeting joins two lives in a family story that spans continents and generations.",
+    "zh": "丹尼从贝尔法斯特出发寻找冒险，朱莉娅大学毕业后回到家乡仙女港。两人一次偶遇，牵出跨越几大洲和几代人的家庭故事。",
+    "sourceUrl": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/never-always-ever-was",
+    "checkedAt": "2026-12-25"
+  },
+  "endling-la-mama-2027": {
+    "en": "Rebecca Bower draws on her family history in a stage encounter with her late grandfather, asking what passes from one generation to the next and what might end with her.",
+    "zh": "丽贝卡·鲍尔从亲身经历出发，在舞台上与已故的祖父隔空相遇。家人留下的故事里，哪些会一代代传下去，哪些可以在她这里结束？",
+    "sourceUrl": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/endling",
+    "checkedAt": "2026-12-25"
+  },
+  "child-la-mama-2027": {
+    "en": "One day in Victoria’s out-of-home care system brings together a sixteen-year-old, a youth worker close to burnout and a minister struggling to keep a family and a public service afloat.",
+    "zh": "在维州的家庭外安置体系中，十六岁的少年、一名濒临耗竭的青少年工作者和一位忙于兼顾家庭与公务的部长，共同度过了难熬的一天。",
+    "sourceUrl": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/child",
+    "checkedAt": "2026-12-25"
+  },
+  "public-universal-foe-la-mama": {
+    "en": "In colonial New England, a preacher known as the Public Universal Friend unsettles ideas of faith and gender. This irreverent account asks who gets to decide what really happened.",
+    "zh": "殖民时期的新英格兰，一位自称“众生之友”的传教者挑战人们对性别与信仰的理解。舞台上各种说法轮番登场，究竟谁有权书写这段历史？",
+    "sourceUrl": "https://www.lamama.com.au/whats-on/la-mama-presents-2027/public-universal-foe",
+    "checkedAt": "2026-12-25"
+  },
+  "charlie-chapel-2027": {
+    "en": "Charlie Bucket wins a golden ticket to Willy Wonka’s factory. A cast of young performers takes the five winners past a chocolate river and into a succession of sweet surprises.",
+    "zh": "查理找到金奖券，和另外四名孩子一起走进旺卡的工厂。小演员们带着观众越过巧克力河，看看那扇紧闭的大门后还藏着什么。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/charlie-the-chocolate-factory/",
+    "checkedAt": "2026-12-25"
+  },
+  "bang-chapel-2027": {
+    "en": "Seven singers and a live band explore queer desire and the complications of intimacy through Stephen Sondheim’s songs.",
+    "zh": "七位表演者与现场乐队重新编排斯蒂芬·桑德海姆的歌曲，在欲望、误会与笑声中探索酷儿亲密关系。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/bang/",
+    "checkedAt": "2026-12-25"
+  },
+  "finding-my-voice-chapel": {
+    "en": "Dolly Diamond and accompanist Adam Przewlocki salute the women who stepped out of supporting roles and made the spotlight their own.",
+    "zh": "多莉·戴蒙德携伴奏亚当·普热沃茨基，以歌声和幽默向那些从配角走到舞台中央的女性致敬。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/finding-my-voice/",
+    "checkedAt": "2026-12-25"
+  },
+  "home-and-beauty-brighton": {
+    "en": "Victoria marries her husband’s closest friend after he is reported dead in the First World War. His return leaves her with two husbands and a particularly awkward problem of divorce.",
+    "zh": "第一次世界大战期间，维多利亚以为丈夫已经阵亡，便嫁给了他的好友。谁知丈夫突然归来，她得设法解决自己同时拥有两位丈夫的尴尬处境。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/home-and-beauty/",
+    "checkedAt": "2026-12-25"
+  },
+  "bright-star-fortyfive": {
+    "en": "Fanny Brawne falls in love with poet John Keats. Emmanuelle Mattana brings Jane Campion’s screenplay to the stage in a story of letters, poetry and the little time the couple have together.",
+    "zh": "范妮·布朗与诗人约翰·济慈相爱。艾玛纽埃尔·马塔纳把简·坎皮恩的电影剧本搬上舞台，让诗和书信串起两人短暂的相处时光。",
+    "sourceUrl": "https://fortyfivedownstairs.com/event/bright-star/",
+    "checkedAt": "2026-12-25"
+  },
+  "tartuffe-malthouse-2027": {
+    "en": "Orgon and his family turn their lives over to an AI-powered hairdressing robot. Eddie Perfect’s take on Molière imagines what happens when the household’s most trusted adviser has access to everything.",
+    "zh": "奥尔贡一家把日常生活托付给一台人工智能理发机器人。埃迪·珀费克特把莫里哀的故事移到近未来，看看当全家最信任的顾问拥有一切权限，会发生什么。",
+    "sourceUrl": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-tartuffe",
+    "checkedAt": "2026-12-25"
+  },
+  "gatsby-hmt-2027": {
+    "en": "Nick Carraway enters the glittering world of Jay Gatsby’s parties in 1922 New York. Behind his host’s extraordinary wealth lies a single wish to win back Daisy Buchanan.",
+    "zh": "1922 年的纽约，尼克·卡拉韦受邀走进盖茨比的奢华派对。财富和流言背后，主人只有一个心愿，想要找回当年的恋人黛西。",
+    "sourceUrl": "https://hmt.com.au/the-great-gatsby/",
+    "checkedAt": "2026-12-25"
+  },
+  "james-peach-comedy-2027": {
+    "en": "James and his insect friends leave the garden in a giant peach and embark on an airborne voyage from Dover to New York.",
+    "zh": "詹姆斯和一群昆虫朋友搭上巨桃，飞出后花园，从多佛出发，踏上一趟横跨大西洋、飞往纽约的冒险旅程。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/james-and-the-giant-peach",
+    "checkedAt": "2026-12-25"
+  },
+  "cosentino-tricked-mel": {
+    "en": "Illusionist Cosentino invites the audience into an evening of sleight of hand, large-scale illusions and escapes.",
+    "zh": "魔术师科森蒂诺邀请观众一同参与，用近距离手法、大型幻术和逃脱表演挑战眼前所见。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/cosentino-tricked",
+    "checkedAt": "2026-12-25"
+  },
+  "parsifal-regent-mel": {
+    "en": "A young stranger stumbles into a brotherhood guarding the Holy Grail. Suzanne Chaundy directs Wagner’s final opera, with Anthony Negus conducting Melbourne Opera’s chorus and orchestra.",
+    "zh": "一位年轻人误入守护圣杯的骑士团。苏珊娜·昌迪执导瓦格纳最后一部歌剧，安东尼·内格斯执棒墨尔本歌剧院的合唱团与乐团。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/parsifal",
+    "checkedAt": "2026-12-25"
+  },
+  "luke-mcgregor-micf-2027": {
+    "en": "Luke McGregor imagines a year in which all the problems that keep him awake have been solved, including the price of petrol and the power of billionaires.",
+    "zh": "卢克·麦格雷戈想象了一个万事大吉的新年，油价和亿万富翁的影响力，似乎都不用再操心了。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/luke-mcgregor",
+    "checkedAt": "2026-12-25"
+  },
+  "tommy-little-micf-2027": {
+    "en": "Faced with an unexpected stretch of free time, Tommy Little turns his most spectacular setbacks into an hour of stand-up.",
+    "zh": "突然多出一大段空闲时间，汤米·利特尔干脆把生活中最狼狈的经历写成一小时的单口喜剧。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/tommy-little",
+    "checkedAt": "2026-12-25"
+  },
+  "anne-edmonds-micf-2027": {
+    "en": "Anne Edmonds returns to stand-up with a question for the room. Does anyone else feel as though the end of the world might be just around the corner?",
+    "zh": "安妮·埃德蒙兹带着新的单口专场回归。她有个问题想和观众聊聊，难道只有她觉得世界末日就快到了？",
+    "sourceUrl": "https://marrinergroup.com.au/shows/anne-edmonds",
+    "checkedAt": "2026-12-25"
+  },
+  "dirty-diamonds-mtc": {
+    "en": "A bag of stolen diamonds draws Emma, a Kalkadoon forensic investigator, and Jordan, a Noongar DJ, into a chase from Perth to the Kimberley. Their search for the truth leads them back to family secrets.",
+    "zh": "一腰包失窃的钻石，把卡尔卡杜恩族法证调查员艾玛和努恩加族 DJ 乔丹卷入一场追逐。两人从珀斯一路追到金伯利，追查的线索竟牵出家中的秘密。",
+    "sourceUrl": "https://www.mtc.com.au/plays-and-tickets/whats-on/season-2027/dirty-diamonds",
+    "checkedAt": "2026-12-25"
+  },
+  "swan-lake-cape-mel": {
+    "en": "A curse turns Princess Odette into a swan. Cape Ballet brings the story of her love for Prince Siegfried and the betrayal that threatens it to the Princess Theatre.",
+    "zh": "诅咒让奥杰塔公主变成了天鹅。开普芭蕾舞团在公主剧院演绎她与齐格弗里德王子的爱情，以及让这份爱情面临考验的背叛。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/swan-lake",
+    "checkedAt": "2026-12-25"
+  },
+  "dinosaur-world-mel": {
+    "en": "Explorer Miranda leads an interactive journey through a prehistoric world, meeting lifelike dinosaur puppets along the way.",
+    "zh": "探险家 Miranda 带领观众踏上互动的史前旅程，一路遇见栩栩如生的恐龙木偶。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/dinosaur-world-live",
+    "checkedAt": "2026-12-25"
+  }
+});
+
+Object.assign(SHOW_SYNOPSES, {
+  "happy-prince-darebin-vo": {
+    "en": "A jewelled statue and a swallow help the town’s struggling people by giving away the Prince’s riches, discovering the value of compassion and sacrifice.",
+    "zh": "镶满珠宝的王子雕像与一只燕子，将王子的财富送给镇上受苦的人们，在付出中发现同情与牺牲的价值。",
+    "sourceUrl": "https://www.victorianopera.com.au/production/the-happy-prince/",
+    "checkedAt": "2026-12-25"
   }
 });
