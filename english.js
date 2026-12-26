@@ -5604,3 +5604,313 @@ Object.assign(SHOW_SYNOPSES, {
     "checkedAt": "2026-12-25"
   }
 });
+
+EN_VENUES.enmore = "Historic Newtown theatre hosting live comedy, music and touring productions.";
+Object.assign(EN_SHOWS, {
+  "ensemble-midnight-murder-on-the-christmas-cruise-of-death": {
+    "desc": "After losing actors to a rival company, the Middling Cove Players stake their future on a murder mystery aboard a cruise ship. Their director wants the ship to capsize on stage.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Only individually confirmed starts are listed. Check the venue for further dates.",
+    "access": "Recommended for ages 12+. Occasional coarse language and water-based haze. Wheelchair access and a hearing loop are available. Selected performances have audio description.",
+    "duration": "135 minutes including interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-sleeping-dogs": {
+    "desc": "Film director Max is about to receive a lifetime achievement award. In David Williamson’s satire, the occasion gives his family a chance to reopen some unfinished business.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 12+. Mature themes and occasional coarse language. Wheelchair access and a hearing loop are available. Selected performances have audio description.",
+    "duration": "110 minutes including interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-life-x-3": {
+    "desc": "Two guests turn up for dinner a day early, to find there is no dinner. Yasmina Reza plays out the same evening three times, with a different outcome for the two couples each time.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 14+. Mature themes and occasional coarse language. Wheelchair access and a hearing loop are available. Selected performances have audio description.",
+    "duration": "90 minutes without interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-split-ends": {
+    "desc": "In Warragamba, Beety’s beauty salon is where locals swap secrets. Brittanie Shipway’s comedy follows the regulars as they reconsider what they want from life.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 12+. Mature themes and coarse language. Wheelchair access and a hearing loop are available. Selected performances have audio description.",
+    "duration": "90 minutes without interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-end-of-the-rainbow": {
+    "desc": "London, 1968. Judy Garland prepares for a run of concerts at the Talk of the Town nightclub. Peter Quilter’s play follows her backstage as the pressure of a comeback builds.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 14+. Mature themes and coarse language. Wheelchair access and a hearing loop are available. Selected performances have audio description.",
+    "duration": "150 minutes including interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-hedda-gabler": {
+    "desc": "Hedda feels trapped in her marriage. The return of an old acquaintance offers her a chance to shape somebody else’s future. Mark Kilmurry directs Henrik Ibsen’s play.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 14+. Mature themes. Wheelchair access and a hearing loop are available. Selected performances have audio description.",
+    "duration": "140 minutes including interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-money-and-friends": {
+    "desc": "Four couples return to the same seaside retreat every year. When Peter runs into financial trouble, David Williamson’s comedy asks how far his friends will go to help.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Venue and ticket information",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 14+. Mature themes and coarse language. Wheelchair access and a hearing loop are available. Selected performances have audio description. The theatre lists second-half subscriptions. Check its announcements for single-ticket sales.",
+    "duration": "120 minutes including interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-bombshells-2": {
+    "desc": "Sharon Millerchip plays five women in Joanna Murray-Smith’s solo show, moving between the relentless cheer of a flight attendant and the frayed nerves of a mother.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Venue and ticket information",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 14+. Mature themes and occasional coarse language. Wheelchair access and a hearing loop are available. Selected performances have audio description. The theatre lists second-half subscriptions. Check its announcements for single-ticket sales.",
+    "duration": "90 minutes without interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-the-year-in-tatters-2027-revue": {
+    "desc": "The Tatters team returns to Ensemble with a new satirical revue revisiting the triumphs and embarrassments of Australian cultural life in 2027.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Venue and ticket information",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 14+. Mature themes and occasional coarse language. Wheelchair access and a hearing loop are available. Selected performances have audio description. The theatre lists second-half subscriptions. Check its announcements for single-ticket sales.",
+    "duration": "80 minutes without interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-fallen-angels": {
+    "desc": "Two friends open the champagne while their husbands are away. A former lover may be about to call, and both women have a history with him in Noël Coward’s comedy.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Venue and ticket information",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 14+. Mature themes. Wheelchair access and a hearing loop are available. Selected performances have audio description. The theatre lists second-half subscriptions. Check its announcements for single-ticket sales.",
+    "duration": "120 minutes including interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "ensemble-joyful-and-triumphant": {
+    "desc": "Robert Lord follows the Bishop family through four decades of Christmas gatherings. Familiar decorations reappear as old grievances and loyalties take new forms.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Venue and ticket information",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Recommended for ages 12+. Mature themes and occasional coarse language. Wheelchair access and a hearing loop are available. Selected performances have audio description. The theatre lists second-half subscriptions. Check its announcements for single-ticket sales.",
+    "duration": "155 minutes including interval",
+    "imageCredit": "Official artwork · Ensemble Theatre"
+  },
+  "kxt-wolfie-2027": {
+    "desc": "Twins Z and A are separated at birth. One is adopted and the other raised by wolves. Ross Willis pieces their stories together in a dark fairy tale.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "The theatre and foyer are wheelchair accessible. Contact KXT in advance if you need assistance. Latecomers will not be admitted.",
+    "duration": "The ticket calendar allows 90 minutes per listing",
+    "imageCredit": "Official artwork · Virginia Plain"
+  },
+  "kxt-the-flesh-2027": {
+    "desc": "Pat and partner Sybil are enduring months of cancer treatment when Pat’s ex arrives with a book promising a cure. Its teachings lead Pat into a strange chapter of their family history.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Only individually confirmed starts are listed. Check the venue for further dates.",
+    "access": "The theatre and foyer are wheelchair accessible. Contact KXT in advance if you need assistance. Latecomers will not be admitted.",
+    "duration": "The ticket calendar allows 90 minutes per listing",
+    "imageCredit": "Official artwork · KXT on Broadway"
+  },
+  "kxt-bogqueen-2027": {
+    "desc": "As a drought stretches into its third year, newcomer Moddi wants to become Cunnamulla’s first drag king. Grace Wilson’s play follows the search for a stage and a voice in a small town.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Only individually confirmed starts are listed. Check the venue for further dates.",
+    "access": "The theatre and foyer are wheelchair accessible. Contact KXT in advance if you need assistance. Latecomers will not be admitted.",
+    "duration": "The three previews shown here are each scheduled for 90 minutes",
+    "imageCredit": "Official artwork · Good Time Theatrics"
+  },
+  "jonathan-pie-enmore": {
+    "desc": "Fictional news reporter Jonathan Pie brings his off-camera rants to the stage in a survival guide to political upheaval, climate anxiety and artificial intelligence.",
+    "priceText": "See official ticket information",
+    "bookingLabel": "Official tickets",
+    "schedule": "Times follow the official listings. Check the box office for availability.",
+    "access": "Accessible places are limited. Contact the Enmore Theatre box office in advance.",
+    "duration": "Check with the venue",
+    "imageCredit": "Official artwork · Bohm Presents"
+  }
+});
+Object.assign(SHOW_SYNOPSES, {
+  "ensemble-midnight-murder-on-the-christmas-cruise-of-death": {
+    "zh": "业余剧团的演员纷纷跳槽。为挽救剧团，导演决定排一出邮轮谋杀案，还要让整艘船在台上翻过来。",
+    "en": "After losing actors to a rival company, the Middling Cove Players stake their future on a murder mystery aboard a cruise ship. Their director wants the ship to capsize on stage.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/midnight-murder-on-the-christmas-cruise-of-death/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-sleeping-dogs": {
+    "zh": "昔日风光的电影导演马克斯即将获颁终身成就奖，一家人却在这时翻起旧账。戴维·威廉森以讽刺喜剧追问，一份荣誉能遮住多少往事。",
+    "en": "Film director Max is about to receive a lifetime achievement award. In David Williamson’s satire, the occasion gives his family a chance to reopen some unfinished business.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/sleeping-dogs/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-life-x-3": {
+    "zh": "两位客人比约定早到一天，家里没有晚餐。雅丝米娜·雷扎让这场尴尬的聚会重演三次，每次都把两对夫妻带向不同的结局。",
+    "en": "Two guests turn up for dinner a day early, to find there is no dinner. Yasmina Reza plays out the same evening three times, with a different outcome for the two couples each time.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/life-x-3/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-split-ends": {
+    "zh": "在瓦拉甘巴小镇，比蒂的美发店是街坊交换秘密的地方。布里塔妮·希普韦让常客们在烫发和闲聊间，重新打量自己想过的生活。",
+    "en": "In Warragamba, Beety’s beauty salon is where locals swap secrets. Brittanie Shipway’s comedy follows the regulars as they reconsider what they want from life.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/split-ends/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-end-of-the-rainbow": {
+    "zh": "1968 年的伦敦，朱迪·加兰准备在夜总会连开多场演唱会。彼得·奎尔特的舞台剧跟随她走进后台，写出她为重返舞台付出的代价。",
+    "en": "London, 1968. Judy Garland prepares for a run of concerts at the Talk of the Town nightclub. Peter Quilter’s play follows her backstage as the pressure of a comeback builds.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/end-of-the-rainbow/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-hedda-gabler": {
+    "zh": "海达困在令她窒息的婚姻里，想重新掌握自己的生活。旧识归来，她开始插手别人的命运。马克·基尔默里执导易卜生的剧作。",
+    "en": "Hedda feels trapped in her marriage. The return of an old acquaintance offers her a chance to shape somebody else’s future. Mark Kilmurry directs Henrik Ibsen’s play.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/hedda-gabler/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-money-and-friends": {
+    "zh": "四对伴侣年年到海边度假。彼得陷入财务危机后，老友们必须决定愿意为彼此付出多少。戴维·威廉森写下这场人情考验。",
+    "en": "Four couples return to the same seaside retreat every year. When Peter runs into financial trouble, David Williamson’s comedy asks how far his friends will go to help.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/money-and-friends/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-bombshells-2": {
+    "zh": "从笑脸迎人的空乘到快撑不住的母亲，莎伦·米勒奇普一人分饰五名女性，讲述她们各自生活中失去平衡的时刻。",
+    "en": "Sharon Millerchip plays five women in Joanna Murray-Smith’s solo show, moving between the relentless cheer of a flight attendant and the frayed nerves of a mother.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/bombshells-2/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-the-year-in-tatters-2027-revue": {
+    "zh": "《Tatters》团队重返 Ensemble，在全新的年度讽刺秀里，重访 2027 年澳大利亚文化生活的高光与尴尬时刻。",
+    "en": "The Tatters team returns to Ensemble with a new satirical revue revisiting the triumphs and embarrassments of Australian cultural life in 2027.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/the-year-in-tatters-2027-revue/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-fallen-angels": {
+    "zh": "丈夫们刚出门，两位好友就开了香槟。一名可能登门的旧情人让她们坐立难安，因为两人当年爱上的是同一个男人。",
+    "en": "Two friends open the champagne while their husbands are away. A former lover may be about to call, and both women have a history with him in Noël Coward’s comedy.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/fallen-angels/",
+    "checkedAt": "2026-12-26"
+  },
+  "ensemble-joyful-and-triumphant": {
+    "zh": "比肖普一家每年圣诞节都聚在一起。罗伯特·洛德用跨越四十年的家庭聚会，写出亲人之间的摩擦、牵挂与变化。",
+    "en": "Robert Lord follows the Bishop family through four decades of Christmas gatherings. Familiar decorations reappear as old grievances and loyalties take new forms.",
+    "sourceUrl": "https://www.ensemble.com.au/shows/joyful-and-triumphant/",
+    "checkedAt": "2026-12-26"
+  },
+  "kxt-wolfie-2027": {
+    "zh": "双胞胎 Z 和 A 出生后便分开，一个被人收养，另一个由狼养大。罗斯·威利斯把姐妹俩的记忆碎片拼成一则黑色童话。",
+    "en": "Twins Z and A are separated at birth. One is adopted and the other raised by wolves. Ross Willis pieces their stories together in a dark fairy tale.",
+    "sourceUrl": "https://www.kingsxtheatre.com/wolfie",
+    "checkedAt": "2026-12-26"
+  },
+  "kxt-the-flesh-2027": {
+    "zh": "帕特和伴侣西比尔熬过数月的癌症治疗。前任弗里达带来一本声称能治病的书，意外牵出帕特家族的秘密。",
+    "en": "Pat and partner Sybil are enduring months of cancer treatment when Pat’s ex arrives with a book promising a cure. Its teachings lead Pat into a strange chapter of their family history.",
+    "sourceUrl": "https://www.kingsxtheatre.com/the-flesh",
+    "checkedAt": "2026-12-26"
+  },
+  "kxt-bogqueen-2027": {
+    "zh": "旱灾进入第三年，刚搬到坎纳穆拉的莫迪决定成为镇上的第一位变装国王。在格蕾丝·威尔逊的剧作中，舞台成了莫迪发声的地方。",
+    "en": "As a drought stretches into its third year, newcomer Moddi wants to become Cunnamulla’s first drag king. Grace Wilson’s play follows the search for a stage and a voice in a small town.",
+    "sourceUrl": "https://www.kingsxtheatre.com/bogqueen",
+    "checkedAt": "2026-12-26"
+  },
+  "jonathan-pie-enmore": {
+    "zh": "虚构记者乔纳森·派把镜头外的牢骚带上舞台，借一场末日生存指南，调侃政治、气候危机和人工智能。",
+    "en": "Fictional news reporter Jonathan Pie brings his off-camera rants to the stage in a survival guide to political upheaval, climate anxiety and artificial intelligence.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/jonathan-pie/",
+    "checkedAt": "2026-12-26"
+  }
+});
+
+Object.assign(SHOW_SYNOPSES, {
+  "stone-yard-devotional-malthouse-2027": {
+    "en": "A woman leaves her old life behind and joins a community of nuns near her childhood home. She settles into the rhythms of prayer and work until the outside world intrudes. Joanna Murray-Smith adapts Charlotte Wood’s novel.",
+    "zh": "一名女子告别旧生活，来到故乡附近的修道院，与修女们一同祈祷、劳作。就在她逐渐习惯这份平静时，外面的世界又闯了进来。乔安娜·默里-史密斯改编自夏洛特·伍德的小说。",
+    "sourceUrl": "https://www.malthousetheatre.com.au/whats-on/season-2027/stone-yard-devotional",
+    "checkedAt": "2026-12-26"
+  },
+  "magic-sing-pinoy-pop-power-malthouse-2027": {
+    "en": "Victoria Falconer and Dean Bryant trace the songs passed around the karaoke microphone at Filipino family parties. Pop ballads carry stories of political upheaval, migration and the search for a voice far from home.",
+    "zh": "在菲律宾人的家庭聚会上，一支卡拉 OK 麦克风传来传去。维多利亚·法尔科纳与迪恩·布莱恩特借一首首流行情歌，讲述政治变迁、移民经历和远离家乡的人如何唱出自己的声音。",
+    "sourceUrl": "https://www.malthousetheatre.com.au/whats-on/season-2027/magic-sing-pinoy-pop-power",
+    "checkedAt": "2026-12-26"
+  },
+  "the-turn-of-the-screw-malthouse-2027": {
+    "en": "A penniless newcomer to London takes a job caring for two children at Bly Manor. As her account grows stranger, the audience must decide how much to believe. Tuuli Narkle performs Keziah Warner’s solo adaptation of Henry James.",
+    "zh": "初到伦敦的年轻女子身无分文，接受了一份在布莱庄园照顾两个孩子的工作。她讲述的遭遇愈发离奇，观众得自己判断她的话是否可信。凯齐娅·沃纳根据亨利·詹姆斯的小说改编，图利·纳克尔独演。",
+    "sourceUrl": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-turn-of-the-screw",
+    "checkedAt": "2026-12-26"
+  },
+  "jackpot-malthouse-2027": {
+    "en": "After their father’s wake, sisters Robyn and Tess sit down to decide who will care for their mother. Over a bottle of whisky, the gulf between a homeowner and a struggling filmmaker turns a family conversation into a negotiation.",
+    "zh": "父亲的葬礼结束后，罗宾和苔丝两姐妹坐下来商量谁来照顾母亲。一个已有自己的大房子，一个拍纪录片入不敷出。一瓶威士忌还没喝完，姐妹谈心就变成了一场谈判。",
+    "sourceUrl": "https://www.malthousetheatre.com.au/whats-on/season-2027/jackpot",
+    "checkedAt": "2026-12-26"
+  },
+  "lucy-malthouse-2027": {
+    "en": "Sam meets Lucy soon after the birth of his niece, also called Lucy, helps him through a dark time. He takes the coincidence as a sign. As they fall in love, Sam begins to recognise a familiar despair in his partner.",
+    "zh": "小侄女露西的出生帮萨姆走出了低谷。没过多久，他遇见另一个叫露西的人，相信这是命运的安排。两人坠入爱河后，萨姆却在恋人身上看到了自己熟悉的绝望。",
+    "sourceUrl": "https://www.malthousetheatre.com.au/whats-on/season-2027/lucy",
+    "checkedAt": "2026-12-26"
+  },
+  "gone-with-the-wind-malthouse-2027": {
+    "en": "Scarlett O’Hara would much rather go to parties than talk politics. An election sends the men off to fight and puts her comfortable life in jeopardy. Bloomshed reimagines Margaret Mitchell’s romance as a satire of Australian politics.",
+    "zh": "斯嘉丽·奥哈拉宁可参加舞会，也不愿谈论政治。一场大选把男人们送上战场，也打乱了她安逸的生活。Bloomshed 剧团把玛格丽特·米切尔的爱情故事改编成一出澳大利亚政治讽刺剧。",
+    "sourceUrl": "https://www.malthousetheatre.com.au/whats-on/season-2027/gone-with-the-wind",
+    "checkedAt": "2026-12-26"
+  },
+  "black-coffee-1812": {
+    "en": "A scientist has been murdered and his secret formula has vanished. Hercule Poirot must untangle the stories of a houseful of suspects in Agatha Christie’s mystery, directed by Erin O’Hare.",
+    "zh": "一名科学家遇害，他的秘密配方也不翼而飞。面对满屋各怀心事的嫌疑人，赫尔克里·波洛得从相互矛盾的说辞里找出真相。埃琳·奥黑尔执导阿加莎·克里斯蒂的悬疑剧。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/black-coffee/",
+    "checkedAt": "2026-12-26"
+  },
+  "soldier-boy-malvern": {
+    "en": "Fourteen-year-old Jim Martin is determined to leave Hawthorn and enlist in the First World War. Anthony Hill’s play follows him from Melbourne to Gallipoli, where the reality of war catches up with his dream of adventure.",
+    "zh": "十四岁的吉姆·马丁一心想离开霍索恩，报名参加第一次世界大战。安东尼·希尔的剧作跟随他从墨尔本走向加里波利，亲历战争如何击碎少年对冒险的憧憬。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/soldier-boy/",
+    "checkedAt": "2026-12-26"
+  },
+  "calendar-girls-peridot": {
+    "en": "After Annie loses her husband to leukaemia, Chris proposes a calendar to help raise money for the hospital. The women of their Yorkshire village soon find themselves posing for a very different set of photographs.",
+    "zh": "安妮的丈夫因白血病去世后，好友克里斯提议制作日历，为医院筹款。约克郡村里的妇女们走到镜头前，拍下了一组出人意料的照片。",
+    "sourceUrl": "https://www.peridot.com.au/season-one",
+    "checkedAt": "2026-12-26"
+  },
+  "stranger-sings-round": {
+    "en": "In Hawkins, Indiana, a child goes missing and the adults seem to be looking the wrong way. This musical parody revisits the mysteries of Stranger Things with 1980s synths, dancing monsters and a second chance for Barb.",
+    "zh": "印第安纳州的霍金斯镇上，一个孩子失踪了，大人们却没抓住重点。这部音乐喜剧用八十年代的合成器、跳舞的怪兽和芭布的另一次机会，重新演绎《怪奇物语》的悬案。",
+    "sourceUrl": "https://www.theround.com.au/StrangerSings",
+    "checkedAt": "2026-12-26"
+  },
+  "jonathan-pie-mel-2027": {
+    "en": "Fictional news reporter Jonathan Pie tries to make sense of the end of the world. His survival guide takes in political division, artificial intelligence and a rapidly changing climate.",
+    "zh": "虚构新闻记者乔纳森·派试图弄明白世界为何走到了末日边缘。他的喜剧生存指南从政治分歧谈到人工智能和气候危机。",
+    "sourceUrl": "https://www.melbournerecital.com.au/whats-on/current-productions/jonathan-pie",
+    "checkedAt": "2026-12-26"
+  }
+});
+
+Object.assign(EN_LABELS, {
+  "官方购票": "Official tickets",
+  "剧院购票信息": "Theatre ticket information",
+  "口述影像": "Audio Described",
+  "口述影像及问答": "Audio Described Q&A",
+  "演后问答": "Q&A",
+  "青少年免费": "Free Teen",
+  "预演（核对时售罄）": "Preview Sold out"
+});

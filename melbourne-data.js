@@ -14877,3 +14877,789 @@ MELBOURNE_SHOWS.push({
   "detailChecked": true
 });
 MELBOURNE_VENUE_NOTES_ZH["mel-darebin"]="位于墨尔本北郊普雷斯顿的表演艺术中心。";
+
+
+MELBOURNE_VENUES.push({
+  "id": "mel-recital-centre",
+  "name": "Melbourne Recital Centre",
+  "address": "31 Sturt Street, Southbank VIC 3006",
+  "area": "Southbank",
+  "url": "https://www.melbournerecital.com.au/",
+  "programme": "https://www.melbournerecital.com.au/whats-on/",
+  "note": "A performance venue on Sturt Street in Southbank."
+});
+MELBOURNE_VENUE_NOTES_ZH["mel-recital-centre"]="位于南岸斯特尔特街的演出场馆。";
+MELBOURNE_SHOWS.push(...[
+  {
+    "id": "stone-yard-devotional-malthouse-2027",
+    "title": "Stone Yard Devotional",
+    "venue": "mel-malthouse",
+    "genre": "话剧",
+    "company": "Malthouse Theatre in association with Jacaranda Productions",
+    "scale": "专业制作",
+    "start": "2027-06-04",
+    "end": "2027-06-26",
+    "source": "https://www.malthousetheatre.com.au/whats-on/season-2027/stone-yard-devotional",
+    "booking": "https://www.malthousetheatre.com.au/whats-on/season-2027/stone-yard-devotional",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://cms.malthousetheatre.com.au/media/lw1dwfoc/stone-yard-devotional.png?anchor=center&mode=crop&width=768&height=340&format=png&quality=90",
+    "imageSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/stone-yard-devotional",
+    "desc": "A woman leaves her old life behind and joins a community of nuns near her childhood home. She settles into the rhythms of prayer and work until the outside world intrudes. Joanna Murray-Smith adapts Charlotte Wood’s novel.",
+    "descZh": "一名女子告别旧生活，来到故乡附近的修道院，与修女们一同祈祷、劳作。就在她逐渐习惯这份平静时，外面的世界又闯了进来。乔安娜·默里-史密斯改编自夏洛特·伍德的小说。",
+    "sessions": [
+      [
+        "2027-06-04",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-06-05",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-06-07",
+        "18:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-06-08",
+        "18:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-06-15",
+        "18:30",
+        "Time to Talk",
+        "演后谈场次"
+      ],
+      [
+        "2027-06-19",
+        "14:00",
+        "Captioned",
+        "字幕场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$49–95",
+    "calendarSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/stone-yard-devotional",
+    "calendarCheckedAt": "2026-12-26T01:00:04.635835+00:00",
+    "space": "Merlyn Theatre",
+    "evidenceUrls": [
+      "https://www.malthousetheatre.com.au/whats-on/season-2027/stone-yard-devotional",
+      "https://tickets.malthousetheatre.com.au/production/10604"
+    ]
+  },
+  {
+    "id": "magic-sing-pinoy-pop-power-malthouse-2027",
+    "title": "MAGIC SING: Pinoy Pop Power!",
+    "venue": "mel-malthouse",
+    "genre": "歌舞秀",
+    "company": "Malthouse Theatre",
+    "scale": "专业制作",
+    "start": "2027-07-07",
+    "end": "2027-07-10",
+    "source": "https://www.malthousetheatre.com.au/whats-on/season-2027/magic-sing-pinoy-pop-power",
+    "booking": "https://www.malthousetheatre.com.au/whats-on/season-2027/magic-sing-pinoy-pop-power",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://cms.malthousetheatre.com.au/media/rpok3vnj/magic-sing.png?anchor=center&mode=crop&width=768&height=340&format=png&quality=90",
+    "imageSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/magic-sing-pinoy-pop-power",
+    "desc": "Victoria Falconer and Dean Bryant trace the songs passed around the karaoke microphone at Filipino family parties. Pop ballads carry stories of political upheaval, migration and the search for a voice far from home.",
+    "descZh": "在菲律宾人的家庭聚会上，一支卡拉 OK 麦克风传来传去。维多利亚·法尔科纳与迪恩·布莱恩特借一首首流行情歌，讲述政治变迁、移民经历和远离家乡的人如何唱出自己的声音。",
+    "sessions": [
+      [
+        "2027-07-10",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$49–95",
+    "calendarSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/magic-sing-pinoy-pop-power",
+    "calendarCheckedAt": "2026-12-26T00:59:59.124185+00:00",
+    "space": "Merlyn Theatre",
+    "evidenceUrls": [
+      "https://www.malthousetheatre.com.au/whats-on/season-2027/magic-sing-pinoy-pop-power",
+      "https://tickets.malthousetheatre.com.au/production/10633"
+    ]
+  },
+  {
+    "id": "the-turn-of-the-screw-malthouse-2027",
+    "title": "The Turn of the Screw",
+    "venue": "mel-malthouse",
+    "genre": "话剧",
+    "company": "Malthouse Theatre",
+    "scale": "专业制作",
+    "start": "2027-07-23",
+    "end": "2027-08-21",
+    "source": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-turn-of-the-screw",
+    "booking": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-turn-of-the-screw",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://cms.malthousetheatre.com.au/media/r3ph4goo/the-turn-of-the-screw.png?anchor=center&mode=crop&width=768&height=340&format=png&quality=90",
+    "imageSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-turn-of-the-screw",
+    "desc": "A penniless newcomer to London takes a job caring for two children at Bly Manor. As her account grows stranger, the audience must decide how much to believe. Tuuli Narkle performs Keziah Warner’s solo adaptation of Henry James.",
+    "descZh": "初到伦敦的年轻女子身无分文，接受了一份在布莱庄园照顾两个孩子的工作。她讲述的遭遇愈发离奇，观众得自己判断她的话是否可信。凯齐娅·沃纳根据亨利·詹姆斯的小说改编，图利·纳克尔独演。",
+    "sessions": [
+      [
+        "2027-07-23",
+        "19:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-07-24",
+        "19:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-07-26",
+        "19:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-07-27",
+        "19:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-07-31",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-08-03",
+        "19:00",
+        "Time to Talk",
+        "演后谈场次"
+      ],
+      [
+        "2027-08-07",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-08-21",
+        "13:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$49–95",
+    "calendarSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/the-turn-of-the-screw",
+    "calendarCheckedAt": "2026-12-26T01:00:16.023773+00:00",
+    "space": "Beckett Theatre",
+    "evidenceUrls": [
+      "https://www.malthousetheatre.com.au/whats-on/season-2027/the-turn-of-the-screw",
+      "https://tickets.malthousetheatre.com.au/production/10738"
+    ]
+  },
+  {
+    "id": "jackpot-malthouse-2027",
+    "title": "Jackpot",
+    "venue": "mel-malthouse",
+    "genre": "话剧",
+    "company": "Malthouse Theatre",
+    "scale": "专业制作",
+    "start": "2027-08-13",
+    "end": "2027-09-04",
+    "source": "https://www.malthousetheatre.com.au/whats-on/season-2027/jackpot",
+    "booking": "https://www.malthousetheatre.com.au/whats-on/season-2027/jackpot",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://cms.malthousetheatre.com.au/media/33ipw4ng/jackpot.png?anchor=center&mode=crop&width=768&height=340&format=png&quality=90",
+    "imageSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/jackpot",
+    "desc": "After their father’s wake, sisters Robyn and Tess sit down to decide who will care for their mother. Over a bottle of whisky, the gulf between a homeowner and a struggling filmmaker turns a family conversation into a negotiation.",
+    "descZh": "父亲的葬礼结束后，罗宾和苔丝两姐妹坐下来商量谁来照顾母亲。一个已有自己的大房子，一个拍纪录片入不敷出。一瓶威士忌还没喝完，姐妹谈心就变成了一场谈判。",
+    "sessions": [
+      [
+        "2027-08-13",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-08-14",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-08-16",
+        "18:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-08-17",
+        "18:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-08-24",
+        "18:30",
+        "Time to Talk",
+        "演后谈场次"
+      ],
+      [
+        "2027-08-28",
+        "14:00",
+        "Captioned",
+        "字幕场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$49–95",
+    "calendarSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/jackpot",
+    "calendarCheckedAt": "2026-12-26T00:59:47.677365+00:00",
+    "space": "Merlyn Theatre",
+    "evidenceUrls": [
+      "https://www.malthousetheatre.com.au/whats-on/season-2027/jackpot",
+      "https://tickets.malthousetheatre.com.au/production/10641"
+    ]
+  },
+  {
+    "id": "lucy-malthouse-2027",
+    "title": "LUCY",
+    "venue": "mel-malthouse",
+    "genre": "话剧",
+    "company": "Malthouse Theatre",
+    "scale": "专业制作",
+    "start": "2027-09-17",
+    "end": "2027-10-09",
+    "source": "https://www.malthousetheatre.com.au/whats-on/season-2027/lucy",
+    "booking": "https://www.malthousetheatre.com.au/whats-on/season-2027/lucy",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://cms.malthousetheatre.com.au/media/netomhmu/lucy.png?anchor=center&mode=crop&width=768&height=340&format=png&quality=90",
+    "imageSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/lucy",
+    "desc": "Sam meets Lucy soon after the birth of his niece, also called Lucy, helps him through a dark time. He takes the coincidence as a sign. As they fall in love, Sam begins to recognise a familiar despair in his partner.",
+    "descZh": "小侄女露西的出生帮萨姆走出了低谷。没过多久，他遇见另一个叫露西的人，相信这是命运的安排。两人坠入爱河后，萨姆却在恋人身上看到了自己熟悉的绝望。",
+    "sessions": [
+      [
+        "2027-09-17",
+        "19:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-09-18",
+        "19:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-09-20",
+        "19:00",
+        "Preview & Mob Night",
+        "预演暨 Mob Night"
+      ],
+      [
+        "2027-09-21",
+        "19:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-09-28",
+        "19:00",
+        "Time to Talk",
+        "演后谈场次"
+      ],
+      [
+        "2027-10-05",
+        "19:00",
+        "Relaxed performance",
+        "宽松场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$49–95",
+    "calendarSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/lucy",
+    "calendarCheckedAt": "2026-12-26T00:59:53.515026+00:00",
+    "space": "Beckett Theatre",
+    "evidenceUrls": [
+      "https://www.malthousetheatre.com.au/whats-on/season-2027/lucy",
+      "https://tickets.malthousetheatre.com.au/production/10665"
+    ]
+  },
+  {
+    "id": "gone-with-the-wind-malthouse-2027",
+    "title": "Gone with the Wind",
+    "venue": "mel-malthouse",
+    "genre": "话剧",
+    "company": "Bloomshed",
+    "scale": "专业制作",
+    "start": "2027-11-12",
+    "end": "2027-12-04",
+    "source": "https://www.malthousetheatre.com.au/whats-on/season-2027/gone-with-the-wind",
+    "booking": "https://www.malthousetheatre.com.au/whats-on/season-2027/gone-with-the-wind",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://cms.malthousetheatre.com.au/media/lnqjk3s1/gone-with-the-wind-new.png?anchor=center&mode=crop&width=768&height=340&format=png&quality=90",
+    "imageSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/gone-with-the-wind",
+    "desc": "Scarlett O’Hara would much rather go to parties than talk politics. An election sends the men off to fight and puts her comfortable life in jeopardy. Bloomshed reimagines Margaret Mitchell’s romance as a satire of Australian politics.",
+    "descZh": "斯嘉丽·奥哈拉宁可参加舞会，也不愿谈论政治。一场大选把男人们送上战场，也打乱了她安逸的生活。Bloomshed 剧团把玛格丽特·米切尔的爱情故事改编成一出澳大利亚政治讽刺剧。",
+    "sessions": [
+      [
+        "2027-11-12",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-11-13",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-11-15",
+        "18:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-11-16",
+        "18:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-11-23",
+        "18:30",
+        "Time to Talk",
+        "演后谈场次"
+      ],
+      [
+        "2027-11-27",
+        "14:00",
+        "Captioned",
+        "字幕场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$45–95",
+    "calendarSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/gone-with-the-wind",
+    "calendarCheckedAt": "2026-12-26T00:59:41.790240+00:00",
+    "space": "Merlyn Theatre",
+    "evidenceUrls": [
+      "https://www.malthousetheatre.com.au/whats-on/season-2027/gone-with-the-wind",
+      "https://tickets.malthousetheatre.com.au/production/10711"
+    ]
+  },
+  {
+    "id": "black-coffee-1812",
+    "title": "Black Coffee",
+    "venue": "mel-1812",
+    "genre": "话剧",
+    "company": "The 1812 Theatre",
+    "scale": "社区剧团",
+    "start": "2027-02-25",
+    "end": "2027-03-20",
+    "source": "https://vdl.org.au/vdl-play/black-coffee/",
+    "booking": "https://www.1812theatre.com.au/2027-season/black-coffee/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://www.1812theatre.com.au/wp-content/uploads/2026/10/01-Black-Coffee-scaled.png",
+    "imageSource": "https://www.1812theatre.com.au/2027-season/",
+    "desc": "A scientist has been murdered and his secret formula has vanished. Hercule Poirot must untangle the stories of a houseful of suspects in Agatha Christie’s mystery, directed by Erin O’Hare.",
+    "descZh": "一名科学家遇害，他的秘密配方也不翼而飞。面对满屋各怀心事的嫌疑人，赫尔克里·波洛得从相互矛盾的说辞里找出真相。埃琳·奥黑尔执导阿加莎·克里斯蒂的悬疑剧。",
+    "sessions": [
+      [
+        "2027-02-25",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-28",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-03",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-04",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-07",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-14",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$27–30",
+    "calendarSource": "https://vdl.org.au/vdl-play/black-coffee/",
+    "calendarCheckedAt": "2026-12-26T00:59:49.917368+00:00",
+    "space": "The Lowe Auditorium",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/black-coffee/",
+      "https://www.1812theatre.com.au/2027-season/black-coffee/",
+      "https://www.1812theatre.com.au/2027-season/"
+    ]
+  },
+  {
+    "id": "soldier-boy-malvern",
+    "title": "Soldier Boy",
+    "venue": "mel-malvern",
+    "genre": "话剧",
+    "company": "Malvern Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-02-12",
+    "end": "2027-02-27",
+    "source": "https://vdl.org.au/vdl-play/soldier-boy/",
+    "booking": "https://malverntheatre.com.au/book-tickets/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/09/Soldier-Boy-Image-250x360.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/soldier-boy/",
+    "desc": "Fourteen-year-old Jim Martin is determined to leave Hawthorn and enlist in the First World War. Anthony Hill’s play follows him from Melbourne to Gallipoli, where the reality of war catches up with his dream of adventure.",
+    "descZh": "十四岁的吉姆·马丁一心想离开霍索恩，报名参加第一次世界大战。安东尼·希尔的剧作跟随他从墨尔本走向加里波利，亲历战争如何击碎少年对冒险的憧憬。",
+    "sessions": [
+      [
+        "2027-02-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-24",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$22–29",
+    "calendarSource": "https://vdl.org.au/vdl-play/soldier-boy/",
+    "calendarCheckedAt": "2026-12-26T01:00:17.834055+00:00",
+    "space": "",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/soldier-boy/",
+      "https://malverntheatre.com.au/book-tickets/"
+    ]
+  },
+  {
+    "id": "calendar-girls-peridot",
+    "title": "Calendar Girls",
+    "venue": "mel-clayton",
+    "genre": "喜剧",
+    "company": "Peridot Theatre Inc.",
+    "scale": "社区剧团",
+    "start": "2027-02-18",
+    "end": "2027-02-28",
+    "source": "https://www.peridot.com.au/season-one",
+    "booking": "https://www.peridot.com.au/book-a-show",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/08/Calendar-girls-250x313.png",
+    "imageSource": "https://vdl.org.au/vdl-play/calendar-girls-9/",
+    "desc": "After Annie loses her husband to leukaemia, Chris proposes a calendar to help raise money for the hospital. The women of their Yorkshire village soon find themselves posing for a very different set of photographs.",
+    "descZh": "安妮的丈夫因白血病去世后，好友克里斯提议制作日历，为医院筹款。约克郡村里的妇女们走到镜头前，拍下了一组出人意料的照片。",
+    "sessions": [
+      [
+        "2027-02-18",
+        "20:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-02-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-28",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$30–35",
+    "calendarSource": "https://www.peridot.com.au/season-one",
+    "calendarCheckedAt": "2026-12-26T01:01:12.248678+00:00",
+    "space": "",
+    "evidenceUrls": [
+      "https://www.peridot.com.au/season-one",
+      "https://www.peridot.com.au/book-a-show",
+      "https://vdl.org.au/vdl-play/calendar-girls-9/",
+      "https://www.peridot.com.au/"
+    ]
+  },
+  {
+    "id": "stranger-sings-round",
+    "title": "Stranger Sings! The Parody Musical",
+    "venue": "mel-round",
+    "genre": "音乐剧",
+    "company": "FollowSpot Theatre Company",
+    "scale": "独立制作",
+    "start": "2027-01-15",
+    "end": "2027-01-23",
+    "source": "https://www.theround.com.au/StrangerSings",
+    "booking": "https://tickets.theround.com.au/tiny/StrangerSings",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://www.theround.com.au/sites/theround/files/styles/metatag_image_default/public/2026-10/ssfs_939x512.jpg?itok=coBdfqYu",
+    "imageSource": "https://www.theround.com.au/StrangerSings",
+    "desc": "In Hawkins, Indiana, a child goes missing and the adults seem to be looking the wrong way. This musical parody revisits the mysteries of Stranger Things with 1980s synths, dancing monsters and a second chance for Barb.",
+    "descZh": "印第安纳州的霍金斯镇上，一个孩子失踪了，大人们却没抓住重点。这部音乐喜剧用八十年代的合成器、跳舞的怪兽和芭布的另一次机会，重新演绎《怪奇物语》的悬案。",
+    "sessions": [
+      [
+        "2027-01-15",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-17",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-01-22",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$52–55",
+    "calendarSource": "https://www.theround.com.au/StrangerSings",
+    "calendarCheckedAt": "2026-12-26T00:59:35.855969+00:00",
+    "space": "The Round – Studio",
+    "evidenceUrls": [
+      "https://www.theround.com.au/StrangerSings",
+      "https://www.theround.com.au/whats-on"
+    ],
+    "duration": "Approx. 2 hours 30 minutes including interval"
+  },
+  {
+    "id": "jonathan-pie-mel-2027",
+    "title": "The End of the World According to Jonathan Pie",
+    "venue": "mel-recital-centre",
+    "genre": "喜剧",
+    "company": "Bohm Presents",
+    "scale": "商业巡演",
+    "start": "2027-02-22",
+    "end": "2027-02-22",
+    "source": "https://www.melbournerecital.com.au/whats-on/current-productions/jonathan-pie",
+    "booking": "https://www.melbournerecital.com.au/whats-on/current-productions/jonathan-pie",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://api.melbournerecital.com.au/media/gmsdsbgx/jonathan-pie-desktop.jpg?anchor=center&mode=crop&width=1200&height=630&quality=90",
+    "imageSource": "https://www.melbournerecital.com.au/whats-on/current-productions/jonathan-pie",
+    "desc": "Fictional news reporter Jonathan Pie tries to make sense of the end of the world. His survival guide takes in political division, artificial intelligence and a rapidly changing climate.",
+    "descZh": "虚构新闻记者乔纳森·派试图弄明白世界为何走到了末日边缘。他的喜剧生存指南从政治分歧谈到人工智能和气候危机。",
+    "sessions": [
+      [
+        "2027-02-22",
+        "19:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-26",
+    "detailChecked": true,
+    "priceText": "A$79.90",
+    "calendarSource": "https://www.melbournerecital.com.au/whats-on/current-productions/jonathan-pie",
+    "calendarCheckedAt": "2026-12-26T01:02:09.296249+00:00",
+    "space": "",
+    "evidenceUrls": [
+      "https://www.melbournerecital.com.au/whats-on/current-productions/jonathan-pie",
+      "https://jonathanpie.com/",
+      "https://www.bohmpresents.com/current-events/show/jonathan-pie-2"
+    ],
+    "duration": "90 minutes, no interval"
+  }
+]);
