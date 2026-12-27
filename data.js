@@ -3538,15 +3538,15 @@ const SHOWS = [
     "venue": "lyric",
     "company": "GLOBAL CREATURES",
     "start": "2027-03-09",
-    "end": "2027-05-02",
+    "end": "2027-05-30",
     "price": null,
-    "priceText": "票价见官方售票页",
-    "priceNote": "Ticketmaster 接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "Moulin Rouge! The Musical 在Sydney Lyric上演，演期 2027-03-09 至 2027-05-02，官方售票页已公布 62 场。本条目由 Ticketmaster 官方售票页汇总，暂无官方剧情简介。",
-    "source": "https://www.ticketmaster.com.au/moulin-rouge-the-musical-australia-pyrmont-09-03-2027/event/1300644C7EAE399B",
-    "booking": "https://www.ticketmaster.com.au/moulin-rouge-the-musical-australia-pyrmont-09-03-2027/event/1300644C7EAE399B",
-    "bookingLabel": "官方场次与购票",
+    "priceText": "票价及余票见剧院官网",
+    "priceNote": "购票前请核对场次与票种。",
+    "duration": "155 分钟，含 20 分钟中场",
+    "desc": "巴兹·鲁赫曼的电影《红磨坊》被搬上音乐剧舞台。七十多首跨越一百六十年的歌曲交织在一起，唱出关于自由、美与爱的故事。",
+    "source": "https://www.sydneylyric.com.au/moulin-rouge-the-musical",
+    "booking": "https://www.sydneylyric.com.au/moulin-rouge-the-musical",
+    "bookingLabel": "剧院购票信息",
     "sessions": [
       [
         "2027-03-09",
@@ -3857,14 +3857,30 @@ const SHOWS = [
         "2027-05-02",
         "15:00",
         ""
+      ],
+      [
+        "2027-05-22",
+        "14:00",
+        "口述影像"
+      ],
+      [
+        "2027-05-30",
+        "15:00",
+        "澳洲手语传译"
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 62 场（2027-03-09 至 2027-05-02）。具体日期与时间见下方日历；不保证为全季总数。",
-    "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "schedule": "已核实 64 场。仅显示已确认的时间，尚未覆盖全部演期。",
+    "access": "5 月 22 日 14:00 提供口述影像，5 月 30 日 15:00 有澳洲手语传译。建议 12 岁以上，含频闪和烟火效果。",
+    "verifiedAt": "2026-12-27",
     "image": "https://foundation-prod.imgix.net/shows/headers/mrtm---sydney-lyric-and-ticketmaster-website-assets-v1-thumbnail-2048-x-1364-px.jpg",
-    "imageCredit": "官方宣传图 © Sydney Lyric"
+    "imageCredit": "官方宣传图 © Sydney Lyric",
+    "evidenceUrls": [
+      "https://www.sydneylyric.com.au/moulin-rouge-the-musical",
+      "https://www.ticketmaster.com.au/moulin-rouge-the-musical-australia-pyrmont-09-03-2027/event/1300644C7EAE399B"
+    ],
+    "imageSource": "https://www.ticketmaster.com.au/moulin-rouge-the-musical-australia-pyrmont-09-03-2027/event/1300644C7EAE399B",
+    "dateNote": "目前仅确认部分场次。5 月 30 日是已核实的最晚一场，最终闭幕日期待公布。"
   },
   {
     "id": "the-shark-is-broken",
@@ -4615,13 +4631,13 @@ const SHOWS = [
     "start": "2026-11-15",
     "end": "2027-01-03",
     "price": null,
-    "priceText": "票价见官方售票页",
-    "priceNote": "Ticketmaster 接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "Whispering Jack: The John Farnham Musical 在Roslyn Packer Theatre上演，演期 2026-11-15 至 2027-01-03，官方售票页已公布 57 场。本条目由 Ticketmaster 官方售票页汇总，暂无官方剧情简介。",
-    "source": "https://www.ticketmaster.com.au/whispering-jack-the-john-farnham-musical-millers-point-26-11-2026/event/1300643BDB3C92AD",
-    "booking": "https://www.ticketmaster.com.au/whispering-jack-the-john-farnham-musical-millers-point-26-11-2026/event/1300643BDB3C92AD",
-    "bookingLabel": "官方场次与购票",
+    "priceText": "成人票 A$160–260",
+    "priceNote": "12 月 27 日剧院标为售罄，可能临时放票。",
+    "duration": "约 150 分钟，含中场休息",
+    "desc": "1986 年，约翰·法纳姆在墨尔本郊区的一间车库里和新乐队录制专辑。这部音乐剧回到他事业的转折点，讲述一位为生计发愁的父亲如何重新赢得听众。",
+    "source": "https://www.sydneytheatre.com.au/whats-on/2026/productions/whispering-jack",
+    "booking": "https://www.sydneytheatre.com.au/whats-on/2026/productions/whispering-jack",
+    "bookingLabel": "剧院购票信息",
     "sessions": [
       [
         "2026-11-15",
@@ -4910,9 +4926,14 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 57 场（2026-11-15 至 2027-01-03）。具体日期与时间见下方日历；不保证为全季总数。",
-    "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20"
+    "schedule": "已核实 57 场。仅显示已确认的时间，尚未覆盖全部演期。",
+    "access": "含强烈音效、烟雾、粗口及烟酒和药物使用情节。",
+    "verifiedAt": "2026-12-27",
+    "evidenceUrls": [
+      "https://www.sydneytheatre.com.au/whats-on/2026/productions/whispering-jack",
+      "https://www.ticketmaster.com.au/whispering-jack-the-john-farnham-musical-millers-point-26-11-2026/event/1300643BDB3C92AD"
+    ],
+    "imageSource": "https://www.ticketmaster.com.au/whispering-jack-the-john-farnham-musical-millers-point-26-11-2026/event/1300643BDB3C92AD"
   },
   {
     "id": "the-addams-family",
@@ -5187,13 +5208,13 @@ const SHOWS = [
     "start": "2026-12-29",
     "end": "2026-12-29",
     "price": null,
-    "priceText": "票价见官方售票页",
-    "priceNote": "Ticketmaster 接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "2026 Sydney Comedy Revue 在State Theatre上演，演期 2026-12-29 至 2026-12-29，官方售票页已公布 1 场。本条目由 Ticketmaster 官方售票页汇总，暂无官方剧情简介。",
-    "source": "https://www.ticketmaster.com.au/2026-sydney-comedy-revue-sydney-29-12-2026/event/130064F4C4B7472C",
-    "booking": "https://www.ticketmaster.com.au/2026-sydney-comedy-revue-sydney-29-12-2026/event/130064F4C4B7472C",
-    "bookingLabel": "官方场次与购票",
+    "priceText": "票价及余票见剧院官网",
+    "priceNote": "购票前请核对场次与票种。",
+    "duration": "约 125 分钟，含中场",
+    "desc": "年底的喜剧拼盘由文斯·索伦蒂、扮演艾菲的玛丽·库斯塔斯和多位澳大利亚单口喜剧演员同台演出，节目包括政治讽刺和人物模仿。",
+    "source": "https://www.statetheatre.com.au/show-calendar/sydney-comedy-revue/",
+    "booking": "https://www.statetheatre.com.au/show-calendar/sydney-comedy-revue/",
+    "bookingLabel": "剧院购票信息",
     "sessions": [
       [
         "2026-12-29",
@@ -5201,13 +5222,17 @@ const SHOWS = [
         ""
       ]
     ],
-    "sessionsComplete": false,
-    "schedule": "已公布 1 场（2026-12-29 至 2026-12-29）。具体日期与时间见下方日历；不保证为全季总数。",
-    "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "sessionsComplete": true,
+    "schedule": "已核实 1 场。",
+    "access": "仅限 18 岁以上。20:30 开演，含粗口和成人内容。",
+    "verifiedAt": "2026-12-27",
     "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/07/28221958/ST_DIG_750x750_V1-copy.jpg",
     "imageSource": "https://www.statetheatre.com.au/show-calendar/sydney-comedy-revue/",
-    "imageCredit": "官方宣传图 © State Theatre"
+    "imageCredit": "官方宣传图 © State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/sydney-comedy-revue/",
+      "https://www.ticketmaster.com.au/2026-sydney-comedy-revue-sydney-29-12-2026/event/130064F4C4B7472C"
+    ]
   },
   {
     "id": "matt-mathews-not-what-i-ordered-world-tour",
@@ -5219,13 +5244,13 @@ const SHOWS = [
     "start": "2027-01-14",
     "end": "2027-01-15",
     "price": null,
-    "priceText": "票价见官方售票页",
-    "priceNote": "Ticketmaster 接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "Matt Mathews: Not What I Ordered World Tour 在State Theatre上演，演期 2027-01-14 至 2027-01-15，官方售票页已公布 2 场。本条目由 Ticketmaster 官方售票页汇总，暂无官方剧情简介。",
-    "source": "https://www.ticketmaster.com.au/matt-mathews-not-what-i-ordered-sydney-14-01-2027/event/130064AEA9667931",
-    "booking": "https://www.ticketmaster.com.au/matt-mathews-not-what-i-ordered-sydney-14-01-2027/event/130064AEA9667931",
-    "bookingLabel": "官方场次与购票",
+    "priceText": "票价及余票见剧院官网",
+    "priceNote": "购票前请核对场次与票种。",
+    "duration": "请查剧院公告",
+    "desc": "马特·马修斯从小镇风波讲到追梦路上那些尴尬的偶遇，拿计划赶不上变化的日子开涮。",
+    "source": "https://www.statetheatre.com.au/show-calendar/matt-mathews/",
+    "booking": "https://www.statetheatre.com.au/show-calendar/matt-mathews/",
+    "bookingLabel": "剧院购票信息",
     "sessions": [
       [
         "2027-01-14",
@@ -5238,13 +5263,17 @@ const SHOWS = [
         ""
       ]
     ],
-    "sessionsComplete": false,
-    "schedule": "已公布 2 场（2027-01-14 至 2027-01-15）。具体日期与时间见下方日历；不保证为全季总数。",
-    "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "sessionsComplete": true,
+    "schedule": "已核实 2 场。",
+    "access": "现场有专业拍摄。19:00 开演。",
+    "verifiedAt": "2026-12-27",
     "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/05/17231941/MATTMATHEWS-750x750-Clean.jpg",
     "imageSource": "https://www.statetheatre.com.au/show-calendar/matt-mathews/",
-    "imageCredit": "官方宣传图 © State Theatre"
+    "imageCredit": "官方宣传图 © State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/matt-mathews/",
+      "https://www.ticketmaster.com.au/matt-mathews-not-what-i-ordered-sydney-14-01-2027/event/130064AEA9667931"
+    ]
   },
   {
     "id": "troy-hawke-never-stop-never-change",
@@ -5256,13 +5285,13 @@ const SHOWS = [
     "start": "2027-01-23",
     "end": "2027-01-23",
     "price": null,
-    "priceText": "票价见官方售票页",
-    "priceNote": "Ticketmaster 接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "Troy Hawke - Never Stop, Never Change! 在State Theatre上演，演期 2027-01-23 至 2027-01-23，官方售票页已公布 1 场。本条目由 Ticketmaster 官方售票页汇总，暂无官方剧情简介。",
-    "source": "https://www.ticketmaster.com.au/troy-hawke-never-stop-never-change-sydney-23-01-2027/event/130064BA8CD022EE",
-    "booking": "https://www.ticketmaster.com.au/troy-hawke-never-stop-never-change-sydney-23-01-2027/event/130064BA8CD022EE",
-    "bookingLabel": "官方场次与购票",
+    "priceText": "票价及余票见剧院官网",
+    "priceNote": "购票前请核对场次与票种。",
+    "duration": "约 110 分钟，含中场",
+    "desc": "特洛伊·霍克遇上了脾气暴躁的保安，他的赞美也总让人摸不着头脑。这场单口喜剧搜罗了线上线下的沟通误会。",
+    "source": "https://www.statetheatre.com.au/show-calendar/troy-hawke/",
+    "booking": "https://www.statetheatre.com.au/show-calendar/troy-hawke/",
+    "bookingLabel": "剧院购票信息",
     "sessions": [
       [
         "2027-01-23",
@@ -5270,13 +5299,17 @@ const SHOWS = [
         ""
       ]
     ],
-    "sessionsComplete": false,
-    "schedule": "已公布 1 场（2027-01-23 至 2027-01-23）。具体日期与时间见下方日历；不保证为全季总数。",
-    "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "sessionsComplete": true,
+    "schedule": "已核实 1 场。",
+    "access": "限 14 岁以上。19:30 暖场，20:10 主演登台。",
+    "verifiedAt": "2026-12-27",
     "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/05/28115604/TH-SYD-750x750-1.jpg",
     "imageSource": "https://www.statetheatre.com.au/show-calendar/troy-hawke/",
-    "imageCredit": "官方宣传图 © State Theatre"
+    "imageCredit": "官方宣传图 © State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/troy-hawke/",
+      "https://www.ticketmaster.com.au/troy-hawke-never-stop-never-change-sydney-23-01-2027/event/130064BA8CD022EE"
+    ]
   },
   {
     "id": "randy-feltface-gimmick",
@@ -5288,13 +5321,13 @@ const SHOWS = [
     "start": "2027-02-09",
     "end": "2027-02-09",
     "price": null,
-    "priceText": "票价见官方售票页",
-    "priceNote": "Ticketmaster 接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "Randy Feltface - Gimmick 在State Theatre上演，演期 2027-02-09 至 2027-02-09，官方售票页已公布 1 场。本条目由 Ticketmaster 官方售票页汇总，暂无官方剧情简介。",
-    "source": "https://www.ticketmaster.com.au/randy-feltface-gimmick-sydney-09-02-2027/event/130065188EBE167C",
-    "booking": "https://www.ticketmaster.com.au/randy-feltface-gimmick-sydney-09-02-2027/event/130065188EBE167C",
-    "bookingLabel": "官方场次与购票",
+    "priceText": "票价及余票见剧院官网",
+    "priceNote": "购票前请核对场次与票种。",
+    "duration": "约 90 分钟",
+    "desc": "兰迪·费尔特费斯决定接下别人送给他的“噱头”标签。这一次，他干脆把舞台留给一连串荒诞的笑话。",
+    "source": "https://www.statetheatre.com.au/show-calendar/randy-feltface/",
+    "booking": "https://www.statetheatre.com.au/show-calendar/randy-feltface/",
+    "bookingLabel": "剧院购票信息",
     "sessions": [
       [
         "2027-02-09",
@@ -5302,13 +5335,17 @@ const SHOWS = [
         ""
       ]
     ],
-    "sessionsComplete": false,
-    "schedule": "已公布 1 场（2027-02-09 至 2027-02-09）。具体日期与时间见下方日历；不保证为全季总数。",
-    "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "sessionsComplete": true,
+    "schedule": "已核实 1 场。",
+    "access": "19:30 布罗迪·斯努克暖场，19:50 主演登台。",
+    "verifiedAt": "2026-12-27",
     "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/08/30153457/RandyFeltface_750x750_image.jpg",
     "imageSource": "https://www.statetheatre.com.au/show-calendar/randy-feltface/",
-    "imageCredit": "官方宣传图 © State Theatre"
+    "imageCredit": "官方宣传图 © State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/randy-feltface/",
+      "https://www.ticketmaster.com.au/randy-feltface-gimmick-sydney-09-02-2027/event/130065188EBE167C"
+    ]
   },
   {
     "id": "monty-python-s-spamalot",
@@ -20083,27 +20120,27 @@ const SHOWS = [
     "end": "2027-06-06",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
     "duration": "",
-    "desc": "A Clockwork Orange 在Belvoir St Theatre上演，演期 2027-05-08 至 2027-06-06（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "在一座深受青少年暴力困扰的城市，十五岁的亚历克斯钟情贝多芬，也热衷施暴。汤姆·赖特根据安东尼·伯吉斯的小说改编。",
     "source": "https://belvoir.com.au/productions/a-clockwork-orange/",
-    "booking": "https://belvoir.com.au/productions/a-clockwork-orange/",
-    "bookingLabel": "查看官方演出公告",
+    "booking": "https://my.belvoir.com.au/overview/15585",
+    "bookingLabel": "官方场次与购票",
     "sessions": [
       [
         "2027-05-08",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-05-09",
         "18:30",
-        ""
+        "Preview"
       ],
       [
         "2027-05-11",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-05-13",
@@ -20119,16 +20156,140 @@ const SHOWS = [
         "2027-05-15",
         "14:00",
         ""
+      ],
+      [
+        "2027-05-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-05-18",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-19",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-20",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-21",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-23",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-05-25",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-26",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-27",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-05-27",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-28",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-29",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-29",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-30",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-06-01",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-06-02",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-06-03",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-06-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-06-04",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-06-05",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-06-05",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-06-06",
+        "14:00",
+        ""
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-05-08 至 2027-06-06，但尚未开票。逐场日历待开票后补充。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
-    "status": "announced",
-    "onSaleFrom": null,
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_A-CLOCKWORK-ORANGE-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "game-set-match",
@@ -20141,17 +20302,17 @@ const SHOWS = [
     "end": "2027-01-24",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "乔希在母亲的葬礼后遇见雷。两人通过一夜的交谈与交锋，重新看待记忆、失去和彼此的关系。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "95 分钟，无中场",
+    "desc": "乔希一直活在网球明星母亲的光环下。母亲葬礼当晚，他遇见了雷，两人在一来一回的交锋中道出了各自的往事。",
     "source": "https://belvoir.com.au/productions/game-set-match/",
-    "booking": "https://belvoir.com.au/productions/game-set-match/",
-    "bookingLabel": "查看官方演出公告",
+    "booking": "https://my.belvoir.com.au/overview/15579",
+    "bookingLabel": "官方场次与购票",
     "sessions": [
       [
         "2027-01-07",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-01-08",
@@ -20180,13 +20341,12 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官网演期为 2027-01-07 至 2027-01-24；已录入明确公布的部分场次，完整场次请以官网为准。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-29",
-    "status": "announced",
-    "onSaleFrom": null,
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_GAME.-SET.-MATCH_2-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "up-late-with-bianca-hunt",
@@ -20199,11 +20359,11 @@ const SHOWS = [
     "end": "2027-01-17",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
     "duration": "",
-    "desc": "Up Late with Bianca Hunt 在Belvoir St Theatre上演，演期 2027-01-15 至 2027-01-17。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "比安卡·亨特连办三晚综艺秀，每晚邀请不同嘉宾登台，把访谈、喜剧短剧与现场表演串在一起。",
     "source": "https://belvoir.com.au/productions/up-late-with-bianca-hunt/",
-    "booking": "https://my.belvoir.com.au/packages/",
+    "booking": "https://my.belvoir.com.au/overview/15945",
     "bookingLabel": "官方场次与购票",
     "sessions": [
       [
@@ -20223,11 +20383,12 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 3 场（2027-01-15 至 2027-01-17）。具体日期与时间见下方日历；不保证为全季总数。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_UP-LATE-WITH-BIANCA-HUNT-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "the-book-of-everything",
@@ -20286,27 +20447,27 @@ const SHOWS = [
     "end": "2027-04-25",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
     "duration": "",
-    "desc": "Stereophonic 在Belvoir St Theatre上演，演期 2027-03-20 至 2027-04-25（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "一支即将成名的摇滚乐队进了录音棚。新专辑逐渐成形，成员之间的关系却在一遍遍重录中走向破裂。",
     "source": "https://belvoir.com.au/productions/stereophonic/",
-    "booking": "https://belvoir.com.au/productions/stereophonic/",
-    "bookingLabel": "查看官方演出公告",
+    "booking": "https://my.belvoir.com.au/overview/15583",
+    "bookingLabel": "官方场次与购票",
     "sessions": [
       [
         "2027-03-20",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-03-21",
         "18:30",
-        ""
+        "Preview"
       ],
       [
         "2027-03-23",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-03-25",
@@ -20322,16 +20483,175 @@ const SHOWS = [
         "2027-03-27",
         "19:30",
         ""
+      ],
+      [
+        "2027-03-28",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-04-20",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-21",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "17:00",
+        ""
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-03-20 至 2027-04-25，但尚未开票。逐场日历待开票后补充。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
-    "status": "announced",
-    "onSaleFrom": null,
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_STEREOPHONIC-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "dancing-at-lughnasa",
@@ -20344,9 +20664,9 @@ const SHOWS = [
     "end": "2027-12-12",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
     "duration": "",
-    "desc": "Dancing at Lughnasa 在Belvoir St Theatre上演，演期 2027-11-06 至 2027-12-12（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "1936 年，爱尔兰多尼戈尔郡。五个姐妹和小迈克尔挤在一间农舍里，哥哥杰克结束传教生涯回家，日子越发拮据。",
     "source": "https://belvoir.com.au/productions/dancing-at-lughnasa/",
     "booking": "https://belvoir.com.au/productions/dancing-at-lughnasa/",
     "bookingLabel": "查看官方演出公告",
@@ -20354,17 +20674,17 @@ const SHOWS = [
       [
         "2027-11-06",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-11-07",
         "18:30",
-        ""
+        "Preview"
       ],
       [
         "2027-11-09",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-11-11",
@@ -20380,16 +20700,177 @@ const SHOWS = [
         "2027-11-13",
         "14:00",
         ""
+      ],
+      [
+        "2027-11-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-14",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-11-16",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-11-17",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-11-18",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-20",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-11-20",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-21",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-11-23",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-11-24",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-11-25",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-27",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-11-27",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-28",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-11-30",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-12-01",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-12-02",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-12-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-12-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-12-04",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-12-04",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-12-05",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-12-07",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-12-08",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-12-09",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-12-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-12-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-12-11",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-12-11",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-12-12",
+        "17:00",
+        ""
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-11-06 至 2027-12-12，但尚未开票。逐场日历待开票后补充。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "status": "announced",
     "onSaleFrom": null,
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_DANCING-AT-LUGHNASA-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "the-landlord",
@@ -20402,9 +20883,9 @@ const SHOWS = [
     "end": "2027-10-24",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
     "duration": "",
-    "desc": "The Landlord 在Belvoir St Theatre上演，演期 2027-09-25 至 2027-10-24（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "悉尼萨里山的两栋排屋都在约翰名下。六十五岁生日这晚，一双各有难处的成年儿女回到他身边，房产和继承成了全家的心事。",
     "source": "https://belvoir.com.au/productions/the-landlord/",
     "booking": "https://belvoir.com.au/productions/the-landlord/",
     "bookingLabel": "查看官方演出公告",
@@ -20412,17 +20893,17 @@ const SHOWS = [
       [
         "2027-09-25",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-09-26",
         "18:30",
-        ""
+        "Preview"
       ],
       [
         "2027-09-28",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-09-30",
@@ -20438,16 +20919,147 @@ const SHOWS = [
         "2027-10-02",
         "14:00",
         ""
+      ],
+      [
+        "2027-10-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-03",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-10-05",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-06",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-07",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-10-07",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-08",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-09",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-10-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-10",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-10-12",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-13",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-14",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-10-14",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-16",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-10-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-17",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-10-19",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-20",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-21",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-10-21",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-22",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-23",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-10-23",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-24",
+        "17:00",
+        ""
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-09-25 至 2027-10-24，但尚未开票。逐场日历待开票后补充。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "status": "announced",
     "onSaleFrom": null,
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_THE-LANDLORD-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "wish-you-were-here",
@@ -20460,9 +21072,9 @@ const SHOWS = [
     "end": "2027-09-19",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
     "duration": "",
-    "desc": "Wish You Were Here 在Belvoir St Theatre上演，演期 2027-08-28 至 2027-09-19（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "1978 年，伊朗街头抗议不断。郊区的一群密友忙着筹备婚礼，革命逐渐改变了她们的日常生活和彼此的关系。",
     "source": "https://belvoir.com.au/productions/wish-you-were-here/",
     "booking": "https://belvoir.com.au/productions/wish-you-were-here/",
     "bookingLabel": "查看官方演出公告",
@@ -20470,17 +21082,17 @@ const SHOWS = [
       [
         "2027-08-28",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-08-29",
         "18:30",
-        ""
+        "Preview"
       ],
       [
         "2027-08-31",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-09-02",
@@ -20496,16 +21108,102 @@ const SHOWS = [
         "2027-09-04",
         "14:00",
         ""
+      ],
+      [
+        "2027-09-04",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-05",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-09-07",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-09-08",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-09-09",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-09-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-11",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-09-11",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-12",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-09-14",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-09-15",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-09-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-18",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-09-18",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-19",
+        "14:00",
+        ""
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-08-28 至 2027-09-19，但尚未开票。逐场日历待开票后补充。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "status": "announced",
     "onSaleFrom": null,
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_WISH-YOU-WERE-HERE-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "the-search-for-signs-of-intelligent-life-in-the-universe",
@@ -20518,9 +21216,9 @@ const SHOWS = [
     "end": "2027-07-18",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
     "duration": "",
-    "desc": "The Search for Signs of Intelligent Life in the Universe 在Belvoir St Theatre上演，演期 2027-06-12 至 2027-07-18（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "外星人请特鲁迪帮忙，找出人类值得肯定的地方。简·瓦格纳笔下形形色色的人物轮番登场，给这份调查添上各自的证词。",
     "source": "https://belvoir.com.au/productions/the-search-for-signs-of-intelligent-life-in-the-universe/",
     "booking": "https://belvoir.com.au/productions/the-search-for-signs-of-intelligent-life-in-the-universe/",
     "bookingLabel": "查看官方演出公告",
@@ -20528,17 +21226,17 @@ const SHOWS = [
       [
         "2027-06-12",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-06-13",
         "18:30",
-        ""
+        "Preview"
       ],
       [
         "2027-06-15",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-06-17",
@@ -20554,16 +21252,167 @@ const SHOWS = [
         "2027-06-19",
         "14:00",
         ""
+      ],
+      [
+        "2027-06-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-06-20",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-06-23",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-06-24",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-06-25",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-06-26",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-06-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-06-27",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-06-30",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-07-01",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-07-01",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-03",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-04",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-07-07",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-07-08",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-07-08",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-10",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-11",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-07-13",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-07-14",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-07-15",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-07-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-17",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-18",
+        "17:00",
+        ""
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-06-12 至 2027-07-18，但尚未开票。逐场日历待开票后补充。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "status": "announced",
     "onSaleFrom": null,
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_INTELLIGENT-LIFE-IN-THE-UNIVERSE-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "the-lark",
@@ -20576,22 +21425,22 @@ const SHOWS = [
     "end": "2027-03-07",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "The Lark 在Belvoir St Theatre上演，演期 2027-02-10 至 2027-03-07（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "75 分钟，无中场",
+    "desc": "罗斯在一家叫云雀的小酒馆生活、工作了一辈子。旧城区改建在即，她得想想离开这间就要拆除的酒馆后，自己还能去哪里。",
     "source": "https://belvoir.com.au/productions/the-lark/",
-    "booking": "https://belvoir.com.au/productions/the-lark/",
-    "bookingLabel": "查看官方演出公告",
+    "booking": "https://my.belvoir.com.au/overview/15581",
+    "bookingLabel": "官方场次与购票",
     "sessions": [
       [
         "2027-02-10",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-02-11",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-02-13",
@@ -20612,16 +21461,115 @@ const SHOWS = [
         "2027-02-17",
         "18:30",
         ""
+      ],
+      [
+        "2027-02-18",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-18",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-02-24",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-24",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-28",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-03-03",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-03-03",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-04",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-05",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-07",
+        "14:00",
+        ""
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-02-10 至 2027-03-07，但尚未开票。逐场日历待开票后补充。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
-    "status": "announced",
-    "onSaleFrom": null,
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_THE-LARK-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "redfern-renaissance",
@@ -20634,12 +21582,12 @@ const SHOWS = [
     "end": "2027-01-23",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "Redfern Renaissance 在Belvoir St Theatre上演，演期 2027-01-15 至 2027-01-23（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "60 分钟，无中场",
+    "desc": "安杰琳·彭里斯策划的系列演出以朗读和对谈重访雷德芬的原住民戏剧史，向上世纪七十年代的国家黑人剧院致敬。",
     "source": "https://belvoir.com.au/productions/redfern-renaissance-2027/",
-    "booking": "https://belvoir.com.au/productions/redfern-renaissance-2027/",
-    "bookingLabel": "查看官方演出公告",
+    "booking": "https://my.belvoir.com.au/overview/15951",
+    "bookingLabel": "官方场次与购票",
     "sessions": [
       [
         "2027-01-15",
@@ -20647,7 +21595,7 @@ const SHOWS = [
         ""
       ],
       [
-        "2027-01-17",
+        "2027-01-16",
         "18:00",
         ""
       ],
@@ -20663,13 +21611,15 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-01-15 至 2027-01-23，但尚未开票。逐场日历待开票后补充。",
+    "schedule": "Downstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
-    "status": "announced",
-    "onSaleFrom": null,
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_REDFERN-RENAISSANCE-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "evidenceUrls": [
+      "https://www.sydneyfestival.org.au/events/redfern-renaissance"
+    ],
+    "calendarCoverage": "partial"
   },
   {
     "id": "dirty-diamonds",
@@ -20682,9 +21632,9 @@ const SHOWS = [
     "end": "2027-08-22",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
     "duration": "",
-    "desc": "Dirty Diamonds 在Belvoir St Theatre上演，演期 2027-07-31 至 2027-08-22（官方已官宣，尚未开票）。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "desc": "上世纪九十年代，努恩加尔族 DJ 乔丹和卡尔卡杜恩族法证调查员卡西素不相识，却突然坐上同一辆车，身后还有人骑着摩托紧追不舍。",
     "source": "https://belvoir.com.au/productions/dirty-diamonds/",
     "booking": "https://belvoir.com.au/productions/dirty-diamonds/",
     "bookingLabel": "查看官方演出公告",
@@ -20692,12 +21642,12 @@ const SHOWS = [
       [
         "2027-07-31",
         "19:30",
-        ""
+        "Preview"
       ],
       [
         "2027-08-01",
         "18:30",
-        ""
+        "Preview"
       ],
       [
         "2027-08-03",
@@ -20718,31 +21668,112 @@ const SHOWS = [
         "2027-08-07",
         "14:00",
         ""
+      ],
+      [
+        "2027-08-07",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-08-08",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-08-10",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-08-11",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-08-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-08-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-08-14",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-08-14",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-08-15",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-08-17",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-08-18",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-08-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-08-20",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-08-21",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-08-21",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-08-22",
+        "14:00",
+        ""
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "官方已公布演期 2027-07-31 至 2027-08-22，但尚未开票。逐场日历待开票后补充。",
+    "schedule": "Upstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "status": "announced",
     "onSaleFrom": null,
     "image": "https://belvoir.com.au/wp-content/uploads/2026/09/Website_DIRTY-DIAMONDS-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "fairview",
     "title": "FAIRVIEW",
     "genre": "话剧",
-    "scale": "专业制作",
+    "scale": "独立制作",
     "venue": "belvoir",
-    "company": "",
+    "company": "Belvoir 25A",
     "start": "2027-11-07",
     "end": "2027-11-27",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "FAIRVIEW 在Belvoir St Theatre上演，演期 2027-11-07 至 2027-11-27。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "100 分钟，无中场",
+    "desc": "一家人聚在一起，多台摄像机同时开拍。随着这场情景喜剧的录制渐渐失控，观众也得面对一个问题：谁在看，谁又总是被看？",
     "source": "https://belvoir.com.au/productions/fairview/",
     "booking": "https://my.belvoir.com.au/overview/15334",
     "bookingLabel": "官方场次与购票",
@@ -20750,17 +21781,17 @@ const SHOWS = [
       [
         "2027-11-07",
         "18:45",
-        ""
+        "Preview"
       ],
       [
         "2027-11-09",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-11-11",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-11-13",
@@ -20779,26 +21810,27 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 6 场（2027-11-07 至 2027-11-27）。具体日期与时间见下方日历；不保证为全季总数。",
+    "schedule": "Downstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/07/Potential-Hero-Image-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "the-crocodile",
     "title": "THE CROCODILE",
     "genre": "话剧",
-    "scale": "专业制作",
+    "scale": "独立制作",
     "venue": "belvoir",
-    "company": "",
+    "company": "Belvoir 25A",
     "start": "2027-09-26",
     "end": "2027-10-16",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "THE CROCODILE 在Belvoir St Theatre上演，演期 2027-09-26 至 2027-10-16。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "90 分钟，无中场",
+    "desc": "一个小公务员被鳄鱼吞下，竟在腹中活了下来。外面的人争论该怎么救他，他自己却未必愿意出来。这部讽刺喜剧改编自陀思妥耶夫斯基的小说。",
     "source": "https://belvoir.com.au/productions/the-crocodile/",
     "booking": "https://my.belvoir.com.au/overview/15332",
     "bookingLabel": "官方场次与购票",
@@ -20806,17 +21838,17 @@ const SHOWS = [
       [
         "2027-09-26",
         "18:45",
-        ""
+        "Preview"
       ],
       [
         "2027-09-28",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-09-30",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-10-02",
@@ -20835,26 +21867,27 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 6 场（2027-09-26 至 2027-10-16）。具体日期与时间见下方日历；不保证为全季总数。",
+    "schedule": "Downstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/08/25A_2627_1897x1067.png",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "a-handful-of-soil",
     "title": "A HANDFUL OF SOIL",
     "genre": "话剧",
-    "scale": "专业制作",
+    "scale": "独立制作",
     "venue": "belvoir",
-    "company": "",
+    "company": "Belvoir 25A",
     "start": "2027-08-29",
     "end": "2027-09-19",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "A HANDFUL OF SOIL 在Belvoir St Theatre上演，演期 2027-08-29 至 2027-09-19。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "90 分钟，无中场",
+    "desc": "萨蒂乌工作室出品，戴利·兰吉编剧并执导，作为贝尔沃剧院 25A 独立制作计划的一部分在楼下剧场上演。官方暂未公布剧情，演出含暴力场面、强音效和全黑灯光。",
     "source": "https://belvoir.com.au/productions/a-handful-of-soil/",
     "booking": "https://my.belvoir.com.au/overview/15330",
     "bookingLabel": "官方场次与购票",
@@ -20862,17 +21895,17 @@ const SHOWS = [
       [
         "2027-08-29",
         "18:45",
-        ""
+        "Preview"
       ],
       [
         "2027-08-31",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-09-02",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-09-04",
@@ -20891,26 +21924,27 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 6 场（2027-08-29 至 2027-09-19）。具体日期与时间见下方日历；不保证为全季总数。",
+    "schedule": "Downstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/08/handfulsoilhero_Alec-Council-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "first-summer",
     "title": "FIRST SUMMER",
     "genre": "话剧",
-    "scale": "专业制作",
+    "scale": "独立制作",
     "venue": "belvoir",
-    "company": "",
+    "company": "Belvoir 25A",
     "start": "2027-08-01",
     "end": "2027-08-22",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "FIRST SUMMER 在Belvoir St Theatre上演，演期 2027-08-01 至 2027-08-22。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "90 分钟，无中场",
+    "desc": "1906 年，昆士兰甘蔗田里，面临驱逐的阿拉尼与一名工人秘密相恋。三十年后，两个年轻人在同一块地里挖出一件东西，那段往事重现。",
     "source": "https://belvoir.com.au/productions/first-summer/",
     "booking": "https://my.belvoir.com.au/overview/15328",
     "bookingLabel": "官方场次与购票",
@@ -20918,17 +21952,17 @@ const SHOWS = [
       [
         "2027-08-01",
         "18:45",
-        ""
+        "Preview"
       ],
       [
         "2027-08-03",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-08-05",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-08-07",
@@ -20947,26 +21981,27 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 6 场（2027-08-01 至 2027-08-22）。具体日期与时间见下方日历；不保证为全季总数。",
+    "schedule": "Downstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/07/FIRSTSUMMER_BLACKWHITE_LANDSCAPE1_POSTER-scaled.jpeg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "the-party-there",
     "title": "THE PARTY THERE",
     "genre": "话剧",
-    "scale": "专业制作",
+    "scale": "独立制作",
     "venue": "belvoir",
-    "company": "",
+    "company": "Belvoir 25A",
     "start": "2027-06-13",
     "end": "2027-07-03",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "THE PARTY THERE 在Belvoir St Theatre上演，演期 2027-06-13 至 2027-07-03。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "90 分钟，无中场",
+    "desc": "从加迪加尔人的土地到加沙，一组交织的短场景写下封锁中的恋人、警局外的抗议者和秘密舞会上通宵跳舞的年轻人。",
     "source": "https://belvoir.com.au/productions/the-party-there/",
     "booking": "https://my.belvoir.com.au/overview/15326",
     "bookingLabel": "官方场次与购票",
@@ -20974,17 +22009,17 @@ const SHOWS = [
       [
         "2027-06-13",
         "18:45",
-        ""
+        "Preview"
       ],
       [
         "2027-06-15",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-06-17",
         "19:45",
-        ""
+        "Preview"
       ],
       [
         "2027-06-19",
@@ -21003,26 +22038,27 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 6 场（2027-06-13 至 2027-07-03）。具体日期与时间见下方日历；不保证为全季总数。",
+    "schedule": "Downstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/07/2-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "a-well-known-stranger",
     "title": "A WELL-KNOWN STRANGER",
     "genre": "话剧",
-    "scale": "专业制作",
+    "scale": "独立制作",
     "venue": "belvoir",
-    "company": "",
+    "company": "Belvoir 25A",
     "start": "2027-05-16",
     "end": "2027-06-06",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "A WELL-KNOWN STRANGER 在Belvoir St Theatre上演，演期 2027-05-16 至 2027-06-06。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "90 分钟，无中场",
+    "desc": "在今天的悉尼，一个家庭的几代人都相信努力工作会换来更好的生活。当付出和机会不再对等，他们开始重新审视从父辈那里接过的责任。",
     "source": "https://belvoir.com.au/productions/a-well-known-stranger/",
     "booking": "https://my.belvoir.com.au/overview/15324",
     "bookingLabel": "官方场次与购票",
@@ -21030,17 +22066,17 @@ const SHOWS = [
       [
         "2027-05-16",
         "17:15",
-        ""
+        "Preview"
       ],
       [
         "2027-05-18",
         "18:45",
-        ""
+        "Preview"
       ],
       [
         "2027-05-19",
         "18:45",
-        ""
+        "Preview"
       ],
       [
         "2027-05-21",
@@ -21059,26 +22095,27 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 6 场（2027-05-16 至 2027-06-06）。具体日期与时间见下方日历；不保证为全季总数。",
+    "schedule": "Downstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/08/25aimageA.W.K.S-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
     "id": "getaway",
     "title": "GETAWAY",
     "genre": "话剧",
-    "scale": "专业制作",
+    "scale": "独立制作",
     "venue": "belvoir",
-    "company": "",
+    "company": "Belvoir 25A",
     "start": "2027-04-11",
     "end": "2027-05-01",
     "price": null,
     "priceText": "票价见官方售票页",
-    "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "GETAWAY 在Belvoir St Theatre上演，演期 2027-04-11 至 2027-05-01。本条目由官方节目单汇总，暂无官方剧情简介。",
+    "priceNote": "票种、余票及购票条件请以官方页面为准。",
+    "duration": "90 分钟，无中场",
+    "desc": "阿里没被邀请参加好友艾米莉的婚前派对，却执意赶到新州乡间劝她悔婚。旧日同学的积怨接连爆发，周末聚会变得危险起来。",
     "source": "https://belvoir.com.au/productions/getaway/",
     "booking": "https://my.belvoir.com.au/overview/15322",
     "bookingLabel": "官方场次与购票",
@@ -21086,17 +22123,17 @@ const SHOWS = [
       [
         "2027-04-11",
         "17:15",
-        ""
+        "Preview"
       ],
       [
         "2027-04-13",
         "18:45",
-        ""
+        "Preview"
       ],
       [
         "2027-04-14",
         "18:45",
-        ""
+        "Preview"
       ],
       [
         "2027-04-16",
@@ -21115,11 +22152,12 @@ const SHOWS = [
       ]
     ],
     "sessionsComplete": false,
-    "schedule": "已公布 6 场（2027-04-11 至 2027-05-01）。具体日期与时间见下方日历；不保证为全季总数。",
+    "schedule": "Downstairs Theatre。仅列已核实的场次，特殊场次的购票条件和完整日历请查官网。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20",
+    "verifiedAt": "2026-12-27",
     "image": "https://belvoir.com.au/wp-content/uploads/2026/07/Getaway-25A-Hero-scaled.jpg",
-    "imageCredit": "官方宣传图 © Belvoir St Theatre"
+    "imageCredit": "官方宣传图 © Belvoir St Theatre",
+    "calendarCoverage": "partial"
   },
   {
   "id": "ripple",
@@ -26780,5 +27818,1507 @@ SHOWS.push(...[
     "verifiedAt": "2026-12-26",
     "sessionsComplete": true,
     "schedule": "按官网逐场日历列出，余票请查售票页。"
+  }
+]);
+
+VENUES.push({
+  "id": "seymour",
+  "name": "Seymour Centre",
+  "area": "Chippendale",
+  "region": "内南区",
+  "address": "Cnr City Rd and Cleveland St, Chippendale NSW 2008",
+  "url": "https://www.seymourcentre.com/visit/location-transport/",
+  "programme": "https://www.seymourcentre.com/what-s-on/theatre/",
+  "note": "悉尼大学的表演艺术中心。请按演出详情前往 Everest 或 Reginald 剧场。"
+});
+SHOWS.push(...[
+  {
+    "id": "phive-the-boy-who-found-his-way-home-2027",
+    "title": "The Boy Who Found His Way Home",
+    "aliases": [],
+    "venue": "phive",
+    "genre": "亲子剧",
+    "scale": "专业制作",
+    "company": "Grin & Tonic Theatre Troupe",
+    "start": "2027-01-11",
+    "end": "2027-01-12",
+    "price": 25,
+    "priceText": "A$25 起",
+    "duration": "约 60 分钟，无中场休息",
+    "desc": "习惯了城市生活的伊奥塔莫回到托雷斯海峡。当地钓鱼比赛开锣，他既要应付爱打趣的阿姨们，也要重新认识自己的家人和文化。",
+    "source": "https://riversideparramatta.com.au/whats-on/the-boy-who-found-his-way-home/",
+    "booking": "https://boxoffice.riversideparramatta.com.au/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S9128%7CP49228%7CVPHI%7CG~/WEBPAGES/EntaWebShow/ShowCalendar.aspx&colour=EE5340",
+    "bookingLabel": "官方购票",
+    "access": "6 岁以上。涉及亲人离世，含少量粗口和舞台烟雾。 设有助听设备和无障碍通道。",
+    "image": "https://riversideparramatta.com.au/wp-content/uploads/2026/10/The-Boy-Who-Found-His-Way-Home-WEB-760x560-1.jpg",
+    "imageSource": "https://riversideparramatta.com.au/whats-on/the-boy-who-found-his-way-home/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://riversideparramatta.com.au/whats-on/the-boy-who-found-his-way-home/",
+      "https://riversideparramatta.com.au/event-campaign/summer-season/",
+      "https://riversideparramatta.com.au/your-visit/getting-to-live-at-phive/"
+    ],
+    "sessions": [
+      [
+        "2027-01-11",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-01-12",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "PHIVE · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "phive-the-quizzical-mr-jeff-2027",
+    "title": "The Quizzical Mr Jeff",
+    "aliases": [],
+    "venue": "phive",
+    "genre": "马戏",
+    "scale": "独立制作",
+    "company": "Wordsworth Productions",
+    "start": "2027-01-13",
+    "end": "2027-01-16",
+    "price": 25,
+    "priceText": "A$25 起",
+    "duration": "约 60 分钟，无中场休息",
+    "desc": "杰夫先生把呼啦圈、物件杂耍和魔术编成一场喜剧。观众刚以为看穿了诀窍，手里的道具又不听重力使唤了。",
+    "source": "https://riversideparramatta.com.au/whats-on/the-quizzical-mr-jeff/",
+    "booking": "https://boxoffice.riversideparramatta.com.au/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S9110%7CP49190%7CVPHI%7CG~/WEBPAGES/EntaWebShow/ShowCalendar.aspx&colour=EE5340",
+    "bookingLabel": "官方购票",
+    "access": "适合 5 岁以上儿童。 设有助听设备和无障碍通道。",
+    "image": "https://riversideparramatta.com.au/wp-content/uploads/2026/09/Mr-Jeff-WEB-760x560-1.jpg",
+    "imageSource": "https://riversideparramatta.com.au/whats-on/the-quizzical-mr-jeff/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://riversideparramatta.com.au/whats-on/the-quizzical-mr-jeff/",
+      "https://riversideparramatta.com.au/event-campaign/summer-season/",
+      "https://riversideparramatta.com.au/your-visit/getting-to-live-at-phive/"
+    ],
+    "sessions": [
+      [
+        "2027-01-13",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-01-14",
+        "10:15",
+        ""
+      ],
+      [
+        "2027-01-14",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-01-15",
+        "10:15",
+        ""
+      ],
+      [
+        "2027-01-15",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "10:15",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "PHIVE · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "phive-goat-yarns-a-lunar-new-year-festival-2027",
+    "title": "Goat Yarns",
+    "aliases": [],
+    "venue": "phive",
+    "genre": "话剧",
+    "scale": "专业制作",
+    "company": "National Theatre of Parramatta / Slanted Theatre",
+    "start": "2027-02-03",
+    "end": "2027-02-04",
+    "price": 25,
+    "priceText": "A$25",
+    "duration": "约 90 分钟，无中场休息",
+    "desc": "为迎接农历羊年，帕拉马塔国家剧院与 Slanted Theatre 邀请亚裔澳大利亚创作者，用两个夜晚讲述跨越世代的生活故事。",
+    "source": "https://riversideparramatta.com.au/whats-on/goat-yarns-a-lunar-new-year-festival/",
+    "booking": "https://boxoffice.riversideparramatta.com.au/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S9156%7CP49375%7CVPHI%7CG~/WEBPAGES/EntaWebShow/ShowCalendar.aspx&colour=EE5340",
+    "bookingLabel": "官方购票",
+    "access": "含成人内容。 设有助听设备和无障碍通道。",
+    "image": "https://riversideparramatta.com.au/wp-content/uploads/2026/10/Goat-Yarns-WEB-760x560-1.jpg",
+    "imageSource": "https://riversideparramatta.com.au/whats-on/goat-yarns-a-lunar-new-year-festival/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://riversideparramatta.com.au/whats-on/goat-yarns-a-lunar-new-year-festival/",
+      "https://riversideparramatta.com.au/event-campaign/summer-season/",
+      "https://riversideparramatta.com.au/your-visit/getting-to-live-at-phive/"
+    ],
+    "sessions": [
+      [
+        "2027-02-03",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-04",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "PHIVE · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "phive-raw-comedy-2027",
+    "title": "RAW Comedy 2027",
+    "aliases": [],
+    "venue": "phive",
+    "genre": "喜剧",
+    "scale": "专业制作",
+    "company": "Riverside Theatres",
+    "start": "2027-02-05",
+    "end": "2027-02-05",
+    "price": 20,
+    "priceText": "A$20",
+    "duration": "约 120 分钟，含中场休息",
+    "desc": "澳大利亚新人喜剧比赛来到帕拉马塔。参赛者轮番上台，用自己的新段子争取晋级。",
+    "source": "https://riversideparramatta.com.au/whats-on/raw-comedy/",
+    "booking": "https://boxoffice.riversideparramatta.com.au/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S9132%7CP49239%7CVPHI%7CG~/WEBPAGES/EntaWebShow/ShowCalendar.aspx&colour=EE5340",
+    "bookingLabel": "官方购票",
+    "access": "含粗口及成人内容。 设有助听设备和无障碍通道。",
+    "image": "https://riversideparramatta.com.au/wp-content/uploads/2026/10/RAW2_760x560.jpg",
+    "imageSource": "https://riversideparramatta.com.au/whats-on/raw-comedy/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://riversideparramatta.com.au/whats-on/raw-comedy/",
+      "https://riversideparramatta.com.au/event-campaign/summer-season/",
+      "https://riversideparramatta.com.au/your-visit/getting-to-live-at-phive/"
+    ],
+    "sessions": [
+      [
+        "2027-02-05",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "PHIVE · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "phive-peter-allen-not-the-boy-next-door-2027",
+    "title": "Peter Allen: Not The Boy Next Door",
+    "aliases": [],
+    "venue": "phive",
+    "genre": "卡巴莱",
+    "scale": "专业制作",
+    "company": "Hayes Theatre Co",
+    "start": "2027-02-10",
+    "end": "2027-02-14",
+    "price": 75,
+    "priceText": "A$75 起",
+    "duration": "约 75 分钟，无中场休息",
+    "desc": "四位歌手和史蒂文·克雷默带领的现场乐队重访彼得·艾伦的作品。海斯剧团把这场歌舞秀带到帕拉马塔，这是 PHIVE 站的演期。",
+    "source": "https://riversideparramatta.com.au/whats-on/peter-allen-not-the-boy-next-door/",
+    "booking": "https://boxoffice.riversideparramatta.com.au/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S9131%7CP49232%7CVPHI%7CG~/WEBPAGES/EntaWebShow/ShowCalendar.aspx&colour=EE5340",
+    "bookingLabel": "官方购票",
+    "access": "2 月 11 日晚 7:30 场有开放字幕。使用频闪灯光。 设有助听设备和无障碍通道。",
+    "image": "https://riversideparramatta.com.au/wp-content/uploads/2026/10/PA27_760x560.jpg",
+    "imageSource": "https://riversideparramatta.com.au/whats-on/peter-allen-not-the-boy-next-door/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://riversideparramatta.com.au/whats-on/peter-allen-not-the-boy-next-door/",
+      "https://riversideparramatta.com.au/event-campaign/summer-season/",
+      "https://riversideparramatta.com.au/your-visit/getting-to-live-at-phive/"
+    ],
+    "sessions": [
+      [
+        "2027-02-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-11",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-11",
+        "19:30",
+        "开放字幕"
+      ],
+      [
+        "2027-02-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-14",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "PHIVE · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "phive-slurs-from-the-heart-2027",
+    "title": "Slurs From The Heart",
+    "aliases": [],
+    "venue": "phive",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "Asfour Pictures",
+    "start": "2027-02-17",
+    "end": "2027-02-20",
+    "price": 35,
+    "priceText": "A$35 起",
+    "duration": "约 80 分钟，无中场休息",
+    "desc": "加布里埃尔和热纳维耶芙合住一间公寓，始终说不清彼此的关系。第三位室友米拉是两人的心声，住在笼子里，却最敢讲真话。",
+    "source": "https://riversideparramatta.com.au/whats-on/slurs-from-the-heart/",
+    "booking": "https://boxoffice.riversideparramatta.com.au/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S9139%7CP49246%7CVPHI%7CG~/WEBPAGES/EntaWebShow/ShowCalendar.aspx&colour=EE5340",
+    "bookingLabel": "官方购票",
+    "access": "含强烈粗口和成人内容。 设有助听设备和无障碍通道。",
+    "image": "https://riversideparramatta.com.au/wp-content/uploads/2026/10/Slurs-from-the-Heart-WEB-760x560-1.jpg",
+    "imageSource": "https://riversideparramatta.com.au/whats-on/slurs-from-the-heart/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://riversideparramatta.com.au/whats-on/slurs-from-the-heart/",
+      "https://riversideparramatta.com.au/event-campaign/summer-season/",
+      "https://riversideparramatta.com.au/your-visit/getting-to-live-at-phive/"
+    ],
+    "sessions": [
+      [
+        "2027-02-17",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-18",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "PHIVE · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "phive-its-iconic-2027",
+    "title": "ITS Iconic",
+    "aliases": [],
+    "venue": "phive",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Improv Theatre Sydney / Riverside Theatres",
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "price": 25,
+    "priceText": "A$25",
+    "duration": "约 90 分钟，无中场休息",
+    "desc": "悉尼即兴剧团的酷儿演员从萨福到海莉·清子等偶像身上汲取灵感，即兴演出一场跨越时代的喜剧。",
+    "source": "https://riversideparramatta.com.au/whats-on/its-iconic/",
+    "booking": "https://boxoffice.riversideparramatta.com.au/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S9133%7CP49240%7CVPHI%7CG~/WEBPAGES/EntaWebShow/ShowCalendar.aspx&colour=EE5340",
+    "bookingLabel": "官方购票",
+    "access": "含粗口和成人内容。 设有助听设备和无障碍通道。",
+    "image": "https://riversideparramatta.com.au/wp-content/uploads/2026/10/ITS-Iconic-WEB-760x560-1.png",
+    "imageSource": "https://riversideparramatta.com.au/whats-on/its-iconic/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://riversideparramatta.com.au/whats-on/its-iconic/",
+      "https://riversideparramatta.com.au/event-campaign/summer-season/",
+      "https://riversideparramatta.com.au/your-visit/getting-to-live-at-phive/"
+    ],
+    "sessions": [
+      [
+        "2027-02-25",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "PHIVE · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "phive-a-beginners-guide-to-ancient-egypt-2027",
+    "title": "A Beginner’s Guide to Ancient Egypt",
+    "aliases": [],
+    "venue": "phive",
+    "genre": "喜剧",
+    "scale": "专业制作",
+    "company": "Riverside Theatres / AJ Lamarque",
+    "start": "2027-02-26",
+    "end": "2027-02-26",
+    "price": 33,
+    "priceText": "A$33 起",
+    "duration": "约 60 分钟，无中场休息",
+    "desc": "喜剧演员兼业余埃及学爱好者 AJ 拉马克开了一堂特别的历史课，从金字塔、象形文字一路聊到古埃及的丧葬风俗。",
+    "source": "https://riversideparramatta.com.au/whats-on/a-beginners-guide-to-ancient-egypt/",
+    "booking": "https://boxoffice.riversideparramatta.com.au/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S9122%7CP49215%7CVPHI%7CG~/WEBPAGES/EntaWebShow/ShowCalendar.aspx&colour=EE5340",
+    "bookingLabel": "官方购票",
+    "access": "含粗口和成人内容。 设有助听设备和无障碍通道。",
+    "image": "https://riversideparramatta.com.au/wp-content/uploads/2026/09/ABeginnersGuide-WEB-760x560-1.jpg",
+    "imageSource": "https://riversideparramatta.com.au/whats-on/a-beginners-guide-to-ancient-egypt/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://riversideparramatta.com.au/whats-on/a-beginners-guide-to-ancient-egypt/",
+      "https://riversideparramatta.com.au/event-campaign/summer-season/",
+      "https://riversideparramatta.com.au/your-visit/getting-to-live-at-phive/"
+    ],
+    "sessions": [
+      [
+        "2027-02-26",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "PHIVE · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "seymour-truck-driver-2027",
+    "title": "Truck Driver",
+    "aliases": [],
+    "venue": "seymour",
+    "genre": "话剧",
+    "scale": "专业制作",
+    "company": "Soft Tread Productions / Sydney Festival",
+    "start": "2027-01-19",
+    "end": "2027-01-23",
+    "price": 59.9,
+    "priceText": "A$59.90 · A 区",
+    "duration": "约 95 分钟，无中场休息",
+    "desc": "跟随卡车司机贝夫穿越澳大利亚内陆。漫长公路上，他一边开车一边讲辛辣笑话，也说出自己面对家乡巨变时的孤独。",
+    "source": "https://www.seymourcentre.com/event/truck-driver/",
+    "booking": "https://booknow.seymourcentre.com/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S718%7CRINT%7CVET%7CG~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx",
+    "bookingLabel": "官方购票",
+    "access": "Everest Theatre。建议 15 岁以上。含强烈粗口、闪光、毒品及性话题。",
+    "image": "https://www.seymourcentre.com/media/zelflict/1200x630-truck-driver-1.png?mode=pad&width=1200&height=630",
+    "imageSource": "https://www.seymourcentre.com/event/truck-driver/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.seymourcentre.com/event/truck-driver/",
+      "https://www.seymourcentre.com/what-s-on/theatre/",
+      "https://www.seymourcentre.com/visit/location-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-01-19",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-01-20",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-01-21",
+        "18:30",
+        "演后问答"
+      ],
+      [
+        "2027-01-22",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Everest Theatre · 以剧院公布的逐场时间为准。",
+    "festival": "Sydney Festival"
+  },
+  {
+    "id": "seymour-statues-2027",
+    "title": "Statues",
+    "aliases": [],
+    "venue": "seymour",
+    "genre": "话剧",
+    "scale": "专业制作",
+    "company": "Seymour / Little Goat Arts & Entertainment",
+    "start": "2027-02-18",
+    "end": "2027-03-13",
+    "price": 41,
+    "priceText": "预演 A$41，周二至周四全票 A$59",
+    "duration": "约 75 分钟，无中场休息",
+    "desc": "父亲穆斯塔法去世后，优素福找到一盒旧磁带。那个平日沉默寡言的男人，竟曾在上世纪九十年代的伦敦和好友组队说唱，做过明星梦。",
+    "source": "https://www.seymourcentre.com/event/statues/",
+    "booking": "https://booknow.seymourcentre.com/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S721%7CRINT%7CVREG%7CG~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx",
+    "bookingLabel": "官方购票",
+    "access": "Reginald Theatre。建议 15 岁以上。涉及丧亲、暴力、种族歧视和心理健康，含烟雾及突发音效。",
+    "image": "https://www.seymourcentre.com/media/nabdmxub/statues-3-a.png?mode=pad&width=1200&height=630",
+    "imageSource": "https://www.seymourcentre.com/event/statues/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.seymourcentre.com/event/statues/",
+      "https://www.seymourcentre.com/what-s-on/theatre/",
+      "https://www.seymourcentre.com/visit/location-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-02-18",
+        "19:30",
+        "预演"
+      ],
+      [
+        "2027-02-19",
+        "19:30",
+        "预演"
+      ],
+      [
+        "2027-02-20",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-23",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-02-24",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-02",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-04",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-05",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-09",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-11",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Reginald Theatre · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "seymour-black-is-the-color-of-my-voice-2027",
+    "title": "Black Is the Color of My Voice",
+    "aliases": [],
+    "venue": "seymour",
+    "genre": "话剧",
+    "scale": "专业制作",
+    "company": "James Seabright / Apphia Campbell",
+    "start": "2027-02-24",
+    "end": "2027-02-27",
+    "price": 50,
+    "priceText": "A$50 · B 区",
+    "duration": "约 75 分钟，无中场休息",
+    "desc": "阿菲娅·坎贝尔以妮娜·西蒙的经历为灵感，饰演一位刚失去父亲的歌手兼民权活动家。她在回忆和现场演唱中回望自己的选择。",
+    "source": "https://www.seymourcentre.com/event/black-is-the-color-of-my-voice/",
+    "booking": "https://booknow.seymourcentre.com/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S509%7CRINT%7CVET%7CG~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx",
+    "bookingLabel": "官方购票",
+    "access": "Everest Theatre。建议 12 岁以上。含枪声音效。",
+    "image": "https://www.seymourcentre.com/media/v0qlbuyr/bitcomv_1080x1080px.jpg?mode=pad&width=1200&height=630",
+    "imageSource": "https://www.seymourcentre.com/event/black-is-the-color-of-my-voice/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.seymourcentre.com/event/black-is-the-color-of-my-voice/",
+      "https://www.seymourcentre.com/what-s-on/theatre/",
+      "https://www.seymourcentre.com/visit/location-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-02-24",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "14:30",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Everest Theatre · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "seymour-a-month-in-the-country-2027",
+    "title": "A Month in the Country",
+    "aliases": [],
+    "venue": "seymour",
+    "genre": "话剧",
+    "scale": "专业制作",
+    "company": "Seymour / Secret House",
+    "start": "2027-07-08",
+    "end": "2027-07-31",
+    "price": 41,
+    "priceText": "预演 A$41，周二至周四全票 A$59",
+    "duration": "约 150 分钟，含中场休息",
+    "desc": "一位年轻家庭教师来到乡间庄园，原本百无聊赖的夏天顿时充满试探与嫉妒。布赖恩·弗里尔根据屠格涅夫的剧作改编。",
+    "source": "https://www.seymourcentre.com/event/a-month-in-the-country/",
+    "booking": "https://booknow.seymourcentre.com/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S722%7CRINT%7CVREG%7CG~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx",
+    "bookingLabel": "官方购票",
+    "access": "Reginald Theatre。建议 12 岁以上。",
+    "image": "https://www.seymourcentre.com/media/0wglokut/square.jpg?mode=pad&width=1200&height=630",
+    "imageSource": "https://www.seymourcentre.com/event/a-month-in-the-country/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.seymourcentre.com/event/a-month-in-the-country/",
+      "https://www.seymourcentre.com/what-s-on/theatre/",
+      "https://www.seymourcentre.com/visit/location-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-07-08",
+        "19:30",
+        "预演"
+      ],
+      [
+        "2027-07-09",
+        "19:30",
+        "预演"
+      ],
+      [
+        "2027-07-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-13",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-07-14",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-17",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-20",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-07-21",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-22",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-23",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-24",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-24",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-27",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-07-28",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-29",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-30",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-31",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-31",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Reginald Theatre · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "seymour-the-luck-child-2027",
+    "title": "The Luck Child",
+    "aliases": [],
+    "venue": "seymour",
+    "genre": "亲子剧",
+    "scale": "专业制作",
+    "company": "Seymour / David Collins",
+    "start": "2027-07-09",
+    "end": "2027-07-10",
+    "price": 39,
+    "priceText": "A$39",
+    "duration": "约 45 分钟，无中场休息",
+    "desc": "大卫·柯林斯以肢体喜剧讲述一个幸运男孩的奇遇。面对邪恶的国王、神秘的巫师和奇异的生物，男孩还得靠自己的勇气。",
+    "source": "https://www.seymourcentre.com/event/the-luck-child/",
+    "booking": "https://booknow.seymourcentre.com/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S730%7CRINT%7CVET%7CG~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx",
+    "bookingLabel": "官方购票",
+    "access": "Everest Theatre。适合 4 至 10 岁儿童及家庭。含烟雾和突发音效。",
+    "image": "https://www.seymourcentre.com/media/ewjjpv25/davidcollins_1080x1080.png?mode=pad&width=1200&height=630",
+    "imageSource": "https://www.seymourcentre.com/event/the-luck-child/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.seymourcentre.com/event/the-luck-child/",
+      "https://www.seymourcentre.com/what-s-on/theatre/",
+      "https://www.seymourcentre.com/visit/location-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-07-09",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-07-09",
+        "12:00",
+        ""
+      ],
+      [
+        "2027-07-10",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-07-10",
+        "12:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Everest Theatre · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "seymour-offset-2027",
+    "title": "Offset",
+    "aliases": [],
+    "venue": "seymour",
+    "genre": "话剧",
+    "scale": "专业制作",
+    "company": "Seymour / La Boite Theatre",
+    "start": "2027-09-30",
+    "end": "2027-10-23",
+    "price": 41,
+    "priceText": "预演 A$41，周二至周四全票 A$59",
+    "duration": "约 80 分钟，无中场休息",
+    "desc": "凌晨两点，保险丝烧断了。地产经纪叫来电工，得到一张天价账单。安楚莉·费利西娅·金的双人剧从这场紧急维修写起。",
+    "source": "https://www.seymourcentre.com/event/offset/",
+    "booking": "https://booknow.seymourcentre.com/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S713%7CRINT%7CVREG%7CG~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx",
+    "bookingLabel": "官方购票",
+    "access": "Reginald Theatre。建议 15 岁以上。含粗口和性话题。",
+    "image": "https://www.seymourcentre.com/media/lxyblecs/google-ads-square-1.png?mode=pad&width=1200&height=630",
+    "imageSource": "https://www.seymourcentre.com/event/offset/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.seymourcentre.com/event/offset/",
+      "https://www.seymourcentre.com/what-s-on/theatre/",
+      "https://www.seymourcentre.com/visit/location-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-09-30",
+        "19:30",
+        "预演"
+      ],
+      [
+        "2027-10-01",
+        "19:30",
+        "预演"
+      ],
+      [
+        "2027-10-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-05",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-06",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-07",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-08",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-09",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-10-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-12",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-14",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-16",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-10-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-19",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-10-20",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-21",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-22",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-23",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-10-23",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Reginald Theatre · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "seymour-3-winters-2027",
+    "title": "3 Winters",
+    "aliases": [],
+    "venue": "seymour",
+    "genre": "话剧",
+    "scale": "专业制作",
+    "company": "Seymour / Daniel Cottier Productions / Sestra Films",
+    "start": "2027-11-04",
+    "end": "2027-11-27",
+    "price": 41,
+    "priceText": "预演 A$41，周二至周四全票 A$59",
+    "duration": "约 140 分钟，含中场休息",
+    "desc": "克罗地亚萨格勒布的一栋老屋见证了科斯家族四代女性的命运。七十年间，政权更迭，家人也不断争论这栋房子该属于谁。",
+    "source": "https://www.seymourcentre.com/event/3-winters/",
+    "booking": "https://booknow.seymourcentre.com/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S720%7CRINT%7CVREG%7CG~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx",
+    "bookingLabel": "官方购票",
+    "access": "Reginald Theatre。建议 15 岁以上。含暴力、粗口、成人内容、烟雾和强烈音效。",
+    "image": "https://www.seymourcentre.com/media/rt2mjthy/3-winters-square.png?mode=pad&width=1200&height=630",
+    "imageSource": "https://www.seymourcentre.com/event/3-winters/",
+    "imageCredit": "剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.seymourcentre.com/event/3-winters/",
+      "https://www.seymourcentre.com/what-s-on/theatre/",
+      "https://www.seymourcentre.com/visit/location-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-11-04",
+        "19:30",
+        "预演"
+      ],
+      [
+        "2027-11-05",
+        "19:30",
+        "预演"
+      ],
+      [
+        "2027-11-06",
+        "19:30",
+        "预演"
+      ],
+      [
+        "2027-11-09",
+        "18:30",
+        "预演"
+      ],
+      [
+        "2027-11-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-11",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-11-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-16",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-11-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-18",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-20",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-11-20",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-23",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-11-24",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-25",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-11-27",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-11-27",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Reginald Theatre · 以剧院公布的逐场时间为准。"
+  },
+  {
+    "id": "enmore-john-achkar-2-2027",
+    "title": "John Achkar",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "John Achkar",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "约翰·阿什卡尔用阿拉伯语讲述家庭、信仰和成长中的矛盾，回头审视这些经历如何塑造了自己。",
+    "source": "https://www.enmoretheatre.com.au/event/john-achkar-2/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=JOACH27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。阿拉伯语演出，部分内容可能引起不适。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/08/Untitled-design-2026-08-25T172406.141.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/john-achkar-2/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/john-achkar-2/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-01-29",
+        "20:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-fin-taylor-2027",
+    "title": "Fin Taylor: The Pre-Emptive Comeback Special",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Fin Taylor",
+    "start": "2027-02-01",
+    "end": "2027-02-02",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "芬·泰勒把网络短视频里的犀利喜剧搬上舞台，抢在自己需要复出之前先办一场复出秀。",
+    "source": "https://www.enmoretheatre.com.au/event/fin-taylor/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=TAYFIN27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://centurywpproduction.s3.ap-southeast-2.amazonaws.com/wp-content/uploads/sites/2/2026/11/17214517/FT-Clean-1600x900-1.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/fin-taylor/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/fin-taylor/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-02-01",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-02",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-alok-2-2027",
+    "title": "ALOK: Eat Pray Leave",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "ALOK",
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "诗人兼喜剧演员 ALOK 带着单口喜剧《Eat Pray Leave》来到悉尼，这是澳大利亚与新西兰巡演的恩莫尔站。",
+    "source": "https://www.enmoretheatre.com.au/event/alok-2/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=ALOKEPL27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://braze-images.com/appboy/communication/assets/image_assets/images/6b19e53de6ced00087669a8b/original.jpg?1796859197",
+    "imageSource": "https://www.enmoretheatre.com.au/event/alok-2/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/alok-2/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-02-21",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-tom-allen-2027",
+    "title": "Tom Allen: Totally",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Tom Allen",
+    "start": "2027-04-07",
+    "end": "2027-04-07",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "汤姆·艾伦想练习活在当下，却总被公交车上外放音乐的乘客分心。他把日常礼仪里的小摩擦讲成一场单口喜剧。",
+    "source": "https://www.enmoretheatre.com.au/event/tom-allen/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=NELLTOMA27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/11/TomAllen-SCF-PCF-1600x9001.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/tom-allen/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/tom-allen/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-07",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-eli-matthewson-blood-bender-2027",
+    "title": "Eli Matthewson: Blood Bender",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Eli Matthewson",
+    "start": "2027-04-22",
+    "end": "2027-04-25",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "伊莱·马修森搬到伦敦追逐明星梦，最后却浑身是血。他在这场单口喜剧里倒叙中间出了什么岔子。",
+    "source": "https://www.enmoretheatre.com.au/event/eli-matthewson-blood-bender/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173413?utm_source=www.enmoretheatre.com.au&utm_medium=CV_site",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Loft。周日场提前至 17:30。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/CE27-ELI-MATTHEWSON-HERO-1600-x-900-px.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/eli-matthewson-blood-bender/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/eli-matthewson-blood-bender/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-22",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Enmore Loft · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-abby-howells-hyena-2027",
+    "title": "Abby Howells: Hyena",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Abby Howells",
+    "start": "2027-04-22",
+    "end": "2027-04-23",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "新西兰喜剧演员艾比·豪厄尔斯拿自己的工作开涮，讲述女性在喜剧圈里争取笑声的经历。",
+    "source": "https://www.enmoretheatre.com.au/event/abby-howells-hyena/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173013?utm_source=www.enmoretheatre.com.au&utm_medium=CV_site",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/HOW27_SCF_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/abby-howells-hyena/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/abby-howells-hyena/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-22",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-david-cross-fake-joy-2027",
+    "title": "David Cross: Fake Joy",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "David Cross",
+    "start": "2027-04-22",
+    "end": "2027-04-22",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "演员兼喜剧编剧大卫·克罗斯以单口喜剧的形式登台，在悉尼演出世界巡演作品《Fake Joy》。",
+    "source": "https://www.enmoretheatre.com.au/event/david-cross-fake-joy/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=DAVCSCF27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://centurywpproduction.s3.ap-southeast-2.amazonaws.com/wp-content/uploads/sites/14/2026/11/16204413/SCF_PCF_Website_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/david-cross-fake-joy/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/david-cross-fake-joy/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-22",
+        "18:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-hasanal-habib-2027",
+    "title": "Hasan Al-Habib",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Hasan Al-Habib",
+    "start": "2027-04-22",
+    "end": "2027-04-25",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "英籍伊拉克裔喜剧演员哈桑·哈比卜从父母离异讲到与亲人断绝往来，也坦白自己从小到大对打针的恐惧。",
+    "source": "https://www.enmoretheatre.com.au/event/hasanal-habib/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173384?utm_source=www.enmoretheatre.com.au&utm_medium=CV_site",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Loft。周日场提前至 18:50。涉及癌症及家庭关系破裂。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/CE27-HASAN-AL-HABIB-HERO-1600-x-900-px.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/hasanal-habib/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/hasanal-habib/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-22",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "18:50",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Enmore Loft · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-bron-lewis-2027",
+    "title": "Bron Lewis: Brutal",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Bron Lewis",
+    "start": "2027-06-05",
+    "end": "2027-07-25",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "布朗·刘易斯白天要忍住对家庭琐事的吐槽，晚上站上舞台却不用再客气。孩子、伴侣和疲惫的社交生活都成了她的喜剧素材。",
+    "source": "https://www.enmoretheatre.com.au/event/bron-lewis/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=LEWBRON27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://centurywpproduction.s3.ap-southeast-2.amazonaws.com/wp-content/uploads/sites/11/2026/11/05221231/bronlewis_27_clean_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/bron-lewis/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/bron-lewis/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-06-05",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-07-22",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-07-23",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-07-24",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-07-25",
+        "18:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-27",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
   }
 ]);

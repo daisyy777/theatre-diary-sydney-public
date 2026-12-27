@@ -15663,3 +15663,2618 @@ MELBOURNE_SHOWS.push(...[
     "duration": "90 minutes, no interval"
   }
 ]);
+
+MELBOURNE_VENUES.push(...[
+  {
+    "id": "mel-heidelberg",
+    "name": "Heidelberg Theatre",
+    "area": "Rosanna",
+    "address": "36 Turnham Avenue, Rosanna VIC 3084",
+    "url": "https://www.htc.org.au/",
+    "programme": "https://www.htc.org.au/plays/2027/season2027.html",
+    "note": "Rosanna home of the Heidelberg Theatre Company, a community theatre founded in 1952."
+  },
+  {
+    "id": "mel-eltham",
+    "name": "Eltham Performing Arts Centre",
+    "area": "Research",
+    "address": "1603 Main Road, Research VIC 3095",
+    "url": "https://www.elthamlittletheatre.org.au/",
+    "programme": "https://www.elthamlittletheatre.org.au/",
+    "note": "Eltham Little Theatre stages community productions in Research, in Melbourne’s north-east."
+  },
+  {
+    "id": "mel-basin",
+    "name": "The Basin Theatre",
+    "area": "The Basin",
+    "address": "Corner of Doongalla and Simpsons Roads, The Basin VIC 3154",
+    "url": "https://thebasintheatre.au/",
+    "programme": "https://thebasintheatre.au/",
+    "note": "Community theatre in the foothills of the Dandenong Ranges."
+  },
+  {
+    "id": "mel-stag",
+    "name": "Strathmore Community Hall",
+    "area": "Strathmore",
+    "address": "50 Loeman Street, Strathmore VIC 3041",
+    "url": "https://www.stagtheatre.org/",
+    "programme": "https://www.stagtheatre.org/",
+    "note": "Local theatre in Strathmore, home to the Strathmore Theatrical Arts Group."
+  },
+  {
+    "id": "mel-frankston-high",
+    "name": "Frankston High School Theatre",
+    "area": "Frankston",
+    "address": "97 Foot Street, Frankston VIC 3199",
+    "url": "https://www.frankstontheatregroup.org.au/",
+    "programme": "https://www.frankstontheatregroup.org.au/whats-on-ftg",
+    "note": "A performance venue used by Frankston Theatre Group."
+  },
+  {
+    "id": "mel-beaumaris",
+    "name": "Beaumaris Theatre",
+    "area": "Beaumaris",
+    "address": "82 Wells Road, Beaumaris VIC 3193",
+    "url": "https://www.beaumaristheatre.com.au/",
+    "programme": "https://www.beaumaristheatre.com.au/whats-on",
+    "note": "Home of the bayside community company Beaumaris Theatre Inc."
+  }
+]);
+Object.assign(MELBOURNE_VENUE_NOTES_ZH, {
+  "mel-heidelberg": "位于罗萨纳的海德堡剧院，海德堡社区剧团在这里演出。",
+  "mel-eltham": "位于墨尔本东北部里瑟奇区，埃尔特姆小剧团在这里演出。",
+  "mel-basin": "位于丹德农山麓的社区剧场。",
+  "mel-stag": "由斯特拉斯莫尔戏剧艺术团使用的社区剧场。",
+  "mel-frankston-high": "弗兰克斯顿剧团在这所中学的剧场演出。",
+  "mel-beaumaris": "博马里斯社区剧团的演出场地，位于墨尔本海湾区。"
+});
+MELBOURNE_SHOWS.push(...[
+  {
+    "id": "mr-pres-round-2027",
+    "title": "Mr. Pres!!!!! The Fake Musical",
+    "venue": "mel-round",
+    "genre": "音乐剧",
+    "company": "Steve Paix",
+    "scale": "独立制作",
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "source": "https://www.theround.com.au/MrPres",
+    "booking": "https://tickets.theround.com.au/tiny/MrPres",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://www.theround.com.au/sites/theround/files/styles/metatag_image_default/public/2026-11/mr_pres_web_banner_hero_image_939x512.png?itok=svnk4EOg",
+    "imageSource": "https://www.theround.com.au/MrPres",
+    "desc": "A restless US president and an ambitious first lady contend with flattering billionaires and a strange visitor in Steve Paix’s musical satire, performed by Julian Dunham and Tamara Kuldin.",
+    "descZh": "白宫里，总统心有不甘，第一夫人野心勃勃，富豪们忙着献殷勤。一个神秘访客突然到来，让史蒂夫·派克斯的这出政治音乐喜剧更添波折。",
+    "sessions": [
+      [
+        "2027-02-20",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://www.theround.com.au/MrPres",
+    "calendarCheckedAt": "2026-12-27T01:00:20.446912+00:00",
+    "evidenceUrls": [
+      "https://www.theround.com.au/MrPres",
+      "https://www.theround.com.au/whats-on"
+    ],
+    "duration": "Approx. 2 hours including interval",
+    "space": "The Round – Studio",
+    "priceText": "A$39–49"
+  },
+  {
+    "id": "annie-nova-round-2027",
+    "title": "Annie",
+    "venue": "mel-round",
+    "genre": "音乐剧",
+    "company": "NOVA Music Theatre",
+    "scale": "社区剧团",
+    "start": "2027-03-12",
+    "end": "2027-03-21",
+    "source": "https://www.theround.com.au/Annie",
+    "booking": "https://tickets.theround.com.au/tiny/NOVAAnnie",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://www.theround.com.au/sites/theround/files/styles/metatag_image_default/public/2026-08/annie_-_hero_cropped.jpg?itok=mymawpyt",
+    "imageSource": "https://www.theround.com.au/Annie",
+    "desc": "In Depression-era New York, Annie escapes Miss Hannigan’s orphanage and sets out to find her parents. NOVA’s community production brings local young performers together under director Noel Browne.",
+    "descZh": "大萧条时期的纽约，安妮逃出汉尼根小姐掌管的孤儿院，踏上寻找父母的旅程。诺埃尔·布朗执导，墨尔本东区的年轻演员共同出演。",
+    "sessions": [
+      [
+        "2027-03-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-14",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-03-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-21",
+        "13:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://www.theround.com.au/Annie",
+    "calendarCheckedAt": "2026-12-27T01:00:26.410495+00:00",
+    "evidenceUrls": [
+      "https://www.theround.com.au/Annie",
+      "https://www.theround.com.au/whats-on"
+    ],
+    "duration": "Approx. 2 hours 30 minutes including interval",
+    "space": "The Round – Theatre",
+    "priceText": "A$50–60"
+  },
+  {
+    "id": "happiest-man-round-2027",
+    "title": "The Happiest Man on Earth",
+    "venue": "mel-round",
+    "genre": "话剧",
+    "company": "Monstrous Theatre & Neil Gooding",
+    "scale": "专业制作",
+    "start": "2027-03-05",
+    "end": "2027-03-06",
+    "source": "https://www.theround.com.au/HappiestMan",
+    "booking": "https://www.theround.com.au/HappiestMan",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://www.theround.com.au/sites/theround/files/styles/metatag_image_default/public/2026-11/web_hero.png?itok=T-yGjcNk",
+    "imageSource": "https://www.theround.com.au/HappiestMan",
+    "desc": "In Mark St. Germain’s solo play, Holocaust survivor Eddie Jaku shares memories of loss and the encounters that shaped his decision to spend his life speaking about kindness.",
+    "descZh": "这部独角戏改编自大屠杀幸存者埃迪·雅库的回忆录。他回望失去亲友的岁月，讲述哪些相遇让他决心用余生传递善意。",
+    "sessions": [
+      [
+        "2027-03-05",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "13:30",
+        "Post-show Q&A",
+        "演后问答"
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://www.theround.com.au/HappiestMan",
+    "calendarCheckedAt": "2026-12-27T01:00:38.853470+00:00",
+    "evidenceUrls": [
+      "https://www.theround.com.au/HappiestMan",
+      "https://www.theround.com.au/whats-on"
+    ],
+    "duration": "75 minutes without interval",
+    "bookingNote": "Subscriptions are on sale. Individual tickets go on sale on 14 January 2027.",
+    "bookingNoteZh": "目前可订套票，单场票于 2027 年 1 月 14 日开售。",
+    "space": "The Round – Theatre",
+    "priceText": "A$30–75"
+  },
+  {
+    "id": "cirque-nouvelle-round-2027",
+    "title": "Cirque Nouvelle - A New Evolution of Circus",
+    "venue": "mel-round",
+    "genre": "马戏",
+    "company": "Cameo Rascale Entertainment",
+    "scale": "商业巡演",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "source": "https://www.theround.com.au/CirqueNouvelle",
+    "booking": "https://tickets.theround.com.au/tiny/CirqueNouvelle",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://www.theround.com.au/sites/theround/files/styles/metatag_image_default/public/2025-10/web_banner_939_x_512px_.jpg?itok=-3MP18F5",
+    "imageSource": "https://www.theround.com.au/CirqueNouvelle",
+    "desc": "An eccentric ringmaster introduces Australian circus artists in a family show that pairs acrobatics with comedy. Recommended for ages three and up.",
+    "descZh": "古怪的马戏团团长带着观众认识来自澳大利亚各地的演员，让杂技与喜剧轮番登场。适合三岁及以上观众。",
+    "sessions": [
+      [
+        "2027-01-21",
+        "18:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://www.theround.com.au/CirqueNouvelle",
+    "calendarCheckedAt": "2026-12-27T01:00:32.303742+00:00",
+    "evidenceUrls": [
+      "https://www.theround.com.au/CirqueNouvelle",
+      "https://www.theround.com.au/whats-on"
+    ],
+    "duration": "75 minutes without interval",
+    "space": "The Round – Theatre",
+    "priceText": "A$45–65"
+  },
+  {
+    "id": "the-hits-of-broadway-chapel-2027",
+    "title": "Curtain Call: The Hits of Broadway",
+    "venue": "mel-chapel",
+    "genre": "音乐剧场",
+    "company": "Sam Steven Productions",
+    "scale": "独立制作",
+    "start": "2027-03-18",
+    "end": "2027-03-20",
+    "source": "https://chapeloffchapel.com.au/show/curtain-call-the-hits-of-broadway/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/173225",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/12/Curtain-Call-The-Hits-of-Broadway-1203-x-631.png",
+    "imageSource": "https://chapeloffchapel.com.au/show/curtain-call-the-hits-of-broadway/",
+    "desc": "Sam Steven Productions returns to The Loft with a concert of musical theatre favourites, bringing together recent Broadway hits and songs from older shows such as Cabaret and The Wizard of Oz.",
+    "descZh": "这台音乐剧选曲演唱会回到阁楼剧场，将近年的百老汇热门作品与《歌厅》《绿野仙踪》等经典剧目的歌曲排在同一张节目单上。",
+    "sessions": [
+      [
+        "2027-03-18",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://chapeloffchapel.com.au/show/curtain-call-the-hits-of-broadway/",
+    "calendarCheckedAt": "2026-12-27T01:03:01.410688+00:00",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/curtain-call-the-hits-of-broadway/",
+      "https://chapeloffchapel.com.au/whats-on/"
+    ],
+    "duration": "2 hours 20 minutes including interval",
+    "space": "The Loft",
+    "priceText": "A$55–60"
+  },
+  {
+    "id": "jacquis-healing-circle-chapel-2027",
+    "title": "Jacqui’s Hilarious Healing Circle",
+    "venue": "mel-chapel",
+    "genre": "卡巴莱",
+    "company": "Jacqui Randa",
+    "scale": "独立制作",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
+    "source": "https://chapeloffchapel.com.au/show/jacquis-hilarious-healing-circle/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/171845",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/11/Jacquis-Hilarious-Healing-Circle-1203-x-631.png",
+    "imageSource": "https://chapeloffchapel.com.au/show/jacquis-hilarious-healing-circle/",
+    "desc": "Singer and pianist Jacqui Randa turns a self-help circle into a night of cabaret, using powerhouse ballads and comedy to explore the pressure to appear fine.",
+    "descZh": "歌手兼钢琴手杰奎·兰达把自助疗愈小组搬上卡巴莱舞台，借抒情歌与幽默，拆穿那句勉强说出口的“我很好”。",
+    "sessions": [
+      [
+        "2027-01-29",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://chapeloffchapel.com.au/show/jacquis-hilarious-healing-circle/",
+    "calendarCheckedAt": "2026-12-27T01:03:07.382537+00:00",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/jacquis-hilarious-healing-circle/",
+      "https://chapeloffchapel.com.au/whats-on/"
+    ],
+    "duration": "75 minutes without interval",
+    "festival": "Midsumma Festival",
+    "space": "The Loft",
+    "priceText": "A$32–37"
+  },
+  {
+    "id": "lesbian-love-stories-chapel-2027",
+    "title": "Lesbian Love Stories",
+    "venue": "mel-chapel",
+    "genre": "卡巴莱",
+    "company": "The Local Lesbians",
+    "scale": "独立制作",
+    "start": "2027-02-02",
+    "end": "2027-02-03",
+    "source": "https://chapeloffchapel.com.au/show/lesbian-love-stories-3/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/171922",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/11/Lesbian-Love-Stories-1203-x-631.png",
+    "imageSource": "https://chapeloffchapel.com.au/show/lesbian-love-stories-3/",
+    "desc": "The Local Lesbians return to Chapel Off Chapel for a third season, weaving anonymous stories of women falling in love into songs and spoken-word performances.",
+    "descZh": "The Local Lesbians 第三次把这部作品带回剧场，以歌曲与口述交织出来自世界各地的匿名故事，讲述女性之间的爱情。",
+    "sessions": [
+      [
+        "2027-02-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-03",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://chapeloffchapel.com.au/show/lesbian-love-stories-3/",
+    "calendarCheckedAt": "2026-12-27T01:03:13.537136+00:00",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/lesbian-love-stories-3/",
+      "https://chapeloffchapel.com.au/whats-on/"
+    ],
+    "duration": "60 minutes without interval",
+    "festival": "Midsumma Festival",
+    "space": "The Loft",
+    "priceText": "A$59"
+  },
+  {
+    "id": "pinocchio-make-a-scene-chapel-2027",
+    "title": "Pinocchio",
+    "venue": "mel-chapel",
+    "genre": "亲子剧",
+    "company": "Make a Scene",
+    "scale": "独立制作",
+    "start": "2027-05-18",
+    "end": "2027-05-29",
+    "source": "https://chapeloffchapel.com.au/show/pinocchio/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/170816",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/10/Pinocchio_Alana_hero.jpg",
+    "imageSource": "https://chapeloffchapel.com.au/show/pinocchio/",
+    "desc": "One actor uses masks and puppetry to tell Carlo Collodi’s story of a wooden puppet who longs to be a real boy. This production draws on the traditions of travelling storytellers.",
+    "descZh": "一名演员借助面具和木偶分饰多角，沿用巡游说书人的方式，讲述科洛迪笔下那个一心想变成真正男孩的木偶的冒险。",
+    "sessions": [
+      [
+        "2027-05-18",
+        "11:30",
+        ""
+      ],
+      [
+        "2027-05-19",
+        "11:30",
+        ""
+      ],
+      [
+        "2027-05-20",
+        "11:30",
+        ""
+      ],
+      [
+        "2027-05-20",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-21",
+        "11:30",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-05-25",
+        "11:30",
+        ""
+      ],
+      [
+        "2027-05-26",
+        "11:30",
+        ""
+      ],
+      [
+        "2027-05-27",
+        "11:30",
+        ""
+      ],
+      [
+        "2027-05-27",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-28",
+        "11:30",
+        ""
+      ],
+      [
+        "2027-05-29",
+        "16:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://chapeloffchapel.com.au/show/pinocchio/",
+    "calendarCheckedAt": "2026-12-27T01:03:25.274648+00:00",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/pinocchio/",
+      "https://chapeloffchapel.com.au/whats-on/"
+    ],
+    "duration": "60 minutes without interval",
+    "space": "The Loft",
+    "priceText": "A$35–40"
+  },
+  {
+    "id": "scenes-climate-era-malvern-2027",
+    "title": "Scenes from the Climate Era",
+    "venue": "mel-chapel",
+    "genre": "话剧",
+    "company": "Malvern Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-06-24",
+    "end": "2027-07-04",
+    "source": "https://chapeloffchapel.com.au/show/scenes-from-the-climate-era/",
+    "booking": "https://Chapel.sales.ticketsearch.com/sales/salesevent/173058",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://chapeloffchapel.com.au/wp-content/uploads/2026/12/Scenes-From-The-Climate-Era-Facebook.jpg",
+    "imageSource": "https://chapeloffchapel.com.au/show/scenes-from-the-climate-era/",
+    "desc": "Farmers, scientists, bankers and firefighters speak about a changing climate in this ensemble play. Directed by Blake Stringer, the scenes trace the impact of environmental change on everyday decisions.",
+    "descZh": "农民、科学家、银行职员和消防员从各自的生活出发谈论气候变化。布莱克·斯特林格执导这部群戏，追问环境的改变怎样影响日常选择。",
+    "sessions": [
+      [
+        "2027-06-24",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-25",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-26",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-02",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-03",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-04",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://chapeloffchapel.com.au/show/scenes-from-the-climate-era/",
+    "calendarCheckedAt": "2026-12-27T01:03:31.210632+00:00",
+    "evidenceUrls": [
+      "https://chapeloffchapel.com.au/show/scenes-from-the-climate-era/",
+      "https://chapeloffchapel.com.au/whats-on/"
+    ],
+    "duration": "75 minutes without interval",
+    "space": "The Loft",
+    "priceText": "A$30–35"
+  },
+  {
+    "id": "pinocchio-encore-clayton-2027",
+    "title": "Pinocchio",
+    "venue": "mel-clayton",
+    "genre": "亲子剧",
+    "company": "Encore Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-01-14",
+    "end": "2027-01-23",
+    "source": "https://encoretheatre.com.au/season-1/",
+    "booking": "https://encoretheatre.com.au/season-1/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://encoretheatre.com.au/wp-content/uploads/2026/11/Pinocchio-640x800.png",
+    "imageSource": "https://encoretheatre.com.au/season-1/",
+    "desc": "Christine Simmonds directs Encore’s family pantomime in Clayton. Jiminy Cricket tries to steer a mischievous wooden puppet away from Stromboli, through Pleasure Island and out of a whale’s belly.",
+    "descZh": "克里斯廷·西蒙兹执导这出家庭喜剧。蟋蟀吉米尼一路提醒爱闯祸的木偶提防坏人，两人穿过欢乐岛，最后还得想办法逃出鲸鱼肚子。",
+    "sessions": [
+      [
+        "2027-01-14",
+        "11:00",
+        ""
+      ],
+      [
+        "2027-01-14",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-01-15",
+        "11:00",
+        ""
+      ],
+      [
+        "2027-01-15",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "11:00",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-01-21",
+        "11:00",
+        ""
+      ],
+      [
+        "2027-01-21",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-01-22",
+        "11:00",
+        ""
+      ],
+      [
+        "2027-01-22",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "11:00",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://encoretheatre.com.au/season-1/",
+    "calendarCheckedAt": "2026-12-27T01:03:03.250269+00:00",
+    "evidenceUrls": [
+      "https://encoretheatre.com.au/season-1/",
+      "https://encoretheatre.com.au/",
+      "https://encoretheatre.com.au/tickets/"
+    ],
+    "bookingNote": "The theatre also accepts telephone bookings on 1300 739 099.",
+    "bookingNoteZh": "也可致电剧团 1300 739 099 订票。",
+    "duration": "Approx. 90 minutes",
+    "priceText": "A$15"
+  },
+  {
+    "id": "mr-bennets-bride-eltham-2027",
+    "title": "Mr Bennet’s Bride",
+    "venue": "mel-eltham",
+    "genre": "喜剧",
+    "company": "Eltham Little Theatre",
+    "scale": "社区剧团",
+    "start": "2027-02-12",
+    "end": "2027-02-27",
+    "source": "https://vdl.org.au/vdl-play/mr-bennets-bride-3/",
+    "booking": "https://www.elthamlittletheatre.org.au/season-one-2026",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/09/1-250x83.png",
+    "imageSource": "https://vdl.org.au/vdl-play/mr-bennets-bride-3/",
+    "desc": "Emma Wood’s comedy goes back to the days before Pride and Prejudice. Young Mr Bennet wants to avoid marriage, but his father is determined to secure the future of the family estate.",
+    "descZh": "艾玛·伍德的喜剧把时间拨回《傲慢与偏见》之前。年轻的班纳特先生一心躲避婚事，父亲却急于为家族庄园安排好未来。",
+    "sessions": [
+      [
+        "2027-02-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-14",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/mr-bennets-bride-3/",
+    "calendarCheckedAt": "2026-12-27T01:00:36.435778+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/mr-bennets-bride-3/",
+      "https://www.elthamlittletheatre.org.au/season-one-2026",
+      "https://www.elthamlittletheatre.org.au/conact",
+      "https://www.elthamlittletheatre.org.au/"
+    ],
+    "bookingNote": "The online ticket link could not be confirmed. Contact the ticket secretary on 0411 713 095.",
+    "bookingNoteZh": "暂未核实网上购票链接，可致电 0411 713 095 联系剧团票务负责人。",
+    "priceText": "A$20–30"
+  },
+  {
+    "id": "our-town-eltham-2027",
+    "title": "Our Town",
+    "venue": "mel-eltham",
+    "genre": "话剧",
+    "company": "Eltham Little Theatre",
+    "scale": "社区剧团",
+    "start": "2027-04-16",
+    "end": "2027-05-01",
+    "source": "https://vdl.org.au/vdl-play/our-town-3/",
+    "booking": "https://www.elthamlittletheatre.org.au/season-two-2026",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/09/825309132_3008944336134511_8245671674622740706_n-250x354.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/our-town-3/",
+    "desc": "Thornton Wilder follows Emily and George as they grow up and fall in love in Grover’s Corners. The ordinary routines of a small town acquire new meaning when the story turns to loss.",
+    "descZh": "在格罗弗角小镇，艾米莉和乔治一起长大，相知相爱。桑顿·怀尔德笔下那些看似平凡的日常，在故事触及离别时显出新的意义。",
+    "sessions": [
+      [
+        "2027-04-16",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-04-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/our-town-3/",
+    "calendarCheckedAt": "2026-12-27T01:01:45.969682+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/our-town-3/",
+      "https://www.elthamlittletheatre.org.au/season-two-2026",
+      "https://www.elthamlittletheatre.org.au/conact",
+      "https://www.elthamlittletheatre.org.au/"
+    ],
+    "bookingNote": "The online ticket link could not be confirmed. Contact the ticket secretary on 0411 713 095.",
+    "bookingNoteZh": "暂未核实网上购票链接，可致电 0411 713 095 联系剧团票务负责人。",
+    "priceText": "A$20–30"
+  },
+  {
+    "id": "a-child-of-science-beaumaris-2027",
+    "title": "A Child of Science",
+    "venue": "mel-beaumaris",
+    "genre": "话剧",
+    "company": "Beaumaris Theatre Inc.",
+    "scale": "社区剧团",
+    "start": "2027-02-26",
+    "end": "2027-03-13",
+    "source": "https://vdl.org.au/vdl-play/a-child-of-science/",
+    "booking": "https://www.beaumaristheatre.com.au/book",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/10/IMG_3809-250x122.jpeg",
+    "imageSource": "https://vdl.org.au/vdl-play/a-child-of-science/",
+    "desc": "Gareth Farr’s drama revisits the people behind the first IVF birth in 1978, following the researchers and families whose lives were changed by a controversial medical breakthrough.",
+    "descZh": "加雷思·法尔的剧作回到 1978 年首名试管婴儿诞生的年代，从研究人员和家庭的角度，讲述这项备受争议的医学突破如何改变他们的生活。",
+    "sessions": [
+      [
+        "2027-02-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-28",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-05",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-07",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-11",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/a-child-of-science/",
+    "calendarCheckedAt": "2026-12-27T01:00:07.691777+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/a-child-of-science/",
+      "https://www.beaumaristheatre.com.au/",
+      "https://www.beaumaristheatre.com.au/contact-us",
+      "https://www.beaumaristheatre.com.au/blog/2026/10/12/meet-the-director-candice-mitrousis",
+      "https://www.beaumaristheatre.com.au/book"
+    ],
+    "bookingNote": "The company has announced the show. Check the box office for ticket release on (03) 9583 6896.",
+    "bookingNoteZh": "剧团已公布演出，开票信息请向票房查询，电话 (03) 9583 6896。"
+  },
+  {
+    "id": "cemetery-club-heidelberg-2027",
+    "title": "The Cemetery Club",
+    "venue": "mel-heidelberg",
+    "genre": "喜剧",
+    "company": "Heidelberg Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-02-12",
+    "end": "2027-02-27",
+    "source": "https://vdl.org.au/vdl-play/the-cemetery-club-2/",
+    "booking": "https://www.htc.org.au/plays/2027/1tcc.html",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/12/HTC-2027-Cemetery-Club-D4-250x384.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/the-cemetery-club-2/",
+    "desc": "Three widows in Queens meet for tea before visiting their husbands’ graves. The arrival of a widowed butcher tests the friends’ very different ideas about starting over.",
+    "descZh": "纽约皇后区的三名寡妇每月一起喝茶，再去墓园看望亡夫。一名同样丧偶的肉铺老板出现后，她们对如何重新生活的不同想法渐渐浮出水面。",
+    "sessions": [
+      [
+        "2027-02-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-14",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-24",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/the-cemetery-club-2/",
+    "calendarCheckedAt": "2026-12-27T01:00:43.556188+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/the-cemetery-club-2/",
+      "https://www.htc.org.au/plays/2027/1tcc.html",
+      "https://www.htc.org.au/booking.html",
+      "https://www.htc.org.au/"
+    ],
+    "priceText": "A$30–32"
+  },
+  {
+    "id": "constellations-heidelberg-2027",
+    "title": "Constellations",
+    "venue": "mel-heidelberg",
+    "genre": "话剧",
+    "company": "Heidelberg Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-04-23",
+    "end": "2027-05-08",
+    "source": "https://vdl.org.au/vdl-play/constellations-2/",
+    "booking": "https://www.htc.org.au/plays/2027/2const.html",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2019/11/logobw.heidelberg-1.gif",
+    "imageSource": "https://vdl.org.au/vdl-play/constellations-2/",
+    "desc": "A physicist and a beekeeper meet at a barbecue. Nick Payne lets their relationship take several different paths, asking what might change if one of them made a different choice.",
+    "descZh": "一名物理学家和一名养蜂人在烧烤聚会上相识。尼克·佩恩让这段感情走向几种不同的未来，看看一次选择会怎样改变两个人的命运。",
+    "sessions": [
+      [
+        "2027-04-23",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-04-28",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-29",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-06",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/constellations-2/",
+    "calendarCheckedAt": "2026-12-27T01:04:26.837848+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/constellations-2/",
+      "https://www.htc.org.au/plays/2027/2const.html",
+      "https://www.htc.org.au/booking.html",
+      "https://www.htc.org.au/"
+    ],
+    "priceText": "A$30–32"
+  },
+  {
+    "id": "a-little-night-music-heidelberg-2027",
+    "title": "A Little Night Music",
+    "venue": "mel-heidelberg",
+    "genre": "音乐剧",
+    "company": "Heidelberg Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-11-26",
+    "end": "2027-12-11",
+    "source": "https://vdl.org.au/vdl-play/a-little-night-music/",
+    "booking": "https://www.htc.org.au/plays/2027/5alnm.html",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2019/11/logobw.heidelberg-1.gif",
+    "imageSource": "https://vdl.org.au/vdl-play/a-little-night-music/",
+    "desc": "A weekend in the country brings old lovers, new spouses and long-suppressed jealousies together in Stephen Sondheim and Hugh Wheeler’s musical set in Sweden.",
+    "descZh": "一次乡间周末聚会让旧情人、新婚伴侣和深藏的妒意齐聚一堂。斯蒂芬·桑德海姆与休·惠勒的音乐剧将这场情感纠葛放在瑞典。",
+    "sessions": [
+      [
+        "2027-11-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-27",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-11-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-28",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-12-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-02",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-03",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-04",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-12-04",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-05",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-12-08",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-09",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-11",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/a-little-night-music/",
+    "calendarCheckedAt": "2026-12-27T01:03:18.995105+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/a-little-night-music/",
+      "https://www.htc.org.au/plays/2027/5alnm.html",
+      "https://www.htc.org.au/booking.html",
+      "https://www.htc.org.au/"
+    ],
+    "priceText": "A$38–40"
+  },
+  {
+    "id": "switzerland-wlt-2027",
+    "title": "Switzerland",
+    "venue": "mel-williamstown-little",
+    "genre": "话剧",
+    "company": "Williamstown Little Theatre",
+    "scale": "社区剧团",
+    "start": "2027-04-21",
+    "end": "2027-05-08",
+    "source": "https://vdl.org.au/vdl-play/switzerland-6/",
+    "booking": "https://www.wlt.org.au/book-tickets",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/11/Switzerland-A4-250x354.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/switzerland-6/",
+    "desc": "A polished young visitor arrives at Patricia Highsmith’s secluded home in the Swiss Alps. The request for another Tom Ripley novel becomes a battle over who controls the story.",
+    "descZh": "帕特里夏·海史密斯隐居在瑞士阿尔卑斯山中。一名年轻访客登门催写下一部雷普利小说，两人却逐渐开始争夺故事的主导权。",
+    "sessions": [
+      [
+        "2027-04-21",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-04-28",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-29",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-05-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-06",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/switzerland-6/",
+    "calendarCheckedAt": "2026-12-27T01:01:52.999569+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/switzerland-6/",
+      "https://www.wlt.org.au/switzerland",
+      "https://www.wlt.org.au/contact",
+      "https://www.wlt.org.au/book-tickets"
+    ],
+    "priceText": "A$29–31"
+  },
+  {
+    "id": "chancers-wlt-2027",
+    "title": "Chancers",
+    "venue": "mel-williamstown-little",
+    "genre": "喜剧",
+    "company": "Williamstown Little Theatre",
+    "scale": "社区剧团",
+    "start": "2027-06-30",
+    "end": "2027-07-17",
+    "source": "https://vdl.org.au/vdl-play/chancers-4/",
+    "booking": "https://www.wlt.org.au/book-tickets",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/11/Chancers-A4-250x354.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/chancers-4/",
+    "desc": "Aiden and Dee’s corner shop can barely compete with the supermarkets. In Robert Massey’s Irish comedy, an unlikely opportunity arrives in the shape of a formidable local customer.",
+    "descZh": "艾登和迪经营的街角杂货店在连锁超市的挤压下难以维持。罗伯特·马西的爱尔兰喜剧让一位难缠的老顾客成了两人意外的转机。",
+    "sessions": [
+      [
+        "2027-06-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-02",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-03",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-04",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-07-07",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-08",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-09",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-11",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-07-14",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-15",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-16",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-17",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/chancers-4/",
+    "calendarCheckedAt": "2026-12-27T01:02:21.322869+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/chancers-4/",
+      "https://www.wlt.org.au/chancers",
+      "https://www.wlt.org.au/contact",
+      "https://www.wlt.org.au/book-tickets"
+    ],
+    "priceText": "A$29–31"
+  },
+  {
+    "id": "women-of-lockerbie-wlt-2027",
+    "title": "The Women of Lockerbie",
+    "venue": "mel-williamstown-little",
+    "genre": "话剧",
+    "company": "Williamstown Little Theatre",
+    "scale": "社区剧团",
+    "start": "2027-09-08",
+    "end": "2027-09-25",
+    "source": "https://vdl.org.au/vdl-play/the-women-of-lockerbie/",
+    "booking": "https://www.wlt.org.au/book-tickets",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/11/The-Women-of-Lockerbie-A4-250x354.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/the-women-of-lockerbie/",
+    "desc": "Seven years after the bombing of Pan Am Flight 103, a bereaved mother meets women in Lockerbie determined to wash and return passengers’ clothes to their families.",
+    "descZh": "泛美航空 103 号航班爆炸案七年后，一位失去孩子的母亲来到洛克比。在那里，一群当地妇女坚持要把遇难者的衣物洗净，交还给他们的家人。",
+    "sessions": [
+      [
+        "2027-09-08",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-09",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-12",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-09-15",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-16",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-19",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-09-22",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-23",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-24",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-25",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/the-women-of-lockerbie/",
+    "calendarCheckedAt": "2026-12-27T01:02:51.265772+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/the-women-of-lockerbie/",
+      "https://www.wlt.org.au/the-women-of-lockerbie",
+      "https://www.wlt.org.au/contact",
+      "https://www.wlt.org.au/book-tickets"
+    ],
+    "priceText": "A$29–31"
+  },
+  {
+    "id": "beginning-wlt-2027",
+    "title": "Beginning",
+    "venue": "mel-williamstown-little",
+    "genre": "话剧",
+    "company": "Williamstown Little Theatre",
+    "scale": "社区剧团",
+    "start": "2027-11-17",
+    "end": "2027-12-04",
+    "source": "https://vdl.org.au/vdl-play/beginning/",
+    "booking": "https://www.wlt.org.au/book-tickets",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/11/Beginning-A4-250x354.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/beginning/",
+    "desc": "Laura’s housewarming party is over, but Danny is still there. In David Eldridge’s two-hander, the question of one more drink opens up a much less ordinary conversation.",
+    "descZh": "劳拉的乔迁派对已经散场，丹尼却迟迟没有离开。大卫·埃尔德里奇的双人剧从一句“要不要再喝一杯”开始，让两人试探彼此靠近的可能。",
+    "sessions": [
+      [
+        "2027-11-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-21",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-11-24",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-25",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-28",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-12-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-02",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-03",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-12-04",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/beginning/",
+    "calendarCheckedAt": "2026-12-27T01:03:12.096022+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/beginning/",
+      "https://www.wlt.org.au/beginning",
+      "https://www.wlt.org.au/contact",
+      "https://www.wlt.org.au/book-tickets"
+    ],
+    "priceText": "A$29–31"
+  },
+  {
+    "id": "rabbit-hole-brighton-2027",
+    "title": "Rabbit Hole",
+    "venue": "mel-brighton",
+    "genre": "话剧",
+    "company": "Brighton Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-05-14",
+    "end": "2027-05-29",
+    "source": "https://vdl.org.au/vdl-play/rabbit-hole-5/",
+    "booking": "https://brightontheatre.com.au/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/11/Rabbit-Hole-1-250x353.png",
+    "imageSource": "https://vdl.org.au/vdl-play/rabbit-hole-5/",
+    "desc": "Eight months after their son’s death, Becca wants a new home and Howie wants to keep reminders of their child. Grief pulls the couple in opposite directions in David Lindsay-Abaire’s play.",
+    "descZh": "儿子去世八个月后，贝卡想搬家重新开始，豪伊却想留下孩子的物品。大卫·林赛－阿贝尔的剧作写出了悲痛怎样将这对夫妻推向不同的方向。",
+    "sessions": [
+      [
+        "2027-05-14",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-21",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-23",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-28",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-29",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/rabbit-hole-5/",
+    "calendarCheckedAt": "2026-12-27T01:02:07.101256+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/rabbit-hole-5/"
+    ],
+    "bookingNote": "Select Book Tickets on the theatre website or call 0493 069 479.",
+    "bookingNoteZh": "请在剧团官网选择 Book Tickets，或致电 0493 069 479。",
+    "priceText": "A$30–32"
+  },
+  {
+    "id": "garage-girls-brighton-2027",
+    "title": "Garage Girls",
+    "venue": "mel-brighton",
+    "genre": "喜剧",
+    "company": "Brighton Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-08-13",
+    "end": "2027-08-28",
+    "source": "https://vdl.org.au/vdl-play/garage-girls-2/",
+    "booking": "https://brightontheatre.com.au/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/11/Garage-Girls-A3-250x353.png",
+    "imageSource": "https://vdl.org.au/vdl-play/garage-girls-2/",
+    "desc": "In 1920s Melbourne, mechanic Alice Anderson opens a garage staffed by women. This Australian comedy follows the team as they challenge the expectations of customers and neighbours.",
+    "descZh": "20 世纪 20 年代的墨尔本，机械师爱丽丝·安德森开了一家全由女性经营的修车厂。这部澳大利亚喜剧讲述她和同伴如何挑战顾客与街坊的成见。",
+    "sessions": [
+      [
+        "2027-08-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-14",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-15",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-08-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-21",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-08-21",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-22",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-08-25",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-28",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/garage-girls-2/",
+    "calendarCheckedAt": "2026-12-27T01:02:36.199859+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/garage-girls-2/"
+    ],
+    "bookingNote": "Select Book Tickets on the theatre website or call 0493 069 479.",
+    "bookingNoteZh": "请在剧团官网选择 Book Tickets，或致电 0493 069 479。",
+    "priceText": "A$30–32"
+  },
+  {
+    "id": "yes-prime-minister-brighton-2027",
+    "title": "Yes, Prime Minister",
+    "venue": "mel-brighton",
+    "genre": "喜剧",
+    "company": "Brighton Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-11-05",
+    "end": "2027-11-20",
+    "source": "https://vdl.org.au/vdl-play/yes-prime-minister-5/",
+    "booking": "https://brightontheatre.com.au/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/11/Yes-Prime-Minister-1-250x353.png",
+    "imageSource": "https://vdl.org.au/vdl-play/yes-prime-minister-5/",
+    "desc": "At Chequers, Prime Minister Jim Hacker faces an international crisis when a foreign minister attaches an extraordinary condition to a potential rescue deal. Sir Humphrey is close at hand.",
+    "descZh": "在契克斯庄园，一名外国部长给救急协议附加了一个惊人条件。首相吉姆·哈克陷入外交危机，汉弗莱爵士就在一旁出谋划策。",
+    "sessions": [
+      [
+        "2027-11-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-06",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-07",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-11-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-11-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-14",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-11-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-20",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/yes-prime-minister-5/",
+    "calendarCheckedAt": "2026-12-27T01:02:58.400665+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/yes-prime-minister-5/"
+    ],
+    "bookingNote": "Select Book Tickets on the theatre website or call 0493 069 479.",
+    "bookingNoteZh": "请在剧团官网选择 Book Tickets，或致电 0493 069 479。",
+    "priceText": "A$30–32"
+  },
+  {
+    "id": "fast-girls-1812-2027",
+    "title": "Fast Girls",
+    "venue": "mel-1812",
+    "genre": "喜剧",
+    "company": "The 1812 Theatre",
+    "scale": "社区剧团",
+    "start": "2027-05-20",
+    "end": "2027-06-12",
+    "source": "https://www.1812theatre.com.au/2027-season/",
+    "booking": "https://www.1812theatre.com.au/2027-season/fast-girls/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://www.1812theatre.com.au/wp-content/uploads/2026/10/03-Fast-Girls-scaled.png",
+    "imageSource": "https://www.1812theatre.com.au/2027-season/",
+    "desc": "In 1980s Manhattan, Lucy enjoys her independence while her closest friend longs to settle down. Diana Amsterdam’s comedy puts both women’s convictions about love to the test.",
+    "descZh": "在 20 世纪 80 年代的曼哈顿，露西享受独身生活，好友却盼着早日安定下来。戴安娜·阿姆斯特丹的喜剧让两人对爱情的信念都面临考验。",
+    "sessions": [
+      [
+        "2027-05-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-21",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-23",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-29",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-30",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-06-02",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-03",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-04",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-06",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-06-09",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-12",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/fast-girls-2/",
+    "calendarCheckedAt": "2026-12-27T01:02:14.585708+00:00",
+    "evidenceUrls": [
+      "https://www.1812theatre.com.au/2027-season/",
+      "https://vdl.org.au/vdl-play/fast-girls-2/",
+      "https://www.1812theatre.com.au/2027-season/fast-girls/"
+    ],
+    "space": "The Lowe Auditorium",
+    "priceText": "A$30"
+  },
+  {
+    "id": "dial-m-for-murder-encore-2027",
+    "title": "Dial M for Murder",
+    "venue": "mel-clayton",
+    "genre": "话剧",
+    "company": "Encore Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-04-16",
+    "end": "2027-04-25",
+    "source": "https://vdl.org.au/vdl-play/dial-m-for-murder-3/",
+    "booking": "https://encoretheatre.com.au/tickets/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/11/Screen-Shot-2026-11-08-at-18.10.25-250x311.png",
+    "imageSource": "https://vdl.org.au/vdl-play/dial-m-for-murder-3/",
+    "desc": "In Frederick Knott’s thriller, a retired tennis player plans the murder of his wealthy wife. One detail goes wrong, forcing him to improvise a second scheme to cover his tracks.",
+    "descZh": "弗雷德里克·诺特的惊悚剧中，一名退役网球选手谋划杀害富有的妻子。一个细节出了差错，他只得临时编织另一场阴谋来掩盖真相。",
+    "sessions": [
+      [
+        "2027-04-16",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/dial-m-for-murder-3/",
+    "calendarCheckedAt": "2026-12-27T01:01:39.245303+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/dial-m-for-murder-3/",
+      "https://encoretheatre.com.au/",
+      "https://encoretheatre.com.au/tickets/",
+      "https://encoretheatre.com.au/season-1/"
+    ],
+    "bookingNote": "Check the company’s ticket desk on 1300 739 099 for release dates.",
+    "bookingNoteZh": "开票时间请向剧团票房查询，电话 1300 739 099。",
+    "priceText": "A$35"
+  },
+  {
+    "id": "and-then-there-were-none-ftg-2027",
+    "title": "And Then There Were None",
+    "venue": "mel-frankston-high",
+    "genre": "话剧",
+    "company": "Frankston Theatre Group",
+    "scale": "社区剧团",
+    "start": "2027-04-02",
+    "end": "2027-04-11",
+    "source": "https://vdl.org.au/vdl-play/and-then-there-were-none-6/",
+    "booking": "https://www.frankstontheatregroup.org.au/events/and-then-there-were-none",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/12/Screenshot_20261216_232236_Facebook-250x177.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/and-then-there-were-none-6/",
+    "desc": "Ten strangers are invited to an isolated island and accused of past crimes. As members of the group begin to die, the survivors realise the killer may be one of them.",
+    "descZh": "十名陌生人受邀来到孤岛，却被指控曾犯下罪行。随着同行者接连遇害，幸存者意识到凶手或许就藏在他们当中。",
+    "sessions": [
+      [
+        "2027-04-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/and-then-there-were-none-6/",
+    "calendarCheckedAt": "2026-12-27T01:03:58.322859+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/and-then-there-were-none-6/",
+      "https://www.frankstontheatregroup.org.au/events/and-then-there-were-none",
+      "https://www.frankstontheatregroup.org.au/"
+    ],
+    "bookingNote": "The company says tickets will be released in 2027. Call the box office on 0437 117 881.",
+    "bookingNoteZh": "剧团表示将在 2027 年开票，票房电话 0437 117 881。",
+    "priceText": "A$12–30"
+  },
+  {
+    "id": "california-suite-stag-2027",
+    "title": "California Suite",
+    "venue": "mel-stag",
+    "genre": "喜剧",
+    "company": "Strathmore Theatrical Arts Group",
+    "scale": "社区剧团",
+    "start": "2027-03-11",
+    "end": "2027-03-20",
+    "source": "https://vdl.org.au/vdl-play/california-suite-2/",
+    "booking": "https://www.stagtheatre.org/california-suite",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/10/stagtheatre_insta-CaliforniaSuite_01_21159-250x313.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/california-suite-2/",
+    "desc": "Neil Simon’s comedy follows a succession of guests through the same Beverly Hills hotel suite. Estranged parents, an Oscar nominee and two feuding couples bring their own dramas to the room.",
+    "descZh": "尼尔·西蒙的喜剧让几拨住客先后走进比弗利山庄同一间酒店套房。离异的父母、奥斯卡提名演员和闹翻的两对夫妻带来各自的烦恼。",
+    "sessions": [
+      [
+        "2027-03-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-14",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/california-suite-2/",
+    "calendarCheckedAt": "2026-12-27T01:03:51.380613+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/california-suite-2/",
+      "https://www.stagtheatre.org/",
+      "https://www.stagtheatre.org/california-suite",
+      "https://www.stagtheatre.org/contact"
+    ],
+    "priceText": "A$20–25",
+    "bookingNote": "The programme and theatre calendars differ. Only matching times are listed. Please confirm other performances with the box office.",
+    "bookingNoteZh": "节目表与剧院日历的部分时间不一致。这里只列出双方一致的场次，其余时间请向票房确认。"
+  },
+  {
+    "id": "midnight-murder-at-hamlington-hall-basin-2027",
+    "title": "Midnight Murder at Hamlington Hall",
+    "venue": "mel-basin",
+    "genre": "喜剧",
+    "company": "The Basin Theatre Group",
+    "scale": "社区剧团",
+    "start": "2027-02-19",
+    "end": "2027-03-07",
+    "source": "https://vdl.org.au/vdl-play/midnight-murder-at-hamlington-hall/",
+    "booking": "https://thebasintheatre.au/event/midnight-murder-at-hamlington-hall/2027-02-19/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/09/MMaHH_ImageS12027_VDL-250x131.png",
+    "imageSource": "https://vdl.org.au/vdl-play/midnight-murder-at-hamlington-hall/",
+    "desc": "With illness sweeping through their cast, an amateur company tries to stage a murder mystery for a visiting councillor. Hats, accents and roles change hands at alarming speed.",
+    "descZh": "演出在即，业余剧团的大半演员却病倒了。为了向到场的议员演好这出谋杀悬疑剧，剩下的人只好不停换帽子、换口音、换角色。",
+    "sessions": [
+      [
+        "2027-02-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-02-28",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-07",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/midnight-murder-at-hamlington-hall/",
+    "calendarCheckedAt": "2026-12-27T01:00:28.999783+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/midnight-murder-at-hamlington-hall/",
+      "https://thebasintheatre.au/",
+      "https://thebasintheatre.au/event/midnight-murder-at-hamlington-hall/2027-02-19/"
+    ],
+    "priceText": "A$30"
+  },
+  {
+    "id": "key-for-two-basin-2027",
+    "title": "Key for Two",
+    "venue": "mel-basin",
+    "genre": "喜剧",
+    "company": "The Basin Theatre Group",
+    "scale": "社区剧团",
+    "start": "2027-04-30",
+    "end": "2027-05-16",
+    "source": "https://vdl.org.au/vdl-play/key-for-two-2/",
+    "booking": "https://thebasintheatre.au/event/key-for-two/2027-04-30/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/10/Key_for_Two_800x600-2-250x187.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/key-for-two-2/",
+    "desc": "Harriet carefully keeps her two married lovers on separate schedules. When her plans unravel, the flat in Brighton becomes a maze of invented illnesses and mistaken identities.",
+    "descZh": "哈丽特精心安排两位已婚情人错开时间上门。计划一乱，她在布赖顿的公寓里便接连上演装病、认错人和临时圆谎的闹剧。",
+    "sessions": [
+      [
+        "2027-04-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/key-for-two-2/",
+    "calendarCheckedAt": "2026-12-27T01:01:59.886029+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/key-for-two-2/",
+      "https://thebasintheatre.au/",
+      "https://thebasintheatre.au/event/key-for-two/2027-04-30/"
+    ],
+    "priceText": "A$30",
+    "bookingNote": "The programme and theatre calendars differ. Only matching times are listed. Please confirm other performances with the box office.",
+    "bookingNoteZh": "节目表与剧院日历的部分时间不一致。这里只列出双方一致的场次，其余时间请向票房确认。"
+  },
+  {
+    "id": "eight-women-basin-2027",
+    "title": "8 Women",
+    "venue": "mel-basin",
+    "genre": "喜剧",
+    "company": "The Basin Theatre Group",
+    "scale": "社区剧团",
+    "start": "2027-07-02",
+    "end": "2027-07-18",
+    "source": "https://vdl.org.au/vdl-play/8-women/",
+    "booking": "https://thebasintheatre.au/event/8-women/2027-07-02/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/10/8_Women_800x600-250x187.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/8-women/",
+    "desc": "Snow cuts off a French country house just before Christmas. When the head of the family is found dead, eight women must sort through one another’s secrets to find the killer.",
+    "descZh": "圣诞节前夕，大雪封住了法国乡间的一座宅邸。男主人突然遇害，屋里的八名女性不得不揭开彼此的秘密，寻找凶手。",
+    "sessions": [
+      [
+        "2027-07-02",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-03",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-03",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-04",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-09",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-10",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-11",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-16",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-17",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-18",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/8-women/",
+    "calendarCheckedAt": "2026-12-27T01:02:28.603952+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/8-women/",
+      "https://thebasintheatre.au/",
+      "https://thebasintheatre.au/event/8-women/2027-07-02/"
+    ],
+    "priceText": "A$30"
+  },
+  {
+    "id": "admissions-basin-2027",
+    "title": "Admissions",
+    "venue": "mel-basin",
+    "genre": "话剧",
+    "company": "The Basin Theatre Group",
+    "scale": "社区剧团",
+    "start": "2027-09-03",
+    "end": "2027-09-19",
+    "source": "https://vdl.org.au/vdl-play/admissions-3/",
+    "booking": "https://thebasintheatre.au/event/admissions/2027-09-03/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/10/Admissions_800x600-250x187.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/admissions-3/",
+    "desc": "An admissions director and a headmaster have worked for years to diversify their New England school. Their convictions face a personal test when their son applies to university.",
+    "descZh": "一对夫妻分别担任新英格兰一所学校的招生主任和校长，多年来致力于推动生源多元化。轮到自己的儿子申请大学时，两人的信念经受了考验。",
+    "sessions": [
+      [
+        "2027-09-03",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-04",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-09-04",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-05",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-09-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-11",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-09-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-12",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-09-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-18",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-09-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-09-19",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/admissions-3/",
+    "calendarCheckedAt": "2026-12-27T01:02:43.441147+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/admissions-3/",
+      "https://thebasintheatre.au/",
+      "https://thebasintheatre.au/event/admissions/2027-09-03/"
+    ],
+    "priceText": "A$30"
+  },
+  {
+    "id": "mother-and-son-basin-2027",
+    "title": "Mother and Son",
+    "venue": "mel-basin",
+    "genre": "喜剧",
+    "company": "The Basin Theatre Group",
+    "scale": "社区剧团",
+    "start": "2027-11-12",
+    "end": "2027-11-28",
+    "source": "https://vdl.org.au/vdl-play/mother-and-son-2/",
+    "booking": "https://thebasintheatre.au/event/mother-and-son/2027-11-12/",
+    "bookingLabel": "Official tickets / show page",
+    "image": "https://vdl.org.au/wp-content/uploads/2026/10/Mother-and-Son_800x600-1-250x187.jpg",
+    "imageSource": "https://vdl.org.au/vdl-play/mother-and-son-2/",
+    "desc": "Geoffrey Atherden brings Arthur and his ageing mother Maggie to the stage. As Arthur tries to regain some independence, Maggie has her own ideas about how the family should work.",
+    "descZh": "杰弗里·阿瑟登把亚瑟与年迈母亲玛吉的故事搬上舞台。亚瑟想过一点独立生活，玛吉却对一家人该如何相处另有打算。",
+    "sessions": [
+      [
+        "2027-11-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-11-27",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-27",
+    "detailChecked": true,
+    "calendarSource": "https://vdl.org.au/vdl-play/mother-and-son-2/",
+    "calendarCheckedAt": "2026-12-27T01:03:05.452859+00:00",
+    "evidenceUrls": [
+      "https://vdl.org.au/vdl-play/mother-and-son-2/",
+      "https://thebasintheatre.au/",
+      "https://thebasintheatre.au/event/mother-and-son/2027-11-12/"
+    ],
+    "priceText": "A$30",
+    "bookingNote": "The programme and theatre calendars differ. Only matching times are listed. Please confirm other performances with the box office.",
+    "bookingNoteZh": "节目表与剧院日历的部分时间不一致。这里只列出双方一致的场次，其余时间请向票房确认。"
+  }
+]);

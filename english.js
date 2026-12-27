@@ -215,13 +215,15 @@ const EN_SHOWS = {
     "dateNote": "Extended through 3 January 2027."
   },
   "moulin-rouge-the-musical": {
-    "priceText": "See the official listing for prices",
-    "priceNote": "The Ticketmaster API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "Moulin Rouge! The Musical plays at Sydney Lyric from 2027-03-09 to 2027-05-02; the official ticketing page lists 62 performances. This entry is aggregated from the official Ticketmaster listing and has no published synopsis yet.",
-    "schedule": "62 published performances from 2027-03-09 to 2027-05-02. See the calendar below for dates and times; this is not a guaranteed season total.",
-    "access": "Accessible seating, latecomer and venue notices: check the official Ticketmaster listing.",
-    "imageCredit": "Official promotional artwork © Sydney Lyric"
+    "priceText": "See the venue for prices and availability",
+    "priceNote": "Check the date and ticket category before booking.",
+    "duration": "155 minutes including a 20-minute interval",
+    "desc": "Baz Luhrmann’s film comes to the stage in a musical that weaves together more than 70 songs from over 160 years of music to tell a story of love and freedom.",
+    "schedule": "64 verified performances. The full season may include other dates.",
+    "access": "Audio description on 22 May at 2 pm and Auslan on 30 May at 3 pm. Ages 12+. Strobe effects and pyrotechnics.",
+    "imageCredit": "Official promotional artwork © Sydney Lyric",
+    "bookingLabel": "Theatre ticket information",
+    "dateNote": "Partial calendar. 30 May is the latest verified performance, not a confirmed closing date."
   },
   "the-shark-is-broken": {
     "priceText": "See the official listing for prices",
@@ -339,12 +341,13 @@ const EN_SHOWS = {
     "imageCredit": "Official promotional artwork © State Theatre"
   },
   "whispering-jack-the-john-farnham-musical": {
-    "priceText": "See the official listing for prices",
-    "priceNote": "The Ticketmaster API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "Whispering Jack: The John Farnham Musical plays at Roslyn Packer Theatre from 2026-11-15 to 2027-01-03; the official ticketing page lists 57 performances. This entry is aggregated from the official Ticketmaster listing and has no published synopsis yet.",
-    "schedule": "57 published performances from 2026-11-15 to 2027-01-03. See the calendar below for dates and times; this is not a guaranteed season total.",
-    "access": "Accessible seating, latecomer and venue notices: check the official Ticketmaster listing."
+    "priceText": "Adults A$160–260",
+    "priceNote": "Listed as sold out on 27 December. Limited last-minute releases may be possible.",
+    "duration": "Approx. 150 minutes including interval",
+    "desc": "In 1986 John Farnham and his new band set to work in a suburban Melbourne garage. This musical follows a father short of money as he records the album that will transform his career.",
+    "schedule": "57 verified performances. The full season may include other dates.",
+    "access": "Loud effects, haze, some coarse language and depictions of smoking, drugs and alcohol.",
+    "bookingLabel": "Theatre ticket information"
   },
   "the-addams-family": {
     "priceText": "See the official listing for prices",
@@ -373,40 +376,44 @@ const EN_SHOWS = {
     "imageCredit": "Official promotional artwork © State Theatre"
   },
   "2026-sydney-comedy-revue": {
-    "priceText": "See the official listing for prices",
-    "priceNote": "The Ticketmaster API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "2026 Sydney Comedy Revue plays at State Theatre from 2026-12-29 to 2026-12-29; the official ticketing page lists 1 performances. This entry is aggregated from the official Ticketmaster listing and has no published synopsis yet.",
-    "schedule": "1 published performances from 2026-12-29 to 2026-12-29. See the calendar below for dates and times; this is not a guaranteed season total.",
-    "access": "Accessible seating, latecomer and venue notices: check the official Ticketmaster listing.",
-    "imageCredit": "Official promotional artwork © State Theatre"
+    "priceText": "See the venue for prices and availability",
+    "priceNote": "Check the date and ticket category before booking.",
+    "duration": "Approx. 125 minutes including interval",
+    "desc": "Vince Sorrenti and Mary Coustas as Effie join Jonathan Biggins, Phil Scott and a line-up of Australian stand-ups for an evening of satire and character comedy.",
+    "schedule": "1 verified performances.",
+    "access": "18+ only. First act at 8:30 pm. Coarse language and adult themes.",
+    "imageCredit": "Official promotional artwork © State Theatre",
+    "bookingLabel": "Theatre ticket information"
   },
   "matt-mathews-not-what-i-ordered-world-tour": {
-    "priceText": "See the official listing for prices",
-    "priceNote": "The Ticketmaster API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "Matt Mathews: Not What I Ordered World Tour plays at State Theatre from 2027-01-14 to 2027-01-15; the official ticketing page lists 2 performances. This entry is aggregated from the official Ticketmaster listing and has no published synopsis yet.",
-    "schedule": "2 published performances from 2027-01-14 to 2027-01-15. See the calendar below for dates and times; this is not a guaranteed season total.",
-    "access": "Accessible seating, latecomer and venue notices: check the official Ticketmaster listing.",
-    "imageCredit": "Official promotional artwork © State Theatre"
+    "priceText": "See the venue for prices and availability",
+    "priceNote": "Check the date and ticket category before booking.",
+    "duration": "Check with the venue",
+    "desc": "Matt Mathews turns awkward encounters, small-town drama and the mishaps of chasing a dream into stand-up comedy.",
+    "schedule": "2 verified performances.",
+    "access": "Professional recording at the venue. Show starts at 7 pm.",
+    "imageCredit": "Official promotional artwork © State Theatre",
+    "bookingLabel": "Theatre ticket information"
   },
   "troy-hawke-never-stop-never-change": {
-    "priceText": "See the official listing for prices",
-    "priceNote": "The Ticketmaster API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "Troy Hawke - Never Stop, Never Change! plays at State Theatre from 2027-01-23 to 2027-01-23; the official ticketing page lists 1 performances. This entry is aggregated from the official Ticketmaster listing and has no published synopsis yet.",
-    "schedule": "1 published performances from 2027-01-23 to 2027-01-23. See the calendar below for dates and times; this is not a guaranteed season total.",
-    "access": "Accessible seating, latecomer and venue notices: check the official Ticketmaster listing.",
-    "imageCredit": "Official promotional artwork © State Theatre"
+    "priceText": "See the venue for prices and availability",
+    "priceNote": "Check the date and ticket category before booking.",
+    "duration": "Approx. 110 minutes including interval",
+    "desc": "Troy Hawke tackles angry security guards, compliments that land badly and the crossed wires of making conversation online and in person.",
+    "schedule": "1 verified performances.",
+    "access": "Strictly 14+. Support at 7:30 pm and Troy Hawke at 8:10 pm.",
+    "imageCredit": "Official promotional artwork © State Theatre",
+    "bookingLabel": "Theatre ticket information"
   },
   "randy-feltface-gimmick": {
-    "priceText": "See the official listing for prices",
-    "priceNote": "The Ticketmaster API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "Randy Feltface - Gimmick plays at State Theatre from 2027-02-09 to 2027-02-09; the official ticketing page lists 1 performances. This entry is aggregated from the official Ticketmaster listing and has no published synopsis yet.",
-    "schedule": "1 published performances from 2027-02-09 to 2027-02-09. See the calendar below for dates and times; this is not a guaranteed season total.",
-    "access": "Accessible seating, latecomer and venue notices: check the official Ticketmaster listing.",
-    "imageCredit": "Official promotional artwork © State Theatre"
+    "priceText": "See the venue for prices and availability",
+    "priceNote": "Check the date and ticket category before booking.",
+    "duration": "Approx. 90 minutes",
+    "desc": "Randy Feltface embraces the accusation that he is a gimmick and builds a stand-up show around a rapid succession of deliberately silly jokes.",
+    "schedule": "1 verified performances.",
+    "access": "Brodi Snook at 7:30 pm and Randy Feltface at 7:50 pm.",
+    "imageCredit": "Official promotional artwork © State Theatre",
+    "bookingLabel": "Theatre ticket information"
   },
   "monty-python-s-spamalot": {
     "priceText": "See the official listing for prices",
@@ -3847,28 +3854,28 @@ const EN_SHOWS = {
   },
   "a-clockwork-orange": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
     "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-05-08 to 2027-06-06, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-05-08 to 2027-06-06 but tickets are not on sale yet. The performance calendar is added once booking opens.",
+    "desc": "Fifteen-year-old Alex loves Beethoven and terrorises his neighbours. Tom Wright adapts Anthony Burgess’s novel about violence and the freedom to choose.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "game-set-match": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "On the evening of his mother’s funeral, Josh meets Ray, and their conversation becomes a night of memory, sparring and revelation.",
-    "schedule": "The official season runs from 7 to 24 January 2027. A sample of explicitly listed performances is shown; check the venue for the full calendar.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "95 minutes, no interval",
+    "desc": "Josh has spent years in the shadow of his tennis champion mother. On the night of her funeral, he meets Ray, a match for him in a long, searching exchange of memories.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "up-late-with-bianca-hunt": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
     "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-01-15 to 2027-01-17. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "3 published performances from 2027-01-15 to 2027-01-17. See the calendar below for dates and times; this is not a guaranteed season total.",
+    "desc": "Bianca Hunt hosts three different late-night variety shows, mixing guest interviews, comic sketches and live acts for Sydney Festival.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
@@ -3883,136 +3890,136 @@ const EN_SHOWS = {
   },
   "stereophonic": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
     "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-03-20 to 2027-04-25, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-03-20 to 2027-04-25 but tickets are not on sale yet. The performance calendar is added once booking opens.",
+    "desc": "A rock band on the brink of fame goes into the studio. As the musicians piece together a breakthrough record, their relationships begin to break up.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "dancing-at-lughnasa": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
     "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-11-06 to 2027-12-12, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-11-06 to 2027-12-12 but tickets are not on sale yet. The performance calendar is added once booking opens.",
+    "desc": "In County Donegal in 1936, the five Mundy sisters share a small cottage with young Michael. Their brother Jack returns from missionary work to a household already struggling to get by.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "the-landlord": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
     "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-09-25 to 2027-10-24, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-09-25 to 2027-10-24 but tickets are not on sale yet. The performance calendar is added once booking opens.",
+    "desc": "John owns two terraces in Surry Hills. On his 65th birthday, his adult children bring their troubles home and the question of who will inherit what takes on new urgency.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "wish-you-were-here": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
     "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-08-28 to 2027-09-19, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-08-28 to 2027-09-19 but tickets are not on sale yet. The performance calendar is added once booking opens.",
+    "desc": "In suburban Iran in 1978, a group of friends plan weddings while protests against the Shah fill the streets. Revolution reshapes the lives they imagined sharing.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "the-search-for-signs-of-intelligent-life-in-the-universe": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
     "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-06-12 to 2027-07-18, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-06-12 to 2027-07-18 but tickets are not on sale yet. The performance calendar is added once booking opens.",
+    "desc": "Aliens recruit Trudy to find evidence that humanity has something to recommend it. Jane Wagner’s parade of comic characters gives her plenty of material to sift through.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "the-lark": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-02-10 to 2027-03-07, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-02-10 to 2027-03-07 but tickets are not on sale yet. The performance calendar is added once booking opens.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "75 minutes, no interval",
+    "desc": "Rose has spent her life behind the bar of a small city pub called The Lark. With demolition approaching, she must imagine a future outside its walls.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "redfern-renaissance": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-01-15 to 2027-01-23, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-01-15 to 2027-01-23 but tickets are not on sale yet. The performance calendar is added once booking opens.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "60 minutes, no interval",
+    "desc": "Angeline Penrith brings artists together for readings and conversations honouring the National Black Theatre and the First Nations theatre movement in 1970s Redfern.",
+    "schedule": "Downstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "dirty-diamonds": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
     "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-07-31 to 2027-08-22, tickets not yet on sale. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "The season is announced for 2027-07-31 to 2027-08-22 but tickets are not on sale yet. The performance calendar is added once booking opens.",
+    "desc": "On a 1990s road trip, Jordan, a Noongar DJ, and Cassie, a Kalkadoon forensic investigator, go from strangers to unlikely travelling companions with a biker in pursuit.",
+    "schedule": "Upstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "fairview": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-11-07 to 2027-11-27. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "6 published performances from 2027-11-07 to 2027-11-27. See the calendar below for dates and times; this is not a guaranteed season total.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "100 minutes, no interval",
+    "desc": "A family gathering is filmed as a multi-camera sitcom. As the shoot unravels, Jackie Sibblies Drury asks how race shapes who gets to watch and who must perform.",
+    "schedule": "Downstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "the-crocodile": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-09-26 to 2027-10-16. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "6 published performances from 2027-09-26 to 2027-10-16. See the calendar below for dates and times; this is not a guaranteed season total.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "90 minutes, no interval",
+    "desc": "A civil servant survives inside a crocodile. While the authorities debate his rescue, he begins to see the advantages of staying put in this adaptation of Dostoevsky’s satire.",
+    "schedule": "Downstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "a-handful-of-soil": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-08-29 to 2027-09-19. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "6 published performances from 2027-08-29 to 2027-09-19. See the calendar below for dates and times; this is not a guaranteed season total.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "90 minutes, no interval",
+    "desc": "Daley Rangi writes and directs this Satiu Studios production for Belvoir’s independent 25A season. The company has yet to release a plot summary and advises that the staging includes violence, loud effects and blackouts.",
+    "schedule": "Downstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "first-summer": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-08-01 to 2027-08-22. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "6 published performances from 2027-08-01 to 2027-08-22. See the calendar below for dates and times; this is not a guaranteed season total.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "90 minutes, no interval",
+    "desc": "Alani hides from deportation in the Queensland cane fields in 1906, where a secret romance begins. Thirty years later, two young workers uncover a trace of that history in the soil.",
+    "schedule": "Downstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "the-party-there": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-06-13 to 2027-07-03. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "6 published performances from 2027-06-13 to 2027-07-03. See the calendar below for dates and times; this is not a guaranteed season total.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "90 minutes, no interval",
+    "desc": "From Gadigal Country to Gaza, interwoven scenes follow lovers separated by blockades, protesters outside a police station and young people finding freedom at a clandestine dance party.",
+    "schedule": "Downstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "a-well-known-stranger": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-05-16 to 2027-06-06. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "6 published performances from 2027-05-16 to 2027-06-06. See the calendar below for dates and times; this is not a guaranteed season total.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "90 minutes, no interval",
+    "desc": "A Sydney family weighs the promise of hard work against the opportunities it actually brings. Each generation must decide what it owes the one before it.",
+    "schedule": "Downstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
   "getaway": {
     "priceText": "See the official listing for prices",
-    "priceNote": "The ticketing API returned no price, so none is shown.",
-    "duration": "",
-    "desc": "A production at Belvoir St Theatre, announced for 2027-04-11 to 2027-05-01. This entry is aggregated from the venue's own programme and has no published synopsis yet.",
-    "schedule": "6 published performances from 2027-04-11 to 2027-05-01. See the calendar below for dates and times; this is not a guaranteed season total.",
+    "priceNote": "Check ticket categories, availability and eligibility with Belvoir.",
+    "duration": "90 minutes, no interval",
+    "desc": "Ari crashes her best friend Emily’s hens weekend in rural NSW to talk her out of the wedding. Old school resentments turn the getaway into a dangerous night.",
+    "schedule": "Downstairs Theatre. Selected confirmed performances only. Check Belvoir for special booking conditions and the full calendar.",
     "access": "Accessible seating, latecomer and venue notices: check the official listing.",
     "imageCredit": "Official promotional artwork © Belvoir St Theatre"
   },
@@ -5913,4 +5920,713 @@ Object.assign(EN_LABELS, {
   "演后问答": "Q&A",
   "青少年免费": "Free Teen",
   "预演（核对时售罄）": "Preview Sold out"
+});
+
+EN_VENUES.seymour = "The University of Sydney’s performing arts centre. Check your listing for the Everest or Reginald Theatre.";
+Object.assign(EN_LABELS, {"开放字幕": "Open captions", "澳洲手语传译": "Auslan interpreted"});
+Object.assign(EN_SHOWS, {
+  "phive-the-boy-who-found-his-way-home-2027": {
+    "desc": "Iothamo swaps his city comforts for a family fishing competition in the Torres Strait. Jillian Boyd-Bowie’s play follows his efforts to find his place among relatives who never mince words.",
+    "priceText": "From A$25",
+    "bookingLabel": "Official tickets",
+    "access": "Ages 6+. References to bereavement, some coarse language and haze. Assisted listening and wheelchair access.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 60 minutes without interval",
+    "schedule": "PHIVE · Individual times published by the venue."
+  },
+  "phive-the-quizzical-mr-jeff-2027": {
+    "desc": "Mr Jeff combines circus hoops, sleight of hand and physical comedy in a family show where familiar objects seem to ignore gravity.",
+    "priceText": "From A$25",
+    "bookingLabel": "Official tickets",
+    "access": "For ages 5 and up. Assisted listening and wheelchair access.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 60 minutes without interval",
+    "schedule": "PHIVE · Individual times published by the venue."
+  },
+  "phive-goat-yarns-a-lunar-new-year-festival-2027": {
+    "desc": "National Theatre of Parramatta and Slanted Theatre welcome the Year of the Goat with two evenings of new stories from Asian Australian artists across generations.",
+    "priceText": "A$25",
+    "bookingLabel": "Official tickets",
+    "access": "Contains adult themes. Assisted listening and wheelchair access.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 90 minutes without interval",
+    "schedule": "PHIVE · Individual times published by the venue."
+  },
+  "phive-raw-comedy-2027": {
+    "desc": "Emerging comics take turns at the microphone in Parramatta for a 2027 RAW Comedy heat. The audience discovers the line-up on the night.",
+    "priceText": "A$20",
+    "bookingLabel": "Official tickets",
+    "access": "Coarse language and adult themes. Assisted listening and wheelchair access.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 120 minutes including interval",
+    "schedule": "PHIVE · Individual times published by the venue."
+  },
+  "phive-peter-allen-not-the-boy-next-door-2027": {
+    "desc": "Four vocalists and a band led by Steven Kramer revisit the music of Peter Allen. Hayden Tonazzi directs this Hayes Theatre Co cabaret, here for its Parramatta season.",
+    "priceText": "From A$75",
+    "bookingLabel": "Official tickets",
+    "access": "Open captions on 11 February at 7:30 pm. Strobe lighting. Assisted listening and wheelchair access.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 75 minutes without interval",
+    "schedule": "PHIVE · Individual times published by the venue."
+  },
+  "phive-slurs-from-the-heart-2027": {
+    "desc": "Gabriel and Genevieve share a home and a relationship neither can define. Their third flatmate, Mira, lives in a cage and voices what both would rather leave unsaid.",
+    "priceText": "From A$35",
+    "bookingLabel": "Official tickets",
+    "access": "Strong language and adult themes. Assisted listening and wheelchair access.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 80 minutes without interval",
+    "schedule": "PHIVE · Individual times published by the venue."
+  },
+  "phive-its-iconic-2027": {
+    "desc": "A queer cast from Improv Theatre Sydney takes inspiration from LGBTQIA+ icons across the centuries, from Sappho to Hayley Kiyoko, to create comedy on the spot.",
+    "priceText": "A$25",
+    "bookingLabel": "Official tickets",
+    "access": "Coarse language and adult themes. Assisted listening and wheelchair access.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 90 minutes without interval",
+    "schedule": "PHIVE · Individual times published by the venue."
+  },
+  "phive-a-beginners-guide-to-ancient-egypt-2027": {
+    "desc": "Comedian and amateur Egyptologist AJ Lamarque gives an irreverent history lesson that takes in pyramids, hieroglyphs and ancient Egyptian burial customs.",
+    "priceText": "From A$33",
+    "bookingLabel": "Official tickets",
+    "access": "Coarse language and adult themes. Assisted listening and wheelchair access.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 60 minutes without interval",
+    "schedule": "PHIVE · Individual times published by the venue."
+  },
+  "seymour-truck-driver-2027": {
+    "desc": "Bev takes the audience along on his outback truck route. His dry commentary on a changing Australia reveals the loneliness behind the jokes.",
+    "priceText": "A$59.90 · A Reserve",
+    "bookingLabel": "Official tickets",
+    "access": "Everest Theatre. Ages 15+. Strong language, flashing lights, references to drugs and sex.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 95 minutes without interval",
+    "schedule": "Everest Theatre · Individual times published by the venue."
+  },
+  "seymour-statues-2027": {
+    "desc": "Yusuf finds an old mixtape after his father Mustafa dies. The recordings reveal a side of the quiet man he never knew, a young rapper dreaming of stardom in 1990s London.",
+    "priceText": "A$41 previews, A$59 full price Tue–Thu",
+    "bookingLabel": "Official tickets",
+    "access": "Reginald Theatre. Ages 15+. Bereavement, violence, racism and mental health themes, haze and sudden sounds.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 75 minutes without interval",
+    "schedule": "Reginald Theatre · Individual times published by the venue."
+  },
+  "seymour-black-is-the-color-of-my-voice-2027": {
+    "desc": "Inspired by Nina Simone, Apphia Campbell plays a singer and civil rights activist grieving her father. Live songs punctuate the story of the choices that shaped her life.",
+    "priceText": "A$50 · B Reserve",
+    "bookingLabel": "Official tickets",
+    "access": "Everest Theatre. Ages 12+. Includes a gunshot sound.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 75 minutes without interval",
+    "schedule": "Everest Theatre · Individual times published by the venue."
+  },
+  "seymour-a-month-in-the-country-2027": {
+    "desc": "A young tutor arrives at a country estate and turns an idle summer into a tangle of rivalries and desire. Brian Friel adapts Ivan Turgenev’s play.",
+    "priceText": "A$41 previews, A$59 full price Tue–Thu",
+    "bookingLabel": "Official tickets",
+    "access": "Reginald Theatre. Recommended for ages 12+.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 150 minutes including interval",
+    "schedule": "Reginald Theatre · Individual times published by the venue."
+  },
+  "seymour-the-luck-child-2027": {
+    "desc": "David Collins uses physical comedy to tell the tale of a remarkably lucky boy. Kings, wizards and strange creatures test just how far luck can take him.",
+    "priceText": "A$39",
+    "bookingLabel": "Official tickets",
+    "access": "Everest Theatre. For ages 4–10 and families. Haze and loud or sudden sounds.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 45 minutes without interval",
+    "schedule": "Everest Theatre · Individual times published by the venue."
+  },
+  "seymour-offset-2027": {
+    "desc": "A blown fuse brings an electrician and a real estate agent together at two in the morning. An extraordinary bill sparks an unlikely connection in Anchuli Felicia King’s two-hander.",
+    "priceText": "A$41 previews, A$59 full price Tue–Thu",
+    "bookingLabel": "Official tickets",
+    "access": "Reginald Theatre. Ages 15+. Coarse language and sexual references.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 80 minutes without interval",
+    "schedule": "Reginald Theatre · Individual times published by the venue."
+  },
+  "seymour-3-winters-2027": {
+    "desc": "Four generations of women in the Kos family share a house in Zagreb. Across seventy years of political upheaval, the meaning of home and ownership keeps changing.",
+    "priceText": "A$41 previews, A$59 full price Tue–Thu",
+    "bookingLabel": "Official tickets",
+    "access": "Reginald Theatre. Ages 15+. Violence, coarse language, adult themes, haze and loud sounds.",
+    "imageCredit": "Official theatre artwork",
+    "duration": "Approx. 140 minutes including interval",
+    "schedule": "Reginald Theatre · Individual times published by the venue."
+  },
+  "enmore-john-achkar-2-2027": {
+    "desc": "John Achkar draws on his upbringing for an Arabic-language stand-up set about family, faith and the political contradictions that shaped his sense of identity.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Performed in Arabic. Some material may be distressing.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-fin-taylor-2027": {
+    "desc": "Fin Taylor takes his sharp online comedy on the road with a comeback special staged before he has even gone away.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seats.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-alok-2-2027": {
+    "desc": "Poet and comedian ALOK brings the stand-up show Eat Pray Leave to Enmore on the Australian and New Zealand tour.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seats.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-tom-allen-2027": {
+    "desc": "Tom Allen wants to live in the moment. A bus passenger playing music without earphones is just one of the everyday distractions that derail his good intentions.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seats.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-eli-matthewson-blood-bender-2027": {
+    "desc": "Eli Matthewson moved to London in pursuit of stardom. In Blood Bender he explains how that ambition left him unexpectedly covered in blood.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Loft. The Sunday performance starts at 5:30 pm.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Loft · Individual times published by the venue."
+  },
+  "enmore-abby-howells-hyena-2027": {
+    "desc": "New Zealand comic Abby Howells takes aim at her own profession in a stand-up show about making people laugh as a woman in comedy.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seats.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-david-cross-fake-joy-2027": {
+    "desc": "Actor, writer and comedian David Cross returns to the stand-up microphone at Enmore for the Sydney stop of his Fake Joy world tour.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seats.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-hasanal-habib-2027": {
+    "desc": "British Iraqi comedian Hasan Al-Habib works through his parents’ divorce, family estrangement and a lifelong fear of needles.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Loft. Sunday starts at 6:50 pm. Includes cancer and family estrangement.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Loft · Individual times published by the venue."
+  },
+  "enmore-bron-lewis-2027": {
+    "desc": "Bron Lewis spends the day biting her tongue. On stage she lets loose about growing children, a chaotic household and the exhausting work of being sociable.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seats.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  }
+});
+Object.assign(SHOW_SYNOPSES, {
+  "phive-the-boy-who-found-his-way-home-2027": {
+    "zh": "习惯了城市生活的伊奥塔莫回到托雷斯海峡。当地钓鱼比赛开锣，他既要应付爱打趣的阿姨们，也要重新认识自己的家人和文化。",
+    "en": "Iothamo swaps his city comforts for a family fishing competition in the Torres Strait. Jillian Boyd-Bowie’s play follows his efforts to find his place among relatives who never mince words.",
+    "sourceUrl": "https://riversideparramatta.com.au/whats-on/the-boy-who-found-his-way-home/",
+    "checkedAt": "2026-12-27"
+  },
+  "phive-the-quizzical-mr-jeff-2027": {
+    "zh": "杰夫先生把呼啦圈、物件杂耍和魔术编成一场喜剧。观众刚以为看穿了诀窍，手里的道具又不听重力使唤了。",
+    "en": "Mr Jeff combines circus hoops, sleight of hand and physical comedy in a family show where familiar objects seem to ignore gravity.",
+    "sourceUrl": "https://riversideparramatta.com.au/whats-on/the-quizzical-mr-jeff/",
+    "checkedAt": "2026-12-27"
+  },
+  "phive-goat-yarns-a-lunar-new-year-festival-2027": {
+    "zh": "为迎接农历羊年，帕拉马塔国家剧院与 Slanted Theatre 邀请亚裔澳大利亚创作者，用两个夜晚讲述跨越世代的生活故事。",
+    "en": "National Theatre of Parramatta and Slanted Theatre welcome the Year of the Goat with two evenings of new stories from Asian Australian artists across generations.",
+    "sourceUrl": "https://riversideparramatta.com.au/whats-on/goat-yarns-a-lunar-new-year-festival/",
+    "checkedAt": "2026-12-27"
+  },
+  "phive-raw-comedy-2027": {
+    "zh": "澳大利亚新人喜剧比赛来到帕拉马塔。参赛者轮番上台，用自己的新段子争取晋级。",
+    "en": "Emerging comics take turns at the microphone in Parramatta for a 2027 RAW Comedy heat. The audience discovers the line-up on the night.",
+    "sourceUrl": "https://riversideparramatta.com.au/whats-on/raw-comedy/",
+    "checkedAt": "2026-12-27"
+  },
+  "phive-peter-allen-not-the-boy-next-door-2027": {
+    "zh": "四位歌手和史蒂文·克雷默带领的现场乐队重访彼得·艾伦的作品。海斯剧团把这场歌舞秀带到帕拉马塔，这是 PHIVE 站的演期。",
+    "en": "Four vocalists and a band led by Steven Kramer revisit the music of Peter Allen. Hayden Tonazzi directs this Hayes Theatre Co cabaret, here for its Parramatta season.",
+    "sourceUrl": "https://riversideparramatta.com.au/whats-on/peter-allen-not-the-boy-next-door/",
+    "checkedAt": "2026-12-27"
+  },
+  "phive-slurs-from-the-heart-2027": {
+    "zh": "加布里埃尔和热纳维耶芙合住一间公寓，始终说不清彼此的关系。第三位室友米拉是两人的心声，住在笼子里，却最敢讲真话。",
+    "en": "Gabriel and Genevieve share a home and a relationship neither can define. Their third flatmate, Mira, lives in a cage and voices what both would rather leave unsaid.",
+    "sourceUrl": "https://riversideparramatta.com.au/whats-on/slurs-from-the-heart/",
+    "checkedAt": "2026-12-27"
+  },
+  "phive-its-iconic-2027": {
+    "zh": "悉尼即兴剧团的酷儿演员从萨福到海莉·清子等偶像身上汲取灵感，即兴演出一场跨越时代的喜剧。",
+    "en": "A queer cast from Improv Theatre Sydney takes inspiration from LGBTQIA+ icons across the centuries, from Sappho to Hayley Kiyoko, to create comedy on the spot.",
+    "sourceUrl": "https://riversideparramatta.com.au/whats-on/its-iconic/",
+    "checkedAt": "2026-12-27"
+  },
+  "phive-a-beginners-guide-to-ancient-egypt-2027": {
+    "zh": "喜剧演员兼业余埃及学爱好者 AJ 拉马克开了一堂特别的历史课，从金字塔、象形文字一路聊到古埃及的丧葬风俗。",
+    "en": "Comedian and amateur Egyptologist AJ Lamarque gives an irreverent history lesson that takes in pyramids, hieroglyphs and ancient Egyptian burial customs.",
+    "sourceUrl": "https://riversideparramatta.com.au/whats-on/a-beginners-guide-to-ancient-egypt/",
+    "checkedAt": "2026-12-27"
+  },
+  "seymour-truck-driver-2027": {
+    "zh": "跟随卡车司机贝夫穿越澳大利亚内陆。漫长公路上，他一边开车一边讲辛辣笑话，也说出自己面对家乡巨变时的孤独。",
+    "en": "Bev takes the audience along on his outback truck route. His dry commentary on a changing Australia reveals the loneliness behind the jokes.",
+    "sourceUrl": "https://www.seymourcentre.com/event/truck-driver/",
+    "checkedAt": "2026-12-27"
+  },
+  "seymour-statues-2027": {
+    "zh": "父亲穆斯塔法去世后，优素福找到一盒旧磁带。那个平日沉默寡言的男人，竟曾在上世纪九十年代的伦敦和好友组队说唱，做过明星梦。",
+    "en": "Yusuf finds an old mixtape after his father Mustafa dies. The recordings reveal a side of the quiet man he never knew, a young rapper dreaming of stardom in 1990s London.",
+    "sourceUrl": "https://www.seymourcentre.com/event/statues/",
+    "checkedAt": "2026-12-27"
+  },
+  "seymour-black-is-the-color-of-my-voice-2027": {
+    "zh": "阿菲娅·坎贝尔以妮娜·西蒙的经历为灵感，饰演一位刚失去父亲的歌手兼民权活动家。她在回忆和现场演唱中回望自己的选择。",
+    "en": "Inspired by Nina Simone, Apphia Campbell plays a singer and civil rights activist grieving her father. Live songs punctuate the story of the choices that shaped her life.",
+    "sourceUrl": "https://www.seymourcentre.com/event/black-is-the-color-of-my-voice/",
+    "checkedAt": "2026-12-27"
+  },
+  "seymour-a-month-in-the-country-2027": {
+    "zh": "一位年轻家庭教师来到乡间庄园，原本百无聊赖的夏天顿时充满试探与嫉妒。布赖恩·弗里尔根据屠格涅夫的剧作改编。",
+    "en": "A young tutor arrives at a country estate and turns an idle summer into a tangle of rivalries and desire. Brian Friel adapts Ivan Turgenev’s play.",
+    "sourceUrl": "https://www.seymourcentre.com/event/a-month-in-the-country/",
+    "checkedAt": "2026-12-27"
+  },
+  "seymour-the-luck-child-2027": {
+    "zh": "大卫·柯林斯以肢体喜剧讲述一个幸运男孩的奇遇。面对邪恶的国王、神秘的巫师和奇异的生物，男孩还得靠自己的勇气。",
+    "en": "David Collins uses physical comedy to tell the tale of a remarkably lucky boy. Kings, wizards and strange creatures test just how far luck can take him.",
+    "sourceUrl": "https://www.seymourcentre.com/event/the-luck-child/",
+    "checkedAt": "2026-12-27"
+  },
+  "seymour-offset-2027": {
+    "zh": "凌晨两点，保险丝烧断了。地产经纪叫来电工，得到一张天价账单。安楚莉·费利西娅·金的双人剧从这场紧急维修写起。",
+    "en": "A blown fuse brings an electrician and a real estate agent together at two in the morning. An extraordinary bill sparks an unlikely connection in Anchuli Felicia King’s two-hander.",
+    "sourceUrl": "https://www.seymourcentre.com/event/offset/",
+    "checkedAt": "2026-12-27"
+  },
+  "seymour-3-winters-2027": {
+    "zh": "克罗地亚萨格勒布的一栋老屋见证了科斯家族四代女性的命运。七十年间，政权更迭，家人也不断争论这栋房子该属于谁。",
+    "en": "Four generations of women in the Kos family share a house in Zagreb. Across seventy years of political upheaval, the meaning of home and ownership keeps changing.",
+    "sourceUrl": "https://www.seymourcentre.com/event/3-winters/",
+    "checkedAt": "2026-12-27"
+  },
+  "enmore-john-achkar-2-2027": {
+    "zh": "约翰·阿什卡尔用阿拉伯语讲述家庭、信仰和成长中的矛盾，回头审视这些经历如何塑造了自己。",
+    "en": "John Achkar draws on his upbringing for an Arabic-language stand-up set about family, faith and the political contradictions that shaped his sense of identity.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/john-achkar-2/"
+  },
+  "enmore-fin-taylor-2027": {
+    "zh": "芬·泰勒把网络短视频里的犀利喜剧搬上舞台，抢在自己需要复出之前先办一场复出秀。",
+    "en": "Fin Taylor takes his sharp online comedy on the road with a comeback special staged before he has even gone away.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/fin-taylor/"
+  },
+  "enmore-alok-2-2027": {
+    "zh": "诗人兼喜剧演员 ALOK 带着单口喜剧《Eat Pray Leave》来到悉尼，这是澳大利亚与新西兰巡演的恩莫尔站。",
+    "en": "Poet and comedian ALOK brings the stand-up show Eat Pray Leave to Enmore on the Australian and New Zealand tour.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/alok-2/"
+  },
+  "enmore-tom-allen-2027": {
+    "zh": "汤姆·艾伦想练习活在当下，却总被公交车上外放音乐的乘客分心。他把日常礼仪里的小摩擦讲成一场单口喜剧。",
+    "en": "Tom Allen wants to live in the moment. A bus passenger playing music without earphones is just one of the everyday distractions that derail his good intentions.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/tom-allen/"
+  },
+  "enmore-eli-matthewson-blood-bender-2027": {
+    "zh": "伊莱·马修森搬到伦敦追逐明星梦，最后却浑身是血。他在这场单口喜剧里倒叙中间出了什么岔子。",
+    "en": "Eli Matthewson moved to London in pursuit of stardom. In Blood Bender he explains how that ambition left him unexpectedly covered in blood.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/eli-matthewson-blood-bender/"
+  },
+  "enmore-abby-howells-hyena-2027": {
+    "zh": "新西兰喜剧演员艾比·豪厄尔斯拿自己的工作开涮，讲述女性在喜剧圈里争取笑声的经历。",
+    "en": "New Zealand comic Abby Howells takes aim at her own profession in a stand-up show about making people laugh as a woman in comedy.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/abby-howells-hyena/"
+  },
+  "enmore-david-cross-fake-joy-2027": {
+    "zh": "演员兼喜剧编剧大卫·克罗斯以单口喜剧的形式登台，在悉尼演出世界巡演作品《Fake Joy》。",
+    "en": "Actor, writer and comedian David Cross returns to the stand-up microphone at Enmore for the Sydney stop of his Fake Joy world tour.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/david-cross-fake-joy/"
+  },
+  "enmore-hasanal-habib-2027": {
+    "zh": "英籍伊拉克裔喜剧演员哈桑·哈比卜从父母离异讲到与亲人断绝往来，也坦白自己从小到大对打针的恐惧。",
+    "en": "British Iraqi comedian Hasan Al-Habib works through his parents’ divorce, family estrangement and a lifelong fear of needles.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/hasanal-habib/"
+  },
+  "enmore-bron-lewis-2027": {
+    "zh": "布朗·刘易斯白天要忍住对家庭琐事的吐槽，晚上站上舞台却不用再客气。孩子、伴侣和疲惫的社交生活都成了她的喜剧素材。",
+    "en": "Bron Lewis spends the day biting her tongue. On stage she lets loose about growing children, a chaotic household and the exhausting work of being sociable.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/bron-lewis/"
+  },
+  "moulin-rouge-the-musical": {
+    "zh": "巴兹·鲁赫曼的电影《红磨坊》被搬上音乐剧舞台。七十多首跨越一百六十年的歌曲交织在一起，唱出关于自由、美与爱的故事。",
+    "en": "Baz Luhrmann’s film comes to the stage in a musical that weaves together more than 70 songs from over 160 years of music to tell a story of love and freedom.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.sydneylyric.com.au/moulin-rouge-the-musical"
+  },
+  "whispering-jack-the-john-farnham-musical": {
+    "zh": "1986 年，约翰·法纳姆在墨尔本郊区的一间车库里和新乐队录制专辑。这部音乐剧回到他事业的转折点，讲述一位为生计发愁的父亲如何重新赢得听众。",
+    "en": "In 1986 John Farnham and his new band set to work in a suburban Melbourne garage. This musical follows a father short of money as he records the album that will transform his career.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.sydneytheatre.com.au/whats-on/2026/productions/whispering-jack"
+  },
+  "2026-sydney-comedy-revue": {
+    "zh": "年底的喜剧拼盘由文斯·索伦蒂、扮演艾菲的玛丽·库斯塔斯和多位澳大利亚单口喜剧演员同台演出，节目包括政治讽刺和人物模仿。",
+    "en": "Vince Sorrenti and Mary Coustas as Effie join Jonathan Biggins, Phil Scott and a line-up of Australian stand-ups for an evening of satire and character comedy.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/sydney-comedy-revue/"
+  },
+  "matt-mathews-not-what-i-ordered-world-tour": {
+    "zh": "马特·马修斯从小镇风波讲到追梦路上那些尴尬的偶遇，拿计划赶不上变化的日子开涮。",
+    "en": "Matt Mathews turns awkward encounters, small-town drama and the mishaps of chasing a dream into stand-up comedy.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/matt-mathews/"
+  },
+  "troy-hawke-never-stop-never-change": {
+    "zh": "特洛伊·霍克遇上了脾气暴躁的保安，他的赞美也总让人摸不着头脑。这场单口喜剧搜罗了线上线下的沟通误会。",
+    "en": "Troy Hawke tackles angry security guards, compliments that land badly and the crossed wires of making conversation online and in person.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/troy-hawke/"
+  },
+  "randy-feltface-gimmick": {
+    "zh": "兰迪·费尔特费斯决定接下别人送给他的“噱头”标签。这一次，他干脆把舞台留给一连串荒诞的笑话。",
+    "en": "Randy Feltface embraces the accusation that he is a gimmick and builds a stand-up show around a rapid succession of deliberately silly jokes.",
+    "checkedAt": "2026-12-27",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/randy-feltface/"
+  }
+});
+
+Object.assign(SHOW_SYNOPSES, {
+  "mr-pres-round-2027": {
+    "en": "A restless US president and an ambitious first lady contend with flattering billionaires and a strange visitor in Steve Paix’s musical satire, performed by Julian Dunham and Tamara Kuldin.",
+    "zh": "白宫里，总统心有不甘，第一夫人野心勃勃，富豪们忙着献殷勤。一个神秘访客突然到来，让史蒂夫·派克斯的这出政治音乐喜剧更添波折。",
+    "sourceUrl": "https://www.theround.com.au/MrPres",
+    "checkedAt": "2026-12-27"
+  },
+  "annie-nova-round-2027": {
+    "en": "In Depression-era New York, Annie escapes Miss Hannigan’s orphanage and sets out to find her parents. NOVA’s community production brings local young performers together under director Noel Browne.",
+    "zh": "大萧条时期的纽约，安妮逃出汉尼根小姐掌管的孤儿院，踏上寻找父母的旅程。诺埃尔·布朗执导，墨尔本东区的年轻演员共同出演。",
+    "sourceUrl": "https://www.theround.com.au/Annie",
+    "checkedAt": "2026-12-27"
+  },
+  "happiest-man-round-2027": {
+    "en": "In Mark St. Germain’s solo play, Holocaust survivor Eddie Jaku shares memories of loss and the encounters that shaped his decision to spend his life speaking about kindness.",
+    "zh": "这部独角戏改编自大屠杀幸存者埃迪·雅库的回忆录。他回望失去亲友的岁月，讲述哪些相遇让他决心用余生传递善意。",
+    "sourceUrl": "https://www.theround.com.au/HappiestMan",
+    "checkedAt": "2026-12-27"
+  },
+  "cirque-nouvelle-round-2027": {
+    "en": "An eccentric ringmaster introduces Australian circus artists in a family show that pairs acrobatics with comedy. Recommended for ages three and up.",
+    "zh": "古怪的马戏团团长带着观众认识来自澳大利亚各地的演员，让杂技与喜剧轮番登场。适合三岁及以上观众。",
+    "sourceUrl": "https://www.theround.com.au/CirqueNouvelle",
+    "checkedAt": "2026-12-27"
+  },
+  "the-hits-of-broadway-chapel-2027": {
+    "en": "Sam Steven Productions returns to The Loft with a concert of musical theatre favourites, bringing together recent Broadway hits and songs from older shows such as Cabaret and The Wizard of Oz.",
+    "zh": "这台音乐剧选曲演唱会回到阁楼剧场，将近年的百老汇热门作品与《歌厅》《绿野仙踪》等经典剧目的歌曲排在同一张节目单上。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/curtain-call-the-hits-of-broadway/",
+    "checkedAt": "2026-12-27"
+  },
+  "jacquis-healing-circle-chapel-2027": {
+    "en": "Singer and pianist Jacqui Randa turns a self-help circle into a night of cabaret, using powerhouse ballads and comedy to explore the pressure to appear fine.",
+    "zh": "歌手兼钢琴手杰奎·兰达把自助疗愈小组搬上卡巴莱舞台，借抒情歌与幽默，拆穿那句勉强说出口的“我很好”。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/jacquis-hilarious-healing-circle/",
+    "checkedAt": "2026-12-27"
+  },
+  "lesbian-love-stories-chapel-2027": {
+    "en": "The Local Lesbians return to Chapel Off Chapel for a third season, weaving anonymous stories of women falling in love into songs and spoken-word performances.",
+    "zh": "The Local Lesbians 第三次把这部作品带回剧场，以歌曲与口述交织出来自世界各地的匿名故事，讲述女性之间的爱情。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/lesbian-love-stories-3/",
+    "checkedAt": "2026-12-27"
+  },
+  "pinocchio-make-a-scene-chapel-2027": {
+    "en": "One actor uses masks and puppetry to tell Carlo Collodi’s story of a wooden puppet who longs to be a real boy. This production draws on the traditions of travelling storytellers.",
+    "zh": "一名演员借助面具和木偶分饰多角，沿用巡游说书人的方式，讲述科洛迪笔下那个一心想变成真正男孩的木偶的冒险。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/pinocchio/",
+    "checkedAt": "2026-12-27"
+  },
+  "scenes-climate-era-malvern-2027": {
+    "en": "Farmers, scientists, bankers and firefighters speak about a changing climate in this ensemble play. Directed by Blake Stringer, the scenes trace the impact of environmental change on everyday decisions.",
+    "zh": "农民、科学家、银行职员和消防员从各自的生活出发谈论气候变化。布莱克·斯特林格执导这部群戏，追问环境的改变怎样影响日常选择。",
+    "sourceUrl": "https://chapeloffchapel.com.au/show/scenes-from-the-climate-era/",
+    "checkedAt": "2026-12-27"
+  },
+  "pinocchio-encore-clayton-2027": {
+    "en": "Christine Simmonds directs Encore’s family pantomime in Clayton. Jiminy Cricket tries to steer a mischievous wooden puppet away from Stromboli, through Pleasure Island and out of a whale’s belly.",
+    "zh": "克里斯廷·西蒙兹执导这出家庭喜剧。蟋蟀吉米尼一路提醒爱闯祸的木偶提防坏人，两人穿过欢乐岛，最后还得想办法逃出鲸鱼肚子。",
+    "sourceUrl": "https://encoretheatre.com.au/season-1/",
+    "checkedAt": "2026-12-27"
+  },
+  "mr-bennets-bride-eltham-2027": {
+    "en": "Emma Wood’s comedy goes back to the days before Pride and Prejudice. Young Mr Bennet wants to avoid marriage, but his father is determined to secure the future of the family estate.",
+    "zh": "艾玛·伍德的喜剧把时间拨回《傲慢与偏见》之前。年轻的班纳特先生一心躲避婚事，父亲却急于为家族庄园安排好未来。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/mr-bennets-bride-3/",
+    "checkedAt": "2026-12-27"
+  },
+  "our-town-eltham-2027": {
+    "en": "Thornton Wilder follows Emily and George as they grow up and fall in love in Grover’s Corners. The ordinary routines of a small town acquire new meaning when the story turns to loss.",
+    "zh": "在格罗弗角小镇，艾米莉和乔治一起长大，相知相爱。桑顿·怀尔德笔下那些看似平凡的日常，在故事触及离别时显出新的意义。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/our-town-3/",
+    "checkedAt": "2026-12-27"
+  },
+  "a-child-of-science-beaumaris-2027": {
+    "en": "Gareth Farr’s drama revisits the people behind the first IVF birth in 1978, following the researchers and families whose lives were changed by a controversial medical breakthrough.",
+    "zh": "加雷思·法尔的剧作回到 1978 年首名试管婴儿诞生的年代，从研究人员和家庭的角度，讲述这项备受争议的医学突破如何改变他们的生活。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/a-child-of-science/",
+    "checkedAt": "2026-12-27"
+  },
+  "cemetery-club-heidelberg-2027": {
+    "en": "Three widows in Queens meet for tea before visiting their husbands’ graves. The arrival of a widowed butcher tests the friends’ very different ideas about starting over.",
+    "zh": "纽约皇后区的三名寡妇每月一起喝茶，再去墓园看望亡夫。一名同样丧偶的肉铺老板出现后，她们对如何重新生活的不同想法渐渐浮出水面。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/the-cemetery-club-2/",
+    "checkedAt": "2026-12-27"
+  },
+  "constellations-heidelberg-2027": {
+    "en": "A physicist and a beekeeper meet at a barbecue. Nick Payne lets their relationship take several different paths, asking what might change if one of them made a different choice.",
+    "zh": "一名物理学家和一名养蜂人在烧烤聚会上相识。尼克·佩恩让这段感情走向几种不同的未来，看看一次选择会怎样改变两个人的命运。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/constellations-2/",
+    "checkedAt": "2026-12-27"
+  },
+  "a-little-night-music-heidelberg-2027": {
+    "en": "A weekend in the country brings old lovers, new spouses and long-suppressed jealousies together in Stephen Sondheim and Hugh Wheeler’s musical set in Sweden.",
+    "zh": "一次乡间周末聚会让旧情人、新婚伴侣和深藏的妒意齐聚一堂。斯蒂芬·桑德海姆与休·惠勒的音乐剧将这场情感纠葛放在瑞典。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/a-little-night-music/",
+    "checkedAt": "2026-12-27"
+  },
+  "switzerland-wlt-2027": {
+    "en": "A polished young visitor arrives at Patricia Highsmith’s secluded home in the Swiss Alps. The request for another Tom Ripley novel becomes a battle over who controls the story.",
+    "zh": "帕特里夏·海史密斯隐居在瑞士阿尔卑斯山中。一名年轻访客登门催写下一部雷普利小说，两人却逐渐开始争夺故事的主导权。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/switzerland-6/",
+    "checkedAt": "2026-12-27"
+  },
+  "chancers-wlt-2027": {
+    "en": "Aiden and Dee’s corner shop can barely compete with the supermarkets. In Robert Massey’s Irish comedy, an unlikely opportunity arrives in the shape of a formidable local customer.",
+    "zh": "艾登和迪经营的街角杂货店在连锁超市的挤压下难以维持。罗伯特·马西的爱尔兰喜剧让一位难缠的老顾客成了两人意外的转机。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/chancers-4/",
+    "checkedAt": "2026-12-27"
+  },
+  "women-of-lockerbie-wlt-2027": {
+    "en": "Seven years after the bombing of Pan Am Flight 103, a bereaved mother meets women in Lockerbie determined to wash and return passengers’ clothes to their families.",
+    "zh": "泛美航空 103 号航班爆炸案七年后，一位失去孩子的母亲来到洛克比。在那里，一群当地妇女坚持要把遇难者的衣物洗净，交还给他们的家人。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/the-women-of-lockerbie/",
+    "checkedAt": "2026-12-27"
+  },
+  "beginning-wlt-2027": {
+    "en": "Laura’s housewarming party is over, but Danny is still there. In David Eldridge’s two-hander, the question of one more drink opens up a much less ordinary conversation.",
+    "zh": "劳拉的乔迁派对已经散场，丹尼却迟迟没有离开。大卫·埃尔德里奇的双人剧从一句“要不要再喝一杯”开始，让两人试探彼此靠近的可能。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/beginning/",
+    "checkedAt": "2026-12-27"
+  },
+  "rabbit-hole-brighton-2027": {
+    "en": "Eight months after their son’s death, Becca wants a new home and Howie wants to keep reminders of their child. Grief pulls the couple in opposite directions in David Lindsay-Abaire’s play.",
+    "zh": "儿子去世八个月后，贝卡想搬家重新开始，豪伊却想留下孩子的物品。大卫·林赛－阿贝尔的剧作写出了悲痛怎样将这对夫妻推向不同的方向。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/rabbit-hole-5/",
+    "checkedAt": "2026-12-27"
+  },
+  "garage-girls-brighton-2027": {
+    "en": "In 1920s Melbourne, mechanic Alice Anderson opens a garage staffed by women. This Australian comedy follows the team as they challenge the expectations of customers and neighbours.",
+    "zh": "20 世纪 20 年代的墨尔本，机械师爱丽丝·安德森开了一家全由女性经营的修车厂。这部澳大利亚喜剧讲述她和同伴如何挑战顾客与街坊的成见。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/garage-girls-2/",
+    "checkedAt": "2026-12-27"
+  },
+  "yes-prime-minister-brighton-2027": {
+    "en": "At Chequers, Prime Minister Jim Hacker faces an international crisis when a foreign minister attaches an extraordinary condition to a potential rescue deal. Sir Humphrey is close at hand.",
+    "zh": "在契克斯庄园，一名外国部长给救急协议附加了一个惊人条件。首相吉姆·哈克陷入外交危机，汉弗莱爵士就在一旁出谋划策。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/yes-prime-minister-5/",
+    "checkedAt": "2026-12-27"
+  },
+  "fast-girls-1812-2027": {
+    "en": "In 1980s Manhattan, Lucy enjoys her independence while her closest friend longs to settle down. Diana Amsterdam’s comedy puts both women’s convictions about love to the test.",
+    "zh": "在 20 世纪 80 年代的曼哈顿，露西享受独身生活，好友却盼着早日安定下来。戴安娜·阿姆斯特丹的喜剧让两人对爱情的信念都面临考验。",
+    "sourceUrl": "https://www.1812theatre.com.au/2027-season/",
+    "checkedAt": "2026-12-27"
+  },
+  "dial-m-for-murder-encore-2027": {
+    "en": "In Frederick Knott’s thriller, a retired tennis player plans the murder of his wealthy wife. One detail goes wrong, forcing him to improvise a second scheme to cover his tracks.",
+    "zh": "弗雷德里克·诺特的惊悚剧中，一名退役网球选手谋划杀害富有的妻子。一个细节出了差错，他只得临时编织另一场阴谋来掩盖真相。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/dial-m-for-murder-3/",
+    "checkedAt": "2026-12-27"
+  },
+  "and-then-there-were-none-ftg-2027": {
+    "en": "Ten strangers are invited to an isolated island and accused of past crimes. As members of the group begin to die, the survivors realise the killer may be one of them.",
+    "zh": "十名陌生人受邀来到孤岛，却被指控曾犯下罪行。随着同行者接连遇害，幸存者意识到凶手或许就藏在他们当中。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/and-then-there-were-none-6/",
+    "checkedAt": "2026-12-27"
+  },
+  "california-suite-stag-2027": {
+    "en": "Neil Simon’s comedy follows a succession of guests through the same Beverly Hills hotel suite. Estranged parents, an Oscar nominee and two feuding couples bring their own dramas to the room.",
+    "zh": "尼尔·西蒙的喜剧让几拨住客先后走进比弗利山庄同一间酒店套房。离异的父母、奥斯卡提名演员和闹翻的两对夫妻带来各自的烦恼。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/california-suite-2/",
+    "checkedAt": "2026-12-27"
+  },
+  "midnight-murder-at-hamlington-hall-basin-2027": {
+    "en": "With illness sweeping through their cast, an amateur company tries to stage a murder mystery for a visiting councillor. Hats, accents and roles change hands at alarming speed.",
+    "zh": "演出在即，业余剧团的大半演员却病倒了。为了向到场的议员演好这出谋杀悬疑剧，剩下的人只好不停换帽子、换口音、换角色。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/midnight-murder-at-hamlington-hall/",
+    "checkedAt": "2026-12-27"
+  },
+  "key-for-two-basin-2027": {
+    "en": "Harriet carefully keeps her two married lovers on separate schedules. When her plans unravel, the flat in Brighton becomes a maze of invented illnesses and mistaken identities.",
+    "zh": "哈丽特精心安排两位已婚情人错开时间上门。计划一乱，她在布赖顿的公寓里便接连上演装病、认错人和临时圆谎的闹剧。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/key-for-two-2/",
+    "checkedAt": "2026-12-27"
+  },
+  "eight-women-basin-2027": {
+    "en": "Snow cuts off a French country house just before Christmas. When the head of the family is found dead, eight women must sort through one another’s secrets to find the killer.",
+    "zh": "圣诞节前夕，大雪封住了法国乡间的一座宅邸。男主人突然遇害，屋里的八名女性不得不揭开彼此的秘密，寻找凶手。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/8-women/",
+    "checkedAt": "2026-12-27"
+  },
+  "admissions-basin-2027": {
+    "en": "An admissions director and a headmaster have worked for years to diversify their New England school. Their convictions face a personal test when their son applies to university.",
+    "zh": "一对夫妻分别担任新英格兰一所学校的招生主任和校长，多年来致力于推动生源多元化。轮到自己的儿子申请大学时，两人的信念经受了考验。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/admissions-3/",
+    "checkedAt": "2026-12-27"
+  },
+  "mother-and-son-basin-2027": {
+    "en": "Geoffrey Atherden brings Arthur and his ageing mother Maggie to the stage. As Arthur tries to regain some independence, Maggie has her own ideas about how the family should work.",
+    "zh": "杰弗里·阿瑟登把亚瑟与年迈母亲玛吉的故事搬上舞台。亚瑟想过一点独立生活，玛吉却对一家人该如何相处另有打算。",
+    "sourceUrl": "https://vdl.org.au/vdl-play/mother-and-son-2/",
+    "checkedAt": "2026-12-27"
+  }
+});
+
+Object.assign(SHOW_SYNOPSES, {
+  "a-clockwork-orange": {
+    "zh": "在一座深受青少年暴力困扰的城市，十五岁的亚历克斯钟情贝多芬，也热衷施暴。汤姆·赖特根据安东尼·伯吉斯的小说改编。",
+    "en": "Fifteen-year-old Alex loves Beethoven and terrorises his neighbours. Tom Wright adapts Anthony Burgess’s novel about violence and the freedom to choose.",
+    "sourceUrl": "https://belvoir.com.au/productions/a-clockwork-orange/",
+    "checkedAt": "2026-12-27"
+  },
+  "game-set-match": {
+    "zh": "乔希一直活在网球明星母亲的光环下。母亲葬礼当晚，他遇见了雷，两人在一来一回的交锋中道出了各自的往事。",
+    "en": "Josh has spent years in the shadow of his tennis champion mother. On the night of her funeral, he meets Ray, a match for him in a long, searching exchange of memories.",
+    "sourceUrl": "https://belvoir.com.au/productions/game-set-match/",
+    "checkedAt": "2026-12-27"
+  },
+  "up-late-with-bianca-hunt": {
+    "zh": "比安卡·亨特连办三晚综艺秀，每晚邀请不同嘉宾登台，把访谈、喜剧短剧与现场表演串在一起。",
+    "en": "Bianca Hunt hosts three different late-night variety shows, mixing guest interviews, comic sketches and live acts for Sydney Festival.",
+    "sourceUrl": "https://belvoir.com.au/productions/up-late-with-bianca-hunt/",
+    "checkedAt": "2026-12-27"
+  },
+  "stereophonic": {
+    "zh": "一支即将成名的摇滚乐队进了录音棚。新专辑逐渐成形，成员之间的关系却在一遍遍重录中走向破裂。",
+    "en": "A rock band on the brink of fame goes into the studio. As the musicians piece together a breakthrough record, their relationships begin to break up.",
+    "sourceUrl": "https://belvoir.com.au/productions/stereophonic/",
+    "checkedAt": "2026-12-27"
+  },
+  "dancing-at-lughnasa": {
+    "zh": "1936 年，爱尔兰多尼戈尔郡。五个姐妹和小迈克尔挤在一间农舍里，哥哥杰克结束传教生涯回家，日子越发拮据。",
+    "en": "In County Donegal in 1936, the five Mundy sisters share a small cottage with young Michael. Their brother Jack returns from missionary work to a household already struggling to get by.",
+    "sourceUrl": "https://belvoir.com.au/productions/dancing-at-lughnasa/",
+    "checkedAt": "2026-12-27"
+  },
+  "the-landlord": {
+    "zh": "悉尼萨里山的两栋排屋都在约翰名下。六十五岁生日这晚，一双各有难处的成年儿女回到他身边，房产和继承成了全家的心事。",
+    "en": "John owns two terraces in Surry Hills. On his 65th birthday, his adult children bring their troubles home and the question of who will inherit what takes on new urgency.",
+    "sourceUrl": "https://belvoir.com.au/productions/the-landlord/",
+    "checkedAt": "2026-12-27"
+  },
+  "wish-you-were-here": {
+    "zh": "1978 年，伊朗街头抗议不断。郊区的一群密友忙着筹备婚礼，革命逐渐改变了她们的日常生活和彼此的关系。",
+    "en": "In suburban Iran in 1978, a group of friends plan weddings while protests against the Shah fill the streets. Revolution reshapes the lives they imagined sharing.",
+    "sourceUrl": "https://belvoir.com.au/productions/wish-you-were-here/",
+    "checkedAt": "2026-12-27"
+  },
+  "the-search-for-signs-of-intelligent-life-in-the-universe": {
+    "zh": "外星人请特鲁迪帮忙，找出人类值得肯定的地方。简·瓦格纳笔下形形色色的人物轮番登场，给这份调查添上各自的证词。",
+    "en": "Aliens recruit Trudy to find evidence that humanity has something to recommend it. Jane Wagner’s parade of comic characters gives her plenty of material to sift through.",
+    "sourceUrl": "https://belvoir.com.au/productions/the-search-for-signs-of-intelligent-life-in-the-universe/",
+    "checkedAt": "2026-12-27"
+  },
+  "the-lark": {
+    "zh": "罗斯在一家叫云雀的小酒馆生活、工作了一辈子。旧城区改建在即，她得想想离开这间就要拆除的酒馆后，自己还能去哪里。",
+    "en": "Rose has spent her life behind the bar of a small city pub called The Lark. With demolition approaching, she must imagine a future outside its walls.",
+    "sourceUrl": "https://belvoir.com.au/productions/the-lark/",
+    "checkedAt": "2026-12-27"
+  },
+  "redfern-renaissance": {
+    "zh": "安杰琳·彭里斯策划的系列演出以朗读和对谈重访雷德芬的原住民戏剧史，向上世纪七十年代的国家黑人剧院致敬。",
+    "en": "Angeline Penrith brings artists together for readings and conversations honouring the National Black Theatre and the First Nations theatre movement in 1970s Redfern.",
+    "sourceUrl": "https://belvoir.com.au/productions/redfern-renaissance-2027/",
+    "checkedAt": "2026-12-27"
+  },
+  "dirty-diamonds": {
+    "zh": "上世纪九十年代，努恩加尔族 DJ 乔丹和卡尔卡杜恩族法证调查员卡西素不相识，却突然坐上同一辆车，身后还有人骑着摩托紧追不舍。",
+    "en": "On a 1990s road trip, Jordan, a Noongar DJ, and Cassie, a Kalkadoon forensic investigator, go from strangers to unlikely travelling companions with a biker in pursuit.",
+    "sourceUrl": "https://belvoir.com.au/productions/dirty-diamonds/",
+    "checkedAt": "2026-12-27"
+  },
+  "fairview": {
+    "zh": "一家人聚在一起，多台摄像机同时开拍。随着这场情景喜剧的录制渐渐失控，观众也得面对一个问题：谁在看，谁又总是被看？",
+    "en": "A family gathering is filmed as a multi-camera sitcom. As the shoot unravels, Jackie Sibblies Drury asks how race shapes who gets to watch and who must perform.",
+    "sourceUrl": "https://belvoir.com.au/productions/fairview/",
+    "checkedAt": "2026-12-27"
+  },
+  "the-crocodile": {
+    "zh": "一个小公务员被鳄鱼吞下，竟在腹中活了下来。外面的人争论该怎么救他，他自己却未必愿意出来。这部讽刺喜剧改编自陀思妥耶夫斯基的小说。",
+    "en": "A civil servant survives inside a crocodile. While the authorities debate his rescue, he begins to see the advantages of staying put in this adaptation of Dostoevsky’s satire.",
+    "sourceUrl": "https://belvoir.com.au/productions/the-crocodile/",
+    "checkedAt": "2026-12-27"
+  },
+  "a-handful-of-soil": {
+    "zh": "萨蒂乌工作室出品，戴利·兰吉编剧并执导，作为贝尔沃剧院 25A 独立制作计划的一部分在楼下剧场上演。官方暂未公布剧情，演出含暴力场面、强音效和全黑灯光。",
+    "en": "Daley Rangi writes and directs this Satiu Studios production for Belvoir’s independent 25A season. The company has yet to release a plot summary and advises that the staging includes violence, loud effects and blackouts.",
+    "sourceUrl": "https://belvoir.com.au/productions/a-handful-of-soil/",
+    "checkedAt": "2026-12-27"
+  },
+  "first-summer": {
+    "zh": "1906 年，昆士兰甘蔗田里，面临驱逐的阿拉尼与一名工人秘密相恋。三十年后，两个年轻人在同一块地里挖出一件东西，那段往事重现。",
+    "en": "Alani hides from deportation in the Queensland cane fields in 1906, where a secret romance begins. Thirty years later, two young workers uncover a trace of that history in the soil.",
+    "sourceUrl": "https://belvoir.com.au/productions/first-summer/",
+    "checkedAt": "2026-12-27"
+  },
+  "the-party-there": {
+    "zh": "从加迪加尔人的土地到加沙，一组交织的短场景写下封锁中的恋人、警局外的抗议者和秘密舞会上通宵跳舞的年轻人。",
+    "en": "From Gadigal Country to Gaza, interwoven scenes follow lovers separated by blockades, protesters outside a police station and young people finding freedom at a clandestine dance party.",
+    "sourceUrl": "https://belvoir.com.au/productions/the-party-there/",
+    "checkedAt": "2026-12-27"
+  },
+  "a-well-known-stranger": {
+    "zh": "在今天的悉尼，一个家庭的几代人都相信努力工作会换来更好的生活。当付出和机会不再对等，他们开始重新审视从父辈那里接过的责任。",
+    "en": "A Sydney family weighs the promise of hard work against the opportunities it actually brings. Each generation must decide what it owes the one before it.",
+    "sourceUrl": "https://belvoir.com.au/productions/a-well-known-stranger/",
+    "checkedAt": "2026-12-27"
+  },
+  "getaway": {
+    "zh": "阿里没被邀请参加好友艾米莉的婚前派对，却执意赶到新州乡间劝她悔婚。旧日同学的积怨接连爆发，周末聚会变得危险起来。",
+    "en": "Ari crashes her best friend Emily’s hens weekend in rural NSW to talk her out of the wedding. Old school resentments turn the getaway into a dangerous night.",
+    "sourceUrl": "https://belvoir.com.au/productions/getaway/",
+    "checkedAt": "2026-12-27"
+  }
 });
