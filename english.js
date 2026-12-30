@@ -6630,3 +6630,620 @@ Object.assign(SHOW_SYNOPSES, {
     "checkedAt": "2026-12-27"
   }
 });
+
+Object.assign(SHOW_SYNOPSES, {
+  "summer-special-redstitch-2027": {
+    "en": "Sisters Emma and Amy return to the seaside caravan park where they spent their teenage summers. Back on familiar ground, they compare the lives they have built with the ones they once imagined.",
+    "zh": "艾玛和艾米姐妹回到少女时代常去度夏的海边房车营地。熟悉的景物让她们想起当初的梦想，也看清了彼此如今的生活。",
+    "sourceUrl": "https://www.redstitch.net/summer-special-2027",
+    "checkedAt": "2026-12-30"
+  },
+  "ghosts-redstitch-2027": {
+    "en": "Helena is preparing to open a children’s hospital in her late husband’s name. When her son Oz comes home for the ceremony, the story she has told about his father starts to unravel in Gary Owen’s adaptation of Ibsen.",
+    "zh": "海伦娜正筹备一座以亡夫命名的儿童医院。儿子奥兹回乡参加揭幕式，父亲生前的秘密也浮出水面。加里·欧文将易卜生的《群鬼》搬到了当代。",
+    "sourceUrl": "https://www.redstitch.net/ghosts-2027",
+    "checkedAt": "2026-12-30"
+  },
+  "someone-you-know-redstitch-2027": {
+    "en": "In 1980s Adelaide, Jon and Maria teach at a Catholic school and become close friends. As Jon falls ill during the AIDS epidemic, fear and prejudice test their friendship.",
+    "zh": "上世纪八十年代末，乔恩和玛丽亚在阿德莱德一所天主教学校教书，成了彼此的知己。艾滋病流行期间，乔恩病倒了，两人的友谊也面临恐惧与偏见的考验。",
+    "sourceUrl": "https://www.redstitch.net/someone-you-know-2027",
+    "checkedAt": "2026-12-30"
+  },
+  "the-witness-redstitch-2027": {
+    "en": "Tristan leaves a strict religious community for a fresh start in a coastal town. In Bridget Mackey’s monologue, a promising job draws him into the world of a motorcycle gang.",
+    "zh": "特里斯坦离开信仰严苛的社群，来到海边小镇重新生活。在布里奇特·麦基的独角戏里，一份看似理想的工作把他卷入了摩托车帮派的世界。",
+    "sourceUrl": "https://www.redstitch.net/the-witness-2027",
+    "checkedAt": "2026-12-30"
+  },
+  "primary-trust-redstitch-2027": {
+    "en": "For fifteen years Kenneth has worked at the same bookshop and ended his days at a bar with his friend Bert. When the shop closes, Kenneth must find his way through a small town he thought he knew.",
+    "zh": "十五年来，肯尼思一直在同一家书店上班，傍晚就去酒吧找好友伯特。书店关门后，他得在这座自以为熟悉的小镇上重新谋生，也重新学着与人相处。",
+    "sourceUrl": "https://www.redstitch.net/primary-trust-2027",
+    "checkedAt": "2026-12-30"
+  },
+  "swim-malthouse-2027": {
+    "en": "On a hot day at the public pool, E pauses between the men’s and women’s changing rooms. Up on the diving blocks, a memory of Aunty draws E into a deeper connection with water, family and culture.",
+    "zh": "烈日下，性别流动的主角 E 在公共泳池的男女更衣室之间停下脚步。站上跳台，耳边响起阿姨说过的话，眼前的池水也牵出关于家族与文化的记忆。",
+    "sourceUrl": "https://www.malthousetheatre.com.au/whats-on/season-2027/swim",
+    "checkedAt": "2026-12-30"
+  },
+  "private-lives-princess-2027": {
+    "en": "Five years after their divorce, Elyot and Amanda are honeymooning with their new spouses. In Noël Coward’s comedy, the former couple discover they have booked rooms next door to each other.",
+    "zh": "离婚五年后，埃利奥特与阿曼达各自带着新婚伴侣度蜜月。诺埃尔·考沃德笔下的这对前夫妻意外发现，两人订的房间只隔一堵墙。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/private-lives",
+    "checkedAt": "2026-12-30"
+  },
+  "grand-horizons-malvern-2027": {
+    "en": "After forty years together, Nancy tells Bill she wants a divorce. He agrees. Their two adult sons rush to save the marriage and uncover tensions in their own lives.",
+    "zh": "结婚四十年后，南希提出离婚，比尔一口答应。两个成年儿子赶来劝和，却把自己生活里的难题也抖了出来。",
+    "sourceUrl": "https://malverntheatre.com.au/whats-on/shows/",
+    "checkedAt": "2026-12-30"
+  },
+  "temporal-snaps-malvern-2027": {
+    "en": "At a reunion with his former project team, Taylor discovers that a photograph can take him back to the instant it was taken. The audience chooses which moment he gets to revisit.",
+    "zh": "一次同学聚会上，泰勒发现自己可以回到拍立得照片拍下的那一刻。观众将替他选一张照片，看他能否挽回失败的小组作业和破裂的友谊。",
+    "sourceUrl": "https://malverntheatre.com.au/whats-on/shows/",
+    "checkedAt": "2026-12-30"
+  },
+  "midnight-murder-at-hamlington-hall-malvern-2027": {
+    "en": "On opening night, illness takes seven actors out of a murder mystery. Director Shane recruits whoever is still standing to keep the play going.",
+    "zh": "推理剧首演当晚，七名演员突然病倒。导演肖恩只好把舞台监督和她的侄女也拉上台，一群临时演员开始了手忙脚乱的破案之夜。",
+    "sourceUrl": "https://malverntheatre.com.au/whats-on/shows/",
+    "checkedAt": "2026-12-30"
+  },
+  "shakespeare-in-love-malvern-2027": {
+    "en": "Young Will Shakespeare is out of ideas and running out of time to finish his new comedy. Meeting Viola changes the course of both his writing and his love life.",
+    "zh": "年轻的莎士比亚写喜剧写到一半，灵感枯竭，交稿日期却越来越近。维奥拉的出现改写了他的剧本，也改变了他的感情生活。",
+    "sourceUrl": "https://malverntheatre.com.au/whats-on/shows/",
+    "checkedAt": "2026-12-30"
+  },
+  "lano-woodley-comedy-2027": {
+    "en": "Commander Col is determined to keep a space mission on course. Co-pilot Woodley has other ideas in this physical comedy directed by Eddie Perfect.",
+    "zh": "指挥官科尔一心只想完成太空任务，副驾驶伍德利却总让计划偏航。这出由埃迪·珀费克特执导的肢体喜剧把两人的拌嘴搬进了太空舱。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/lano-woodley",
+    "checkedAt": "2026-12-30"
+  },
+  "draculas-menagerie-comedy-2027": {
+    "en": "Dracula’s brings its touring variety show back to Melbourne. Aerial acrobats, live rock musicians and blacklight puppets share a stage filled with curious creatures.",
+    "zh": "空中杂技、现场摇滚和黑光木偶同台，奇形怪状的生物接连登场。Dracula’s 带着这出巡演综艺秀回到墨尔本。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/draculas-menagerie",
+    "checkedAt": "2026-12-30"
+  },
+  "murder-on-the-orient-express-comedy-2027": {
+    "en": "An avalanche brings the Orient Express to a halt in the winter of 1934. With a passenger dead and the killer still aboard, Hercule Poirot must piece together a trainload of conflicting stories.",
+    "zh": "1934 年冬天，一场雪崩让东方快车困在途中。乘客遇害，凶手仍在车上，侦探波洛得从一车人互相矛盾的说法里找出真相。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/murder-on-the-orient-express",
+    "checkedAt": "2026-12-30"
+  }
+});
+
+Object.assign(EN_SHOWS, {
+  "enmore-hassan-phills-genuinely-legendary-2027": {
+    "desc": "Toronto comic Hassan Phills alternates between personal stories and improvised exchanges with the crowd. A reply from the audience can send his set down an unexpected path.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-patrick-spicer-the-big-daddy-spice-tour-2027": {
+    "desc": "On his second international tour, Patrick Spicer brings a mix of true stories and quick conversations with the audience to Australia.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The 5 pm show on 24 April and the 4 pm show on 25 April are at Enmore Comedy Club. The other four shows are at Enmore Loft.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club / Enmore Loft · Individual times published by the venue."
+  },
+  "enmore-carlo-ritchie-no-icebergs-round-here-mate-2027": {
+    "desc": "Carlo Ritchie follows a winding trail from making friends to the Second World War and small-town pubs. The audience gets to see how he joins the dots.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating. Rated 15+ by the venue.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-nishkumar-angry-humour-from-a-really-nice-guy-2027": {
+    "desc": "Nish Kumar puts his easygoing reputation to the test with a furious set on widening inequality, authoritarian politics and parties falling apart.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-ray-bradshaw-coda-2027": {
+    "desc": "Ray Bradshaw grew up in a signing household. His memories include a father who could end an argument by closing his eyes and a wonderfully lopsided family game of charades.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-sara-pascoe-jazz-2027": {
+    "desc": "Sara Pascoe’s father turned James Joyce’s Ulysses into eighteen CDs of jazz. Before she can work the project into her comedy, she has to listen to it all.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-rhys-darby-fools-journey-2027": {
+    "desc": "Rhys Darby hunts for lost memories in a medieval palace of his own imagining, finding plenty of absurd detours and opportunities for improvised songs.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-laura-davis-flog-2027": {
+    "desc": "Laura Davis brings a story of chasing wealth to the Enmore Loft. The catch is that Davis has chosen a particularly difficult way to get rich.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Loft. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Loft · Individual times published by the venue."
+  },
+  "enmore-urvi-majumdar-freak-2027": {
+    "desc": "Urvi Majumdar tries to fit in while teaching teenagers, reassuring her Indian family and meeting men on Hinge. Each setting comes with a new test of what counts as normal.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Laneway. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Laneway · Individual times published by the venue."
+  },
+  "enmore-amyruffle-vampire-2027": {
+    "desc": "For her Sydney Comedy Festival debut, Amy Ruffle takes a comic look at minds, bodies and the unlikely place a burrito can turn up.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Laneway. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Laneway · Individual times published by the venue."
+  },
+  "enmore-nick-white-soft-2027": {
+    "desc": "A psychic once told Nick White’s mother she had a sensitive child. White picks up the story in adulthood, when that sensitivity has yet to wear off.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-jimeoin-2027": {
+    "desc": "Jimeoin starts with ordinary moments and follows them to absurd conclusions, slipping between physical comedy, offhand observations and improvised asides.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-abijit-ganguly-2027": {
+    "desc": "Abijit Ganguly traces his moves from Delhi to Mumbai and Bengaluru through stories of friendship, marriage, fatherhood and the surprises of middle age.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-judith-lucy-well-well-well-the-book-tour-2027": {
+    "desc": "Judith Lucy interviews herself about the lengths she has gone to in search of wellbeing, from consulting psychics to meditating with a horse.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-bronwyn-kuss-little-digs-2027": {
+    "desc": "Bronwyn Kuss delivers an hour of pointed stand-up with a promise to keep the jokes in the room and off social media.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-rhys-nicholson-here-we-all-are-2027": {
+    "desc": "Rhys Nicholson opens with a dubious investment story in which the safety of an entire family hangs on the tour’s ticket sales.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-jess-fuchs-feral-2027": {
+    "desc": "Jess Fuchs brings the raucous energy of a friends’ night out to a solo stand-up set built on quick jokes and candid delivery.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-tom-burton-vulgar-antiquity-2027": {
+    "desc": "Tom Burton gives history’s forgotten losers a turn in the spotlight, playing a series of characters in a solo sketch show set in a decidedly unreliable version of antiquity.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Laneway. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Laneway · Individual times published by the venue."
+  },
+  "enmore-kirsty-webeck-2-2027": {
+    "desc": "Kirsty Webeck heads for the slopes armed with a decades-old ski lesson and a seven-minute video. It takes twenty minutes for her confidence to unravel.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-sam-zito-italian-greyhound-2027": {
+    "desc": "Sam Zito looks for a way into his Italian heritage without speaking the language, exploring what gets lost between grandparents and their grandchildren.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Laneway. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Laneway · Individual times published by the venue."
+  },
+  "enmore-anand-raman-sundeep-fernandes-2027": {
+    "desc": "Known for their online job-interview sketches, Sundeep and Anand bring their double act to the stage for an English-language mix of stand-up, storytelling and crowd work.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-nazeem-hussain-i-am-being-calm-2027": {
+    "desc": "Nazeem Hussain insists he is calm and barely raising his voice. A new hour of stand-up gives the audience time to weigh up that claim.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-claire-hooper-my-enemies-2027": {
+    "desc": "Claire Hooper picks a fight with her younger and older selves over everything from carrying a purse to whether she should come back to haunt her children.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-jagankrishnan-2027": {
+    "desc": "A message from his fiancée sends Jagan Krishnan into a panic just before the auspicious hour of his South Indian wedding. The groom enlists the audience to help save the day.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Loft. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Loft · Individual times published by the venue."
+  },
+  "enmore-andrew-barnett-2027": {
+    "desc": "Andrew Barnett invites the audience to unplug for an hour and find the funny side of feeling overwhelmed by everyday life.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-henry-yan-youre-gonna-love-this-2027": {
+    "desc": "Henry Yan invites the audience to imagine life as his wildly desirable alter ego, complete with an apparently endless supply of romantic admirers.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Laneway. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Laneway · Individual times published by the venue."
+  },
+  "enmore-acab-sorry-dad-greg-larsen-2027": {
+    "desc": "Greg Larsen builds a set around his dislike of the police and the one officer who complicates his argument, his own father.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-ben-knight-2027": {
+    "desc": "Ben Knight looks at the performances teachers put on for pupils, parents and colleagues, and the thoughts they have to keep to themselves.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-masoom-rajwani-2027": {
+    "desc": "Masoom Rajwani tests ideas for Masoom Vichar in front of a live audience. The misfires are part of this work in progress.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Comedy Club. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Comedy Club · Individual times published by the venue."
+  },
+  "enmore-rapha-manajem-whingers-2027": {
+    "desc": "A noise complaint splits an apartment building’s group chat. Rapha Manajem tries to work out why he feels so certain this time despite his record of getting things wrong.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Loft. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Loft · Individual times published by the venue."
+  },
+  "enmore-will-gibb-2027": {
+    "desc": "Will Gibb still feels like a teenager in his late twenties. After sharing a few too many personal details, he offers to solve problems sent his way by the audience.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-daniel-muggleton-2027": {
+    "desc": "Daniel Muggleton jokes about the peculiar trajectory of his stand-up career, selling out tour dates while missing out on a long list of television panel shows.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-ismo-2027": {
+    "desc": "Finnish comedian ISMO listens to English through the ears of a second-language speaker, teasing out the gaps between what everyday expressions say and what people mean.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-jarlath-regan-2027": {
+    "desc": "Irish comedian Jarlath Regan brings Craic Pot to Sydney, mining everyday Irish life for jokes and decoding the hidden meanings in what mothers say.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  },
+  "enmore-jason-cheny-2027": {
+    "desc": "Los Angeles-based Taiwanese American comedian Jason Cheny brings his solo stand-up set from the US comedy club circuit to Sydney’s Enmore Theatre.",
+    "priceText": "See the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Tickets and waitlist",
+    "access": "Enmore Theatre. Contact the theatre in advance for accessible seating. The theatre directory lists a waitlist. Check ticket availability first.",
+    "imageCredit": "Official Enmore Theatre artwork",
+    "schedule": "Enmore Theatre · Individual times published by the venue."
+  }
+});
+Object.assign(SHOW_SYNOPSES, {
+  "enmore-hassan-phills-genuinely-legendary-2027": {
+    "zh": "加拿大喜剧演员哈桑·菲尔斯把自己的故事讲到一半就转向观众。台下的一句回答，可以把这场单口喜剧带往完全不同的方向。",
+    "en": "Toronto comic Hassan Phills alternates between personal stories and improvised exchanges with the crowd. A reply from the audience can send his set down an unexpected path.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/hassan-phills-genuinely-legendary/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-patrick-spicer-the-big-daddy-spice-tour-2027": {
+    "zh": "帕特里克·斯派塞带着第二轮国际巡演来到澳洲。他一边讲亲身经历，一边接住观众的临场回应。",
+    "en": "On his second international tour, Patrick Spicer brings a mix of true stories and quick conversations with the audience to Australia.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/patrick-spicer-the-big-daddy-spice-tour/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-carlo-ritchie-no-icebergs-round-here-mate-2027": {
+    "zh": "卡洛·里奇从结交朋友讲到二战，又把话题带回小镇酒馆，邀观众一道找出这些话题的联系。",
+    "en": "Carlo Ritchie follows a winding trail from making friends to the Second World War and small-town pubs. The audience gets to see how he joins the dots.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/carlo-ritchie-no-icebergs-round-here-mate/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-nishkumar-angry-humour-from-a-really-nice-guy-2027": {
+    "zh": "贫富差距拉大，政党分崩离析。尼什·库马尔带着好脾气上台，试试看面对这些新闻能撑多久。",
+    "en": "Nish Kumar puts his easygoing reputation to the test with a furious set on widening inequality, authoritarian politics and parties falling apart.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/nishkumar-angry-humour-from-a-really-nice-guy/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-ray-bradshaw-coda-2027": {
+    "zh": "在雷·布拉德肖家里，大家用手语交流。爸爸只要闭上眼就能赢下争论，圣诞节玩比手画脚更是全家拿手。",
+    "en": "Ray Bradshaw grew up in a signing household. His memories include a father who could end an argument by closing his eyes and a wonderfully lopsided family game of charades.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/ray-bradshaw-coda/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-sara-pascoe-jazz-2027": {
+    "zh": "萨拉·帕斯科的父亲把乔伊斯的《尤利西斯》改编成了十八张爵士乐唱片。她很想拿这件事开玩笑，前提是先把它们听完。",
+    "en": "Sara Pascoe’s father turned James Joyce’s Ulysses into eighteen CDs of jazz. Before she can work the project into her comedy, she has to listen to it all.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/sara-pascoe-jazz/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-rhys-darby-fools-journey-2027": {
+    "zh": "里斯·达比走进脑海里一座中世纪宫殿，搜寻遗失的记忆。路上遇到的怪事，随时可能被他即兴唱出来。",
+    "en": "Rhys Darby hunts for lost memories in a medieval palace of his own imagining, finding plenty of absurd detours and opportunities for improvised songs.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/rhys-darby-fools-journey/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-laura-davis-flog-2027": {
+    "zh": "劳拉·戴维斯想要致富，偏偏选了最费劲的路。这场在小剧场上演的单口喜剧讲述了这番折腾。",
+    "en": "Laura Davis brings a story of chasing wealth to the Enmore Loft. The catch is that Davis has chosen a particularly difficult way to get rich.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/laura-davis-flog/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-urvi-majumdar-freak-2027": {
+    "zh": "代课老师乌尔维·马宗达尔想让学生服气，也想让印度家人放心。到了约会软件上，装得像个普通人依旧很难。",
+    "en": "Urvi Majumdar tries to fit in while teaching teenagers, reassuring her Indian family and meeting men on Hinge. Each setting comes with a new test of what counts as normal.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/urvi-majumdar-freak/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-amyruffle-vampire-2027": {
+    "zh": "艾米·拉弗尔首次登上悉尼喜剧节的舞台，从大脑讲到身体，还聊起一个出现在意外地点的墨西哥卷饼。",
+    "en": "For her Sydney Comedy Festival debut, Amy Ruffle takes a comic look at minds, bodies and the unlikely place a burrito can turn up.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/amyruffle-vampire/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-nick-white-soft-2027": {
+    "zh": "灵媒说小尼克格外敏感，却没告诉他妈妈这件事会持续多久。长大后的尼克·怀特用自己的经历谈敏感与柔软。",
+    "en": "A psychic once told Nick White’s mother she had a sensitive child. White picks up the story in adulthood, when that sensitivity has yet to wear off.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/nick-white-soft/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-jimeoin-2027": {
+    "zh": "吉米欧因从生活琐事里挑出一个小细节，用表情、动作和即兴发挥，把它一步步推向荒诞。",
+    "en": "Jimeoin starts with ordinary moments and follows them to absurd conclusions, slipping between physical comedy, offhand observations and improvised asides.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/jimeoin/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-abijit-ganguly-2027": {
+    "zh": "阿比吉特·甘古利回顾从德里搬到孟买、再到班加罗尔的生活，聊朋友、婚姻、当爸爸和人到中年的烦恼。",
+    "en": "Abijit Ganguly traces his moves from Delhi to Mumbai and Bengaluru through stories of friendship, marriage, fatherhood and the surprises of middle age.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/abijit-ganguly/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-judith-lucy-well-well-well-the-book-tour-2027": {
+    "zh": "朱迪思·露西在台上跟自己对谈，盘点为了找到内心平静试过的种种办法，连和马一起冥想都没放过。",
+    "en": "Judith Lucy interviews herself about the lengths she has gone to in search of wellbeing, from consulting psychics to meditating with a horse.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/judith-lucy-well-well-well-the-book-tour-the-enmore-theatre/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-bronwyn-kuss-little-digs-2027": {
+    "zh": "布朗温·库斯用一小时讲些带刺的笑话。她打算把这套段子留给在场观众，散场后也不剪成短视频。",
+    "en": "Bronwyn Kuss delivers an hour of pointed stand-up with a promise to keep the jokes in the room and off social media.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/bronwyn-kuss-little-digs/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-rhys-nicholson-here-we-all-are-2027": {
+    "zh": "里斯·尼科尔森给巡演编了一个危险的开场理由。投资出了大问题，一家人的安危竟要看门票卖得怎么样。",
+    "en": "Rhys Nicholson opens with a dubious investment story in which the safety of an entire family hangs on the tour’s ticket sales.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/rhys-nicholson-here-we-all-are-the-enmore-theatre/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-jess-fuchs-feral-2027": {
+    "zh": "杰丝·福克斯把这场个人单口喜剧演成一趟闹哄哄的姐妹之夜，招牌是快节奏的笑话和毫不掩饰的直率。",
+    "en": "Jess Fuchs brings the raucous energy of a friends’ night out to a solo stand-up set built on quick jokes and candid delivery.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/jess-fuchs-feral/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-tom-burton-vulgar-antiquity-2027": {
+    "zh": "历史书总记得赢家，汤姆·伯顿却想替那些被遗忘的输家演一场。他一人分饰多角，把古代故事改成喜剧短剧。",
+    "en": "Tom Burton gives history’s forgotten losers a turn in the spotlight, playing a series of characters in a solo sketch show set in a decidedly unreliable version of antiquity.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/tom-burton-vulgar-antiquity/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-kirsty-webeck-2-2027": {
+    "zh": "三十年前上过一次课，出发前又看了七分钟视频，柯斯蒂·韦贝克觉得滑雪不必再请教练。二十分钟后，她就后悔了。",
+    "en": "Kirsty Webeck heads for the slopes armed with a decades-old ski lesson and a seven-minute video. It takes twenty minutes for her confidence to unravel.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/kirsty-webeck-2/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-sam-zito-italian-greyhound-2027": {
+    "zh": "萨姆·齐托有意大利血统，却不会说意大利语。他从自己与祖辈的距离讲起，试着找回对家族文化的归属感。",
+    "en": "Sam Zito looks for a way into his Italian heritage without speaking the language, exploring what gets lost between grandparents and their grandchildren.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/sam-zito-italian-greyhound/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-anand-raman-sundeep-fernandes-2027": {
+    "zh": "以荒唐求职面试走红的喜剧搭档把网络笑料带上舞台。这场英语演出穿插单口、故事和观众互动。",
+    "en": "Known for their online job-interview sketches, Sundeep and Anand bring their double act to the stage for an English-language mix of stand-up, storytelling and crowd work.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/anand-raman-sundeep-fernandes/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-nazeem-hussain-i-am-being-calm-2027": {
+    "zh": "纳齐姆·侯赛因坚持说自己很冷静，连嗓门都没提高。这一小时的新段子正好让观众听听他的说法有几分可信。",
+    "en": "Nazeem Hussain insists he is calm and barely raising his voice. A new hour of stand-up gives the audience time to weigh up that claim.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/nazeem-hussain-i-am-being-calm-the-enmore-theatre/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-claire-hooper-my-enemies-2027": {
+    "zh": "克莱尔·胡珀同时向年轻和年老的自己宣战。从该不该带手袋到死后要不要回来吓孩子，她件件都要争个明白。",
+    "en": "Claire Hooper picks a fight with her younger and older selves over everything from carrying a purse to whether she should come back to haunt her children.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/claire-hooper-my-enemies/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-jagankrishnan-2027": {
+    "zh": "南印度婚礼的吉时将至，新郎突然收到未婚妻的一条短信。贾甘·克里希南只有一个小时挽救婚礼，还得向台下求助。",
+    "en": "A message from his fiancée sends Jagan Krishnan into a panic just before the auspicious hour of his South Indian wedding. The groom enlists the audience to help save the day.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/jagankrishnan/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-andrew-barnett-2027": {
+    "zh": "安德鲁·巴内特邀观众暂时放下手机，用一小时从让人应接不暇的生活里挑出值得一笑的事。",
+    "en": "Andrew Barnett invites the audience to unplug for an hour and find the funny side of feeling overwhelmed by everyday life.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/andrew-barnett/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-henry-yan-youre-gonna-love-this-2027": {
+    "zh": "亨利·严把自己想象成一个人人都想约会的万人迷，邀观众体验他口中那种轻松得意的生活。",
+    "en": "Henry Yan invites the audience to imagine life as his wildly desirable alter ego, complete with an apparently endless supply of romantic admirers.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/henry-yan-youre-gonna-love-this/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-acab-sorry-dad-greg-larsen-2027": {
+    "zh": "格雷格·拉森准备痛痛快快地吐槽警察，却有一位警察让他很难开口，那就是自己的父亲。",
+    "en": "Greg Larsen builds a set around his dislike of the police and the one officer who complicates his argument, his own father.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/acab-sorry-dad-greg-larsen/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-ben-knight-2027": {
+    "zh": "本·奈特把教室比作舞台，聊老师面对学生、家长和同事时得演好多少种角色，又有多少心里话不能直说。",
+    "en": "Ben Knight looks at the performances teachers put on for pupils, parents and colleagues, and the thoughts they have to keep to themselves.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/ben-knight-the-enmore-theatre/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-masoom-rajwani-2027": {
+    "zh": "马苏姆·拉杰瓦尼带着仍在打磨的《Masoom Vichar》来试段子。一个念头能不能留到下一场，就看观众怎么笑。",
+    "en": "Masoom Rajwani tests ideas for Masoom Vichar in front of a live audience. The misfires are part of this work in progress.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/masoom-rajwani/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-rapha-manajem-whingers-2027": {
+    "zh": "公寓里一次噪音投诉让邻居们在群聊里分成两派。拉法·马纳杰姆又一次确信自己是对的，哪怕以前常常猜错。",
+    "en": "A noise complaint splits an apartment building’s group chat. Rapha Manajem tries to work out why he feels so certain this time despite his record of getting things wrong.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/rapha-manajem-whingers/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-will-gibb-2027": {
+    "zh": "威尔·吉布快到三十岁了，心里还觉得自己是个没长大的孩子。他把自己的糗事摊开讲，再现场替观众出主意。",
+    "en": "Will Gibb still feels like a teenager in his late twenties. After sharing a few too many personal details, he offers to solve problems sent his way by the audience.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/will-gibb/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-daniel-muggleton-2027": {
+    "zh": "丹尼尔·马格尔顿把自己的喜剧事业拿来开玩笑。热门电视综艺一档没上，巡演的票倒是一站接一站地卖光。",
+    "en": "Daniel Muggleton jokes about the peculiar trajectory of his stand-up career, selling out tour dates while missing out on a long list of television panel shows.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/daniel-muggleton-enmore-theatre/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-ismo-2027": {
+    "zh": "芬兰喜剧演员 ISMO 用第二语言使用者的耳朵听英语，拆开日常用词，从字面意思和说话习惯之间找笑点。",
+    "en": "Finnish comedian ISMO listens to English through the ears of a second-language speaker, teasing out the gaps between what everyday expressions say and what people mean.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/ismo/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-jarlath-regan-2027": {
+    "zh": "爱尔兰喜剧演员贾拉斯·里根带来新作《Craic Pot》，从爱尔兰日常生活讲到妈妈们那些需要翻译的言外之意。",
+    "en": "Irish comedian Jarlath Regan brings Craic Pot to Sydney, mining everyday Irish life for jokes and decoding the hidden meanings in what mothers say.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/jarlath-regan/",
+    "checkedAt": "2026-12-30"
+  },
+  "enmore-jason-cheny-2027": {
+    "zh": "在洛杉矶生活的台裔美国喜剧演员 Jason Cheny 从美国喜剧俱乐部来到悉尼，在恩莫尔剧院带来个人单口专场。",
+    "en": "Los Angeles-based Taiwanese American comedian Jason Cheny brings his solo stand-up set from the US comedy club circuit to Sydney’s Enmore Theatre.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/jason-cheny-enmore-theatre/",
+    "checkedAt": "2026-12-30"
+  }
+});

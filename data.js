@@ -29322,3 +29322,1496 @@ SHOWS.push(...[
     "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
   }
 ]);
+
+SHOWS.push(...[
+  {
+    "id": "enmore-hassan-phills-genuinely-legendary-2027",
+    "title": "Hassan Phills: Genuinely Legendary",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Hassan Phills",
+    "start": "2027-04-22",
+    "end": "2027-04-25",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "加拿大喜剧演员哈桑·菲尔斯把自己的故事讲到一半就转向观众。台下的一句回答，可以把这场单口喜剧带往完全不同的方向。",
+    "source": "https://www.enmoretheatre.com.au/event/hassan-phills-genuinely-legendary/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/171430",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/SCF_PCF_Website_1600x900-2.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/hassan-phills-genuinely-legendary/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/hassan-phills-genuinely-legendary/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-22",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "18:50",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-patrick-spicer-the-big-daddy-spice-tour-2027",
+    "title": "Patrick Spicer: The Big Daddy Spice Tour",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Patrick Spicer",
+    "start": "2027-04-22",
+    "end": "2027-04-25",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "帕特里克·斯派塞带着第二轮国际巡演来到澳洲。他一边讲亲身经历，一边接住观众的临场回应。",
+    "source": "https://www.enmoretheatre.com.au/event/patrick-spicer-the-big-daddy-spice-tour/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172211",
+    "bookingLabel": "官方购票",
+    "access": "4 月 24 日 17:00 和 25 日 16:00 在 Enmore Comedy Club，其他四场在 Enmore Loft。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/CE27-PATRICK-SPICER-HERO-1600-x-900-px.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/patrick-spicer-the-big-daddy-spice-tour/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/patrick-spicer-the-big-daddy-spice-tour/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-22",
+        "21:10",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "21:10",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "21:10",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "20:10",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club / Enmore Loft · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-carlo-ritchie-no-icebergs-round-here-mate-2027",
+    "title": "Carlo Ritchie: No Icebergs Round Here, Mate",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Carlo Ritchie",
+    "start": "2027-04-23",
+    "end": "2027-04-23",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "卡洛·里奇从结交朋友讲到二战，又把话题带回小镇酒馆，邀观众一道找出这些话题的联系。",
+    "source": "https://www.enmoretheatre.com.au/event/carlo-ritchie-no-icebergs-round-here-mate/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172533",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。 剧院标注为 15 岁以上。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/CARLO-RITCHIE_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/carlo-ritchie-no-icebergs-round-here-mate/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/carlo-ritchie-no-icebergs-round-here-mate/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-23",
+        "17:10",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-nishkumar-angry-humour-from-a-really-nice-guy-2027",
+    "title": "Nish Kumar: Angry Humour from a Really Nice Guy",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Nish Kumar",
+    "start": "2027-04-23",
+    "end": "2027-04-23",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "贫富差距拉大，政党分崩离析。尼什·库马尔带着好脾气上台，试试看面对这些新闻能撑多久。",
+    "source": "https://www.enmoretheatre.com.au/event/nishkumar-angry-humour-from-a-really-nice-guy/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=NISHSCF27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/Ticketek_2340x765_TEXTFREE.jpeg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/nishkumar-angry-humour-from-a-really-nice-guy/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/nishkumar-angry-humour-from-a-really-nice-guy/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-23",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-ray-bradshaw-coda-2027",
+    "title": "Ray Bradshaw: CODA",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Ray Bradshaw",
+    "start": "2027-04-24",
+    "end": "2027-04-25",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "在雷·布拉德肖家里，大家用手语交流。爸爸只要闭上眼就能赢下争论，圣诞节玩比手画脚更是全家拿手。",
+    "source": "https://www.enmoretheatre.com.au/event/ray-bradshaw-coda/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173575",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/WebFile-1-1.jpeg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/ray-bradshaw-coda/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/ray-bradshaw-coda/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-24",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-sara-pascoe-jazz-2027",
+    "title": "Sara Pascoe: Jazz",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Sara Pascoe",
+    "start": "2027-04-24",
+    "end": "2027-04-24",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "萨拉·帕斯科的父亲把乔伊斯的《尤利西斯》改编成了十八张爵士乐唱片。她很想拿这件事开玩笑，前提是先把它们听完。",
+    "source": "https://www.enmoretheatre.com.au/event/sara-pascoe-jazz/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=SAPASCF27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/CE27-SARA-PASCOE-HERO-16_9-11.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/sara-pascoe-jazz/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/sara-pascoe-jazz/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-24",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-rhys-darby-fools-journey-2027",
+    "title": "Rhys Darby: A Fool’s Journey",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Rhys Darby",
+    "start": "2027-04-27",
+    "end": "2027-04-27",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "里斯·达比走进脑海里一座中世纪宫殿，搜寻遗失的记忆。路上遇到的怪事，随时可能被他即兴唱出来。",
+    "source": "https://www.enmoretheatre.com.au/event/rhys-darby-fools-journey/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=RHYSCF27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/RhysDarby27-2340x765-textfree.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/rhys-darby-fools-journey/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/rhys-darby-fools-journey/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-27",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-laura-davis-flog-2027",
+    "title": "Laura Davis: Flog",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Laura Davis",
+    "start": "2027-04-29",
+    "end": "2027-04-30",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "劳拉·戴维斯想要致富，偏偏选了最费劲的路。这场在小剧场上演的单口喜剧讲述了这番折腾。",
+    "source": "https://www.enmoretheatre.com.au/event/laura-davis-flog/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent?ev=173712",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Loft。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/laura-davis-flog/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/laura-davis-flog/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-29",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-30",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Loft · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-urvi-majumdar-freak-2027",
+    "title": "Urvi Majumdar: Freak",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Urvi Majumdar",
+    "start": "2027-04-29",
+    "end": "2027-05-02",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "代课老师乌尔维·马宗达尔想让学生服气，也想让印度家人放心。到了约会软件上，装得像个普通人依旧很难。",
+    "source": "https://www.enmoretheatre.com.au/event/urvi-majumdar-freak/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172642",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Laneway。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/URVI-MAJUMDAR_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/urvi-majumdar-freak/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/urvi-majumdar-freak/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-29",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-30",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Laneway · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-amyruffle-vampire-2027",
+    "title": "Amy Ruffle: Vampire",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Amy Ruffle",
+    "start": "2027-04-29",
+    "end": "2027-05-02",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "艾米·拉弗尔首次登上悉尼喜剧节的舞台，从大脑讲到身体，还聊起一个出现在意外地点的墨西哥卷饼。",
+    "source": "https://www.enmoretheatre.com.au/event/amyruffle-vampire/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/173471",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Laneway。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Vampire-1600x900-1.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/amyruffle-vampire/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/amyruffle-vampire/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-29",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-30",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "18:50",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Laneway · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-nick-white-soft-2027",
+    "title": "Nick White: Soft",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Nick White",
+    "start": "2027-04-29",
+    "end": "2027-05-02",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "灵媒说小尼克格外敏感，却没告诉他妈妈这件事会持续多久。长大后的尼克·怀特用自己的经历谈敏感与柔软。",
+    "source": "https://www.enmoretheatre.com.au/event/nick-white-soft/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172883",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/NWH27_REC_1920x1005.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/nick-white-soft/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/nick-white-soft/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-29",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-30",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "18:50",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-jimeoin-2027",
+    "title": "Jimeoin: Ballyhoo",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Jimeoin",
+    "start": "2027-04-30",
+    "end": "2027-04-30",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "吉米欧因从生活琐事里挑出一个小细节，用表情、动作和即兴发挥，把它一步步推向荒诞。",
+    "source": "https://www.enmoretheatre.com.au/event/jimeoin/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=JEOINSPM27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://centurywpproduction.s3.ap-southeast-2.amazonaws.com/wp-content/uploads/sites/14/2026/11/04233645/1600-x-900-px-3.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/jimeoin/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/jimeoin/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-30",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-abijit-ganguly-2027",
+    "title": "Abijit Ganguly",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Abijit Ganguly",
+    "start": "2027-05-01",
+    "end": "2027-05-01",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "阿比吉特·甘古利回顾从德里搬到孟买、再到班加罗尔的生活，聊朋友、婚姻、当爸爸和人到中年的烦恼。",
+    "source": "https://www.enmoretheatre.com.au/event/abijit-ganguly/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172150",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/AG-16x91.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/abijit-ganguly/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/abijit-ganguly/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-01",
+        "16:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-judith-lucy-well-well-well-the-book-tour-2027",
+    "title": "Judith Lucy: Well Well Well",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Judith Lucy",
+    "start": "2027-05-01",
+    "end": "2027-05-01",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "朱迪思·露西在台上跟自己对谈，盘点为了找到内心平静试过的种种办法，连和马一起冥想都没放过。",
+    "source": "https://www.enmoretheatre.com.au/event/judith-lucy-well-well-well-the-book-tour-the-enmore-theatre/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=JULUSCF27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/JUD27_SCF_1600x900-1.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/judith-lucy-well-well-well-the-book-tour-the-enmore-theatre/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/judith-lucy-well-well-well-the-book-tour-the-enmore-theatre/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-01",
+        "16:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-bronwyn-kuss-little-digs-2027",
+    "title": "Bronwyn Kuss: Little Digs",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Bronwyn Kuss",
+    "start": "2027-05-01",
+    "end": "2027-05-02",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "布朗温·库斯用一小时讲些带刺的笑话。她打算把这套段子留给在场观众，散场后也不剪成短视频。",
+    "source": "https://www.enmoretheatre.com.au/event/bronwyn-kuss-little-digs/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/173008",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/KUS27_SCF_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/bronwyn-kuss-little-digs/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/bronwyn-kuss-little-digs/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-01",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-rhys-nicholson-here-we-all-are-2027",
+    "title": "Rhys Nicholson: Here We All Are",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Rhys Nicholson",
+    "start": "2027-05-01",
+    "end": "2027-05-01",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "里斯·尼科尔森给巡演编了一个危险的开场理由。投资出了大问题，一家人的安危竟要看门票卖得怎么样。",
+    "source": "https://www.enmoretheatre.com.au/event/rhys-nicholson-here-we-all-are-the-enmore-theatre/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=RHYNSCF27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Rhys-Nicholson-SCF-1600-x-900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/rhys-nicholson-here-we-all-are-the-enmore-theatre/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/rhys-nicholson-here-we-all-are-the-enmore-theatre/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-01",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-jess-fuchs-feral-2027",
+    "title": "Jess Fuchs: Feral",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Jess Fuchs",
+    "start": "2027-05-02",
+    "end": "2027-05-02",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "杰丝·福克斯把这场个人单口喜剧演成一趟闹哄哄的姐妹之夜，招牌是快节奏的笑话和毫不掩饰的直率。",
+    "source": "https://www.enmoretheatre.com.au/event/jess-fuchs-feral/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173800",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/1600-x-900-full-.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/jess-fuchs-feral/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/jess-fuchs-feral/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-02",
+        "16:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-tom-burton-vulgar-antiquity-2027",
+    "title": "Tom Burton: Vulgar Antiquity",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Tom Burton",
+    "start": "2027-05-06",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "历史书总记得赢家，汤姆·伯顿却想替那些被遗忘的输家演一场。他一人分饰多角，把古代故事改成喜剧短剧。",
+    "source": "https://www.enmoretheatre.com.au/event/tom-burton-vulgar-antiquity/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173357",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Laneway。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/VULG_SYCF_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/tom-burton-vulgar-antiquity/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/tom-burton-vulgar-antiquity/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-06",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Laneway · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-kirsty-webeck-2-2027",
+    "title": "Kirsty Webeck: Count Me In",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Kirsty Webeck",
+    "start": "2027-05-06",
+    "end": "2027-05-07",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "三十年前上过一次课，出发前又看了七分钟视频，柯斯蒂·韦贝克觉得滑雪不必再请教练。二十分钟后，她就后悔了。",
+    "source": "https://www.enmoretheatre.com.au/event/kirsty-webeck-2/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/173035",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Website-1600x9001.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/kirsty-webeck-2/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/kirsty-webeck-2/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-06",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-sam-zito-italian-greyhound-2027",
+    "title": "Sam Zito: Italian Greyhound",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Sam Zito",
+    "start": "2027-05-06",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "萨姆·齐托有意大利血统，却不会说意大利语。他从自己与祖辈的距离讲起，试着找回对家族文化的归属感。",
+    "source": "https://www.enmoretheatre.com.au/event/sam-zito-italian-greyhound/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173096",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Laneway。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/SCF-Website-1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/sam-zito-italian-greyhound/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/sam-zito-italian-greyhound/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-06",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "19:50",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Laneway · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-anand-raman-sundeep-fernandes-2027",
+    "title": "Sundeep & Anand: Hell Down Under",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Sundeep & Anand",
+    "start": "2027-05-06",
+    "end": "2027-05-06",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "以荒唐求职面试走红的喜剧搭档把网络笑料带上舞台。这场英语演出穿插单口、故事和观众互动。",
+    "source": "https://www.enmoretheatre.com.au/event/anand-raman-sundeep-fernandes/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172357",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/Main-image-1.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/anand-raman-sundeep-fernandes/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/anand-raman-sundeep-fernandes/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-06",
+        "21:10",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-nazeem-hussain-i-am-being-calm-2027",
+    "title": "Nazeem Hussain: I Am Being Calm!",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Nazeem Hussain",
+    "start": "2027-05-07",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "纳齐姆·侯赛因坚持说自己很冷静，连嗓门都没提高。这一小时的新段子正好让观众听听他的说法有几分可信。",
+    "source": "https://www.enmoretheatre.com.au/event/nazeem-hussain-i-am-being-calm-the-enmore-theatre/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=NZEHUA27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/NH-Clean-1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/nazeem-hussain-i-am-being-calm-the-enmore-theatre/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/nazeem-hussain-i-am-being-calm-the-enmore-theatre/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-07",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-claire-hooper-my-enemies-2027",
+    "title": "Claire Hooper: My Enemies",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Claire Hooper",
+    "start": "2027-05-08",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "克莱尔·胡珀同时向年轻和年老的自己宣战。从该不该带手袋到死后要不要回来吓孩子，她件件都要争个明白。",
+    "source": "https://www.enmoretheatre.com.au/event/claire-hooper-my-enemies/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173009",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/CLA27_SCF_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/claire-hooper-my-enemies/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/claire-hooper-my-enemies/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-08",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-jagankrishnan-2027",
+    "title": "Jagan Krishnan",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Jagan Krishnan",
+    "start": "2027-05-13",
+    "end": "2027-05-14",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "南印度婚礼的吉时将至，新郎突然收到未婚妻的一条短信。贾甘·克里希南只有一个小时挽救婚礼，还得向台下求助。",
+    "source": "https://www.enmoretheatre.com.au/event/jagankrishnan/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/171788",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Loft。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/11/In-Stream-image-Twittter1.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/jagankrishnan/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/jagankrishnan/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-13",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "18:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Loft · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-andrew-barnett-2027",
+    "title": "Andrew Barnett: It’s a Lot",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Andrew Barnett",
+    "start": "2027-05-13",
+    "end": "2027-05-14",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "安德鲁·巴内特邀观众暂时放下手机，用一小时从让人应接不暇的生活里挑出值得一笑的事。",
+    "source": "https://www.enmoretheatre.com.au/event/andrew-barnett/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172965",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/AndrewBarnett_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/andrew-barnett/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/andrew-barnett/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-13",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-henry-yan-youre-gonna-love-this-2027",
+    "title": "Henry Yan: You’re Gonna Love This",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Henry Yan",
+    "start": "2027-05-13",
+    "end": "2027-05-16",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "亨利·严把自己想象成一个人人都想约会的万人迷，邀观众体验他口中那种轻松得意的生活。",
+    "source": "https://www.enmoretheatre.com.au/event/henry-yan-youre-gonna-love-this/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172720",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Laneway。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/HENRY-YAN_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/henry-yan-youre-gonna-love-this/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/henry-yan-youre-gonna-love-this/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-13",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Laneway · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-acab-sorry-dad-greg-larsen-2027",
+    "title": "Greg Larsen: ACAB (Sorry Dad)",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Greg Larsen",
+    "start": "2027-05-13",
+    "end": "2027-05-16",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "格雷格·拉森准备痛痛快快地吐槽警察，却有一位警察让他很难开口，那就是自己的父亲。",
+    "source": "https://www.enmoretheatre.com.au/event/acab-sorry-dad-greg-larsen/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172649",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/greg_1920x1005.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/acab-sorry-dad-greg-larsen/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/acab-sorry-dad-greg-larsen/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-13",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "18:50",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-ben-knight-2027",
+    "title": "Ben Knight: Show & Tell",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Ben Knight",
+    "start": "2027-05-14",
+    "end": "2027-05-14",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "本·奈特把教室比作舞台，聊老师面对学生、家长和同事时得演好多少种角色，又有多少心里话不能直说。",
+    "source": "https://www.enmoretheatre.com.au/event/ben-knight-the-enmore-theatre/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=BENKSCF27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/10/Website-1600-x-900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/ben-knight-the-enmore-theatre/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/ben-knight-the-enmore-theatre/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-14",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-masoom-rajwani-2027",
+    "title": "Masoom Rajwani",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Masoom Rajwani",
+    "start": "2027-05-15",
+    "end": "2027-05-15",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "马苏姆·拉杰瓦尼带着仍在打磨的《Masoom Vichar》来试段子。一个念头能不能留到下一场，就看观众怎么笑。",
+    "source": "https://www.enmoretheatre.com.au/event/masoom-rajwani/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172072",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Comedy Club。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/Main-image.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/masoom-rajwani/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/masoom-rajwani/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-15",
+        "16:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Comedy Club · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-rapha-manajem-whingers-2027",
+    "title": "Rapha Manajem: Whingers",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Rapha Manajem",
+    "start": "2027-05-15",
+    "end": "2027-05-16",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "公寓里一次噪音投诉让邻居们在群聊里分成两派。拉法·马纳杰姆又一次确信自己是对的，哪怕以前常常猜错。",
+    "source": "https://www.enmoretheatre.com.au/event/rapha-manajem-whingers/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/173537",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Loft。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/WHIN_SYCF_1600x900_V1.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/rapha-manajem-whingers/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/rapha-manajem-whingers/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-15",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Loft · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-will-gibb-2027",
+    "title": "Will Gibb: Help Me Help You",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Will Gibb",
+    "start": "2027-05-15",
+    "end": "2027-05-15",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "威尔·吉布快到三十岁了，心里还觉得自己是个没长大的孩子。他把自己的糗事摊开讲，再现场替观众出主意。",
+    "source": "https://www.enmoretheatre.com.au/event/will-gibb/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=WILGSCF27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/GIB27_SCF_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/will-gibb/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/will-gibb/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-15",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-daniel-muggleton-2027",
+    "title": "Daniel Muggleton: The Price Is White",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Daniel Muggleton",
+    "start": "2027-05-15",
+    "end": "2027-05-15",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "丹尼尔·马格尔顿把自己的喜剧事业拿来开玩笑。热门电视综艺一档没上，巡演的票倒是一站接一站地卖光。",
+    "source": "https://www.enmoretheatre.com.au/event/daniel-muggleton-enmore-theatre/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=DANMSCF27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/10/Untitled-design-24.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/daniel-muggleton-enmore-theatre/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/daniel-muggleton-enmore-theatre/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-15",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-ismo-2027",
+    "title": "ISMO",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "ISMO",
+    "start": "2027-06-11",
+    "end": "2027-06-11",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "芬兰喜剧演员 ISMO 用第二语言使用者的耳朵听英语，拆开日常用词，从字面意思和说话习惯之间找笑点。",
+    "source": "https://www.enmoretheatre.com.au/event/ismo/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=ISMILE27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/ISMO-Enmore-580x250-keyimage.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/ismo/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/ismo/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-06-11",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-jarlath-regan-2027",
+    "title": "Jarlath Regan",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Jarlath Regan",
+    "start": "2027-07-15",
+    "end": "2027-07-15",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "爱尔兰喜剧演员贾拉斯·里根带来新作《Craic Pot》，从爱尔兰日常生活讲到妈妈们那些需要翻译的言外之意。",
+    "source": "https://www.enmoretheatre.com.au/event/jarlath-regan/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=GANREJAR27",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/JAR27-Ticketek-1080x1350-textfree.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/jarlath-regan/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/jarlath-regan/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-07-15",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  },
+  {
+    "id": "enmore-jason-cheny-2027",
+    "title": "Jason Cheny",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Jason Cheny",
+    "start": "2027-08-19",
+    "end": "2027-08-19",
+    "price": null,
+    "priceText": "票价见剧院售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "在洛杉矶生活的台裔美国喜剧演员 Jason Cheny 从美国喜剧俱乐部来到悉尼，在恩莫尔剧院带来个人单口专场。",
+    "source": "https://www.enmoretheatre.com.au/event/jason-cheny-enmore-theatre/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=CHENYJ27",
+    "bookingLabel": "查询余票及候补",
+    "access": "Enmore Theatre。无障碍座位请提前联系剧院。 剧院目录标注候补，请先查看售票页。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/11/Untitled-design-2026-10-30T161524.056-1.png",
+    "imageSource": "https://www.enmoretheatre.com.au/event/jason-cheny-enmore-theatre/",
+    "imageCredit": "恩莫尔剧院官方宣传图",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/jason-cheny-enmore-theatre/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-08-19",
+        "20:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-30",
+    "sessionsComplete": true,
+    "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  }
+]);

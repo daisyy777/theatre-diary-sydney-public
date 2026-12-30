@@ -201,10 +201,10 @@ MELBOURNE_VENUES.push(...[
   {
     "id": "mel-redstitch",
     "name": "Red Stitch Actors’ Theatre",
-    "area": "St Kilda East",
-    "address": "Rear 2 Chapel Street, St Kilda East VIC 3183",
-    "url": "https://www.redstitch.net/st-kilda-venue",
-    "programme": "https://www.redstitch.net/st-kilda-venue",
+    "area": "St Kilda",
+    "address": "Rear 2 Chapel Street, St Kilda VIC 3182",
+    "url": "https://www.redstitch.net/getting-here",
+    "programme": "https://www.redstitch.net/2027-productions",
     "note": "Intimate contemporary theatre behind All Saints Church."
   },
   {
@@ -2070,15 +2070,6 @@ const MELBOURNE_ANNOUNCEMENTS=[
     "status": "Waitlist announced; exact dates to be confirmed.",
     "statusZh": "官网已开放候补登记；具体日期待公布。",
     "source": "https://marrinergroup.com.au/shows/matilda-the-musical"
-  },
-  {
-    "title": "Private Lives",
-    "venue": "mel-princess",
-    "date": "From March 2027",
-    "dateZh": "2027 年 3 月起",
-    "status": "Tickets advertised on sale; exact season dates not verified here.",
-    "statusZh": "官网显示已开票；本站尚未核实完整演期。",
-    "source": "https://marrinergroup.com.au/shows/private-lives"
   }
 ];
 
@@ -14709,15 +14700,28 @@ MELBOURNE_SHOWS.push(...[
     "imageSource": "https://marrinergroup.com.au/shows/parsifal",
     "desc": "A young stranger stumbles into a brotherhood guarding the Holy Grail. Suzanne Chaundy directs Wagner’s final opera, with Anthony Negus conducting Melbourne Opera’s chorus and orchestra.",
     "descZh": "一位年轻人误入守护圣杯的骑士团。苏珊娜·昌迪执导瓦格纳最后一部歌剧，安东尼·内格斯执棒墨尔本歌剧院的合唱团与乐团。",
-    "sessions": [],
-    "calendarCoverage": "unavailable",
+    "sessions": [
+      [
+        "2027-02-03",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-02-07",
+        "13:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
     "dateNeedsReview": false,
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-30",
     "detailChecked": true,
     "duration": "300 min",
     "evidenceUrls": [
       "https://marrinergroup.com.au/shows/parsifal"
-    ]
+    ],
+    "calendarCheckedAt": "2026-12-30T01:05:09.154370+00:00",
+    "calendarSource": "https://marrinergroup.com.au/shows/parsifal"
   },
   {
     "id": "luke-mcgregor-micf-2027",
@@ -14737,19 +14741,29 @@ MELBOURNE_SHOWS.push(...[
     "descZh": "卢克·麦格雷戈想象了一个万事大吉的新年，油价和亿万富翁的影响力，似乎都不用再操心了。",
     "sessions": [
       [
+        "2027-03-25",
+        "18:00",
+        ""
+      ],
+      [
         "2027-04-01",
         "18:00",
         "Auslan interpreted",
         "澳大利亚手语传译场"
+      ],
+      [
+        "2027-04-04",
+        "16:00",
+        ""
       ]
     ],
     "calendarCoverage": "partial",
     "dateNeedsReview": false,
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-30",
     "detailChecked": true,
-    "calendarSource": "https://marrinergroup.com.au/accessible-performances",
+    "calendarSource": "https://marrinergroup.com.au/shows/luke-mcgregor",
     "festival": "Melbourne International Comedy Festival",
-    "calendarCheckedAt": "2026-12-25",
+    "calendarCheckedAt": "2026-12-30T01:05:15.783266+00:00",
     "evidenceUrls": [
       "https://marrinergroup.com.au/shows/luke-mcgregor",
       "https://marrinergroup.com.au/accessible-performances"
@@ -14773,6 +14787,11 @@ MELBOURNE_SHOWS.push(...[
     "descZh": "突然多出一大段空闲时间，汤米·利特尔干脆把生活中最狼狈的经历写成一小时的单口喜剧。",
     "sessions": [
       [
+        "2027-03-25",
+        "19:30",
+        ""
+      ],
+      [
         "2027-04-08",
         "19:30",
         "Auslan interpreted",
@@ -14781,11 +14800,11 @@ MELBOURNE_SHOWS.push(...[
     ],
     "calendarCoverage": "partial",
     "dateNeedsReview": false,
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-30",
     "detailChecked": true,
-    "calendarSource": "https://marrinergroup.com.au/accessible-performances",
+    "calendarSource": "https://marrinergroup.com.au/shows/tommy-little",
     "festival": "Melbourne International Comedy Festival",
-    "calendarCheckedAt": "2026-12-25",
+    "calendarCheckedAt": "2026-12-30T01:05:22.028136+00:00",
     "evidenceUrls": [
       "https://marrinergroup.com.au/shows/tommy-little",
       "https://marrinergroup.com.au/accessible-performances"
@@ -14809,19 +14828,29 @@ MELBOURNE_SHOWS.push(...[
     "descZh": "安妮·埃德蒙兹带着新的单口专场回归。她有个问题想和观众聊聊，难道只有她觉得世界末日就快到了？",
     "sessions": [
       [
+        "2027-04-06",
+        "18:00",
+        ""
+      ],
+      [
         "2027-04-14",
         "18:00",
         "Auslan interpreted",
         "澳大利亚手语传译场"
+      ],
+      [
+        "2027-04-18",
+        "16:00",
+        ""
       ]
     ],
     "calendarCoverage": "partial",
     "dateNeedsReview": false,
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-30",
     "detailChecked": true,
-    "calendarSource": "https://marrinergroup.com.au/accessible-performances",
+    "calendarSource": "https://marrinergroup.com.au/shows/anne-edmonds",
     "festival": "Melbourne International Comedy Festival",
-    "calendarCheckedAt": "2026-12-25",
+    "calendarCheckedAt": "2026-12-30T01:05:28.502158+00:00",
     "evidenceUrls": [
       "https://marrinergroup.com.au/shows/anne-edmonds",
       "https://marrinergroup.com.au/accessible-performances"
@@ -18276,5 +18305,532 @@ MELBOURNE_SHOWS.push(...[
     "priceText": "A$30",
     "bookingNote": "The programme and theatre calendars differ. Only matching times are listed. Please confirm other performances with the box office.",
     "bookingNoteZh": "节目表与剧院日历的部分时间不一致。这里只列出双方一致的场次，其余时间请向票房确认。"
+  }
+]);
+
+// Melbourne productions reviewed 30 December 2026. No weekly patterns expanded.
+MELBOURNE_SHOWS.push(...[
+  {
+    "id": "summer-special-redstitch-2027",
+    "title": "Summer Special",
+    "venue": "mel-redstitch",
+    "genre": "话剧",
+    "company": "Red Stitch Actors’ Theatre",
+    "scale": "专业制作",
+    "start": "2027-02-21",
+    "end": "2027-03-21",
+    "source": "https://www.redstitch.net/summer-special-2027",
+    "booking": "https://www.redstitch.net/summer-special-2027",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://images.squarespace-cdn.com/content/v1/5ec1c2937140f55bfe711e5b/d69ac099-502d-4ded-b868-81366b76b076/SUMMER-SPECIAL-Thin-Web--Landscape-%281%29.jpg",
+    "imageSource": "https://www.redstitch.net/summer-special-2027",
+    "desc": "Sisters Emma and Amy return to the seaside caravan park where they spent their teenage summers. Back on familiar ground, they compare the lives they have built with the ones they once imagined.",
+    "descZh": "艾玛和艾米姐妹回到少女时代常去度夏的海边房车营地。熟悉的景物让她们想起当初的梦想，也看清了彼此如今的生活。",
+    "sessions": [
+      [
+        "2027-03-04",
+        "19:30",
+        "Post-show Q&A",
+        "演后问答"
+      ],
+      [
+        "2027-03-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-30T01:01:57.254589+00:00",
+    "evidenceUrls": [
+      "https://www.redstitch.net/summer-special-2027",
+      "https://www.redstitch.net/getting-here",
+      "https://boxoffice.redstitch.net/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S80|RI00|VRED|G~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx"
+    ],
+    "calendarSource": "https://www.redstitch.net/summer-special-2027"
+  },
+  {
+    "id": "ghosts-redstitch-2027",
+    "title": "Ghosts",
+    "venue": "mel-redstitch",
+    "genre": "话剧",
+    "company": "Red Stitch Actors’ Theatre",
+    "scale": "专业制作",
+    "start": "2027-05-09",
+    "end": "2027-06-06",
+    "source": "https://www.redstitch.net/ghosts-2027",
+    "booking": "https://www.redstitch.net/ghosts-2027",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://images.squarespace-cdn.com/content/v1/5ec1c2937140f55bfe711e5b/7b158973-d3d5-499d-abea-857ae6464c12/GHOSTS-Thin-Web--Landscape.jpg",
+    "imageSource": "https://www.redstitch.net/ghosts-2027",
+    "desc": "Helena is preparing to open a children’s hospital in her late husband’s name. When her son Oz comes home for the ceremony, the story she has told about his father starts to unravel in Gary Owen’s adaptation of Ibsen.",
+    "descZh": "海伦娜正筹备一座以亡夫命名的儿童医院。儿子奥兹回乡参加揭幕式，父亲生前的秘密也浮出水面。加里·欧文将易卜生的《群鬼》搬到了当代。",
+    "sessions": [
+      [
+        "2027-05-20",
+        "19:30",
+        "Post-show Q&A",
+        "演后问答"
+      ],
+      [
+        "2027-05-22",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-30T01:01:41.439722+00:00",
+    "evidenceUrls": [
+      "https://www.redstitch.net/ghosts-2027",
+      "https://www.redstitch.net/getting-here",
+      "https://boxoffice.redstitch.net/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S81|RI00|VRED|G~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx"
+    ],
+    "calendarSource": "https://www.redstitch.net/ghosts-2027"
+  },
+  {
+    "id": "someone-you-know-redstitch-2027",
+    "title": "Someone You Know",
+    "venue": "mel-redstitch",
+    "genre": "话剧",
+    "company": "Red Stitch Actors’ Theatre",
+    "scale": "专业制作",
+    "start": "2027-07-08",
+    "end": "2027-08-08",
+    "source": "https://www.redstitch.net/someone-you-know-2027",
+    "booking": "https://www.redstitch.net/someone-you-know-2027",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://images.squarespace-cdn.com/content/v1/5ec1c2937140f55bfe711e5b/f444814d-5777-40c3-bf78-122f2bc91381/SOMEONE-YOU-KNOW-Thin-Web--Landscape.jpg",
+    "imageSource": "https://www.redstitch.net/someone-you-know-2027",
+    "desc": "In 1980s Adelaide, Jon and Maria teach at a Catholic school and become close friends. As Jon falls ill during the AIDS epidemic, fear and prejudice test their friendship.",
+    "descZh": "上世纪八十年代末，乔恩和玛丽亚在阿德莱德一所天主教学校教书，成了彼此的知己。艾滋病流行期间，乔恩病倒了，两人的友谊也面临恐惧与偏见的考验。",
+    "sessions": [
+      [
+        "2027-07-22",
+        "19:30",
+        "Post-show Q&A",
+        "演后问答"
+      ],
+      [
+        "2027-07-24",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-30T01:01:51.732799+00:00",
+    "evidenceUrls": [
+      "https://www.redstitch.net/someone-you-know-2027",
+      "https://www.redstitch.net/getting-here",
+      "https://boxoffice.redstitch.net/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S82|RI00|VRED|G~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx"
+    ],
+    "calendarSource": "https://www.redstitch.net/someone-you-know-2027"
+  },
+  {
+    "id": "the-witness-redstitch-2027",
+    "title": "The Witness",
+    "venue": "mel-redstitch",
+    "genre": "话剧",
+    "company": "Red Stitch Actors’ Theatre",
+    "scale": "专业制作",
+    "start": "2027-09-11",
+    "end": "2027-10-10",
+    "source": "https://www.redstitch.net/the-witness-2027",
+    "booking": "https://www.redstitch.net/the-witness-2027",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://images.squarespace-cdn.com/content/v1/5ec1c2937140f55bfe711e5b/e97d5f54-e3ec-4979-95b2-4a17de8a2819/THE-WITNESS-Thin-Web--Landscape.jpg",
+    "imageSource": "https://www.redstitch.net/the-witness-2027",
+    "desc": "Tristan leaves a strict religious community for a fresh start in a coastal town. In Bridget Mackey’s monologue, a promising job draws him into the world of a motorcycle gang.",
+    "descZh": "特里斯坦离开信仰严苛的社群，来到海边小镇重新生活。在布里奇特·麦基的独角戏里，一份看似理想的工作把他卷入了摩托车帮派的世界。",
+    "sessions": [
+      [
+        "2027-09-23",
+        "19:30",
+        "Post-show Q&A",
+        "演后问答"
+      ],
+      [
+        "2027-09-25",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-30T01:02:02.725378+00:00",
+    "evidenceUrls": [
+      "https://www.redstitch.net/the-witness-2027",
+      "https://www.redstitch.net/getting-here",
+      "https://boxoffice.redstitch.net/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S83|RI00|VRED|G~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx"
+    ],
+    "calendarSource": "https://www.redstitch.net/the-witness-2027"
+  },
+  {
+    "id": "primary-trust-redstitch-2027",
+    "title": "Primary Trust",
+    "venue": "mel-redstitch",
+    "genre": "话剧",
+    "company": "Red Stitch Actors’ Theatre",
+    "scale": "专业制作",
+    "start": "2027-11-06",
+    "end": "2027-12-05",
+    "source": "https://www.redstitch.net/primary-trust-2027",
+    "booking": "https://www.redstitch.net/primary-trust-2027",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://images.squarespace-cdn.com/content/v1/5ec1c2937140f55bfe711e5b/54451946-934d-43d4-ad44-c28db38b0a12/PRIMARY-TRUST-Thin-Web--Landscape.jpg",
+    "imageSource": "https://www.redstitch.net/primary-trust-2027",
+    "desc": "For fifteen years Kenneth has worked at the same bookshop and ended his days at a bar with his friend Bert. When the shop closes, Kenneth must find his way through a small town he thought he knew.",
+    "descZh": "十五年来，肯尼思一直在同一家书店上班，傍晚就去酒吧找好友伯特。书店关门后，他得在这座自以为熟悉的小镇上重新谋生，也重新学着与人相处。",
+    "sessions": [
+      [
+        "2027-11-18",
+        "19:30",
+        "Post-show Q&A",
+        "演后问答"
+      ],
+      [
+        "2027-11-20",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-30T01:01:46.524988+00:00",
+    "evidenceUrls": [
+      "https://www.redstitch.net/primary-trust-2027",
+      "https://www.redstitch.net/getting-here",
+      "https://boxoffice.redstitch.net/WebPages/EntaWebGateway/gateway.aspx?E=N&QL=S84|RI00|VRED|G~/WEBPAGES/EntaWebShow/ShowDatesCombo.aspx"
+    ],
+    "calendarSource": "https://www.redstitch.net/primary-trust-2027"
+  },
+  {
+    "id": "swim-malthouse-2027",
+    "title": "swim",
+    "venue": "mel-malthouse",
+    "genre": "话剧",
+    "company": "Griffin Theatre Company",
+    "scale": "专业制作",
+    "start": "2027-05-12",
+    "end": "2027-05-22",
+    "source": "https://www.malthousetheatre.com.au/whats-on/season-2027/swim",
+    "booking": "https://www.malthousetheatre.com.au/whats-on/season-2027/swim",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cms.malthousetheatre.com.au/media/hy4j0xxh/swim-new.png?anchor=center&mode=crop&width=768&height=340&format=webp&quality=90",
+    "imageSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/swim",
+    "desc": "On a hot day at the public pool, E pauses between the men’s and women’s changing rooms. Up on the diving blocks, a memory of Aunty draws E into a deeper connection with water, family and culture.",
+    "descZh": "烈日下，性别流动的主角 E 在公共泳池的男女更衣室之间停下脚步。站上跳台，耳边响起阿姨说过的话，眼前的池水也牵出关于家族与文化的记忆。",
+    "sessions": [
+      [
+        "2027-05-18",
+        "18:30",
+        "Time to Talk",
+        "演后谈场次"
+      ],
+      [
+        "2027-05-22",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-30T01:01:44.448803+00:00",
+    "evidenceUrls": [
+      "https://www.malthousetheatre.com.au/whats-on/season-2027/swim",
+      "https://tickets.malthousetheatre.com.au/production/10784"
+    ],
+    "calendarSource": "https://www.malthousetheatre.com.au/whats-on/season-2027/swim",
+    "duration": "65 min",
+    "priceText": "A$40–65"
+  },
+  {
+    "id": "private-lives-princess-2027",
+    "title": "Private Lives",
+    "venue": "mel-princess",
+    "genre": "喜剧",
+    "company": "Trafalgar Theatre Productions",
+    "scale": "商业巡演",
+    "start": "2027-03-18",
+    "end": "2027-04-18",
+    "source": "https://marrinergroup.com.au/shows/private-lives",
+    "booking": "https://marrinergroup.com.au/shows/private-lives",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/Private_Lives_MELB_3840x2160_IMG_Marriner_01_7751693bed.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/private-lives",
+    "desc": "Five years after their divorce, Elyot and Amanda are honeymooning with their new spouses. In Noël Coward’s comedy, the former couple discover they have booked rooms next door to each other.",
+    "descZh": "离婚五年后，埃利奥特与阿曼达各自带着新婚伴侣度蜜月。诺埃尔·考沃德笔下的这对前夫妻意外发现，两人订的房间只隔一堵墙。",
+    "sessions": [
+      [
+        "2027-04-10",
+        "14:00",
+        "Audio described performance",
+        "口述影像场"
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-29T23:48:43.547267+00:00",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/private-lives",
+      "https://marrinergroup.com.au/accessible-performances",
+      "https://premier.ticketek.com.au/shows/show.aspx?sh=PRIVATEL27"
+    ],
+    "calendarSource": "https://marrinergroup.com.au/accessible-performances",
+    "duration": "130 min"
+  },
+  {
+    "id": "grand-horizons-malvern-2027",
+    "title": "Grand Horizons",
+    "venue": "mel-malvern",
+    "genre": "喜剧",
+    "company": "Malvern Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-04-23",
+    "end": "2027-05-08",
+    "source": "https://malverntheatre.com.au/whats-on/shows/",
+    "booking": "https://malverntheatre.com.au/book-tickets/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://malverntheatre.com.au/wp-content/uploads/2026/10/Grand-Horizons-A1-pdf.jpg",
+    "imageSource": "https://malverntheatre.com.au/whats-on/shows/",
+    "desc": "After forty years together, Nancy tells Bill she wants a divorce. He agrees. Their two adult sons rush to save the marriage and uncover tensions in their own lives.",
+    "descZh": "结婚四十年后，南希提出离婚，比尔一口答应。两个成年儿子赶来劝和，却把自己生活里的难题也抖了出来。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-29T23:48:43.547267+00:00",
+    "evidenceUrls": [
+      "https://malverntheatre.com.au/whats-on/shows/",
+      "https://malverntheatre.com.au/book-tickets/",
+      "https://aumalverntc.sales.ticketsearch.com/sales/sales"
+    ]
+  },
+  {
+    "id": "temporal-snaps-malvern-2027",
+    "title": "Temporal Snaps",
+    "venue": "mel-malvern",
+    "genre": "喜剧",
+    "company": "Malvern Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-06-04",
+    "end": "2027-06-13",
+    "source": "https://malverntheatre.com.au/whats-on/shows/",
+    "booking": "https://malverntheatre.com.au/book-tickets/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://malverntheatre.com.au/wp-content/uploads/2026/11/Temporal-Snaps-A1_page-0001-scaled.jpg",
+    "imageSource": "https://malverntheatre.com.au/whats-on/shows/",
+    "desc": "At a reunion with his former project team, Taylor discovers that a photograph can take him back to the instant it was taken. The audience chooses which moment he gets to revisit.",
+    "descZh": "一次同学聚会上，泰勒发现自己可以回到拍立得照片拍下的那一刻。观众将替他选一张照片，看他能否挽回失败的小组作业和破裂的友谊。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-29T23:48:43.547267+00:00",
+    "evidenceUrls": [
+      "https://malverntheatre.com.au/whats-on/shows/",
+      "https://malverntheatre.com.au/book-tickets/",
+      "https://aumalverntc.sales.ticketsearch.com/sales/sales"
+    ]
+  },
+  {
+    "id": "midnight-murder-at-hamlington-hall-malvern-2027",
+    "title": "Midnight Murder at Hamlington Hall",
+    "venue": "mel-malvern",
+    "genre": "喜剧",
+    "company": "Malvern Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-08-13",
+    "end": "2027-08-28",
+    "source": "https://malverntheatre.com.au/whats-on/shows/",
+    "booking": "https://malverntheatre.com.au/book-tickets/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://malverntheatre.com.au/wp-content/uploads/2026/10/Midnight-Murder-at-Hamlington-Hall-A1-pdf.jpg",
+    "imageSource": "https://malverntheatre.com.au/whats-on/shows/",
+    "desc": "On opening night, illness takes seven actors out of a murder mystery. Director Shane recruits whoever is still standing to keep the play going.",
+    "descZh": "推理剧首演当晚，七名演员突然病倒。导演肖恩只好把舞台监督和她的侄女也拉上台，一群临时演员开始了手忙脚乱的破案之夜。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-29T23:48:43.547267+00:00",
+    "evidenceUrls": [
+      "https://malverntheatre.com.au/whats-on/shows/",
+      "https://malverntheatre.com.au/book-tickets/",
+      "https://aumalverntc.sales.ticketsearch.com/sales/sales"
+    ]
+  },
+  {
+    "id": "shakespeare-in-love-malvern-2027",
+    "title": "Shakespeare in Love",
+    "venue": "mel-malvern",
+    "genre": "话剧",
+    "company": "Malvern Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-10-22",
+    "end": "2027-11-06",
+    "source": "https://malverntheatre.com.au/whats-on/shows/",
+    "booking": "https://malverntheatre.com.au/book-tickets/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://malverntheatre.com.au/wp-content/uploads/2026/10/Shakespeare-in-Love-A1-pdf.jpg",
+    "imageSource": "https://malverntheatre.com.au/whats-on/shows/",
+    "desc": "Young Will Shakespeare is out of ideas and running out of time to finish his new comedy. Meeting Viola changes the course of both his writing and his love life.",
+    "descZh": "年轻的莎士比亚写喜剧写到一半，灵感枯竭，交稿日期却越来越近。维奥拉的出现改写了他的剧本，也改变了他的感情生活。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-29T23:48:43.547267+00:00",
+    "evidenceUrls": [
+      "https://malverntheatre.com.au/whats-on/shows/",
+      "https://malverntheatre.com.au/book-tickets/",
+      "https://aumalverntc.sales.ticketsearch.com/sales/sales"
+    ]
+  },
+  {
+    "id": "lano-woodley-comedy-2027",
+    "title": "Lano & Woodley In Space",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Lano & Woodley",
+    "scale": "商业巡演",
+    "start": "2027-04-09",
+    "end": "2027-04-14",
+    "source": "https://marrinergroup.com.au/shows/lano-woodley",
+    "booking": "https://marrinergroup.com.au/shows/lano-woodley",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/LAW_27_MAR_2426x1365_843c28058c.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/lano-woodley",
+    "desc": "Commander Col is determined to keep a space mission on course. Co-pilot Woodley has other ideas in this physical comedy directed by Eddie Perfect.",
+    "descZh": "指挥官科尔一心只想完成太空任务，副驾驶伍德利却总让计划偏航。这出由埃迪·珀费克特执导的肢体喜剧把两人的拌嘴搬进了太空舱。",
+    "sessions": [
+      [
+        "2027-04-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-30T01:03:54.459178+00:00",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/lano-woodley"
+    ],
+    "calendarSource": "https://marrinergroup.com.au/shows/lano-woodley",
+    "duration": "60 min"
+  },
+  {
+    "id": "draculas-menagerie-comedy-2027",
+    "title": "Dracula’s: Menagerie",
+    "venue": "mel-comedy",
+    "genre": "卡巴莱",
+    "company": "Dracula’s",
+    "scale": "商业巡演",
+    "start": "2027-06-18",
+    "end": "2027-06-19",
+    "source": "https://marrinergroup.com.au/shows/draculas-menagerie",
+    "booking": "https://marrinergroup.com.au/shows/draculas-menagerie",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/Hi_Res_JPEG_2426x1365_bc82b9e68c.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/draculas-menagerie",
+    "desc": "Dracula’s brings its touring variety show back to Melbourne. Aerial acrobats, live rock musicians and blacklight puppets share a stage filled with curious creatures.",
+    "descZh": "空中杂技、现场摇滚和黑光木偶同台，奇形怪状的生物接连登场。Dracula’s 带着这出巡演综艺秀回到墨尔本。",
+    "sessions": [
+      [
+        "2027-06-18",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-06-19",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-30T01:03:47.890938+00:00",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/draculas-menagerie"
+    ],
+    "calendarSource": "https://marrinergroup.com.au/shows/draculas-menagerie",
+    "duration": "100 min"
+  },
+  {
+    "id": "murder-on-the-orient-express-comedy-2027",
+    "title": "Murder on the Orient Express",
+    "venue": "mel-comedy",
+    "genre": "话剧",
+    "company": "John Frost",
+    "scale": "商业巡演",
+    "start": "2027-06-26",
+    "end": "2027-07-25",
+    "source": "https://marrinergroup.com.au/shows/murder-on-the-orient-express",
+    "booking": "https://marrinergroup.com.au/shows/murder-on-the-orient-express",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/2426x1365_Image_Only_2af0c8ded3.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/murder-on-the-orient-express",
+    "desc": "An avalanche brings the Orient Express to a halt in the winter of 1934. With a passenger dead and the killer still aboard, Hercule Poirot must piece together a trainload of conflicting stories.",
+    "descZh": "1934 年冬天，一场雪崩让东方快车困在途中。乘客遇害，凶手仍在车上，侦探波洛得从一车人互相矛盾的说法里找出真相。",
+    "sessions": [
+      [
+        "2027-06-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-25",
+        "18:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "checkedAt": "2026-12-30",
+    "detailChecked": true,
+    "calendarCheckedAt": "2026-12-30T01:04:01.167084+00:00",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/murder-on-the-orient-express"
+    ],
+    "calendarSource": "https://marrinergroup.com.au/shows/murder-on-the-orient-express",
+    "duration": "135 min"
   }
 ]);
