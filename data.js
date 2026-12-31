@@ -5447,8 +5447,8 @@ const SHOWS = [
     "price": null,
     "priceText": "票价见官方售票页",
     "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "Thomas Green - Brainstorm | 2nd Show 在Factory Theatre上演，演期 2027-03-11 至 2027-03-11，已公布 1 场。本条目由官方售票页汇总，暂无官方剧情简介。",
+    "duration": "60 分钟",
+    "desc": "托马斯·格林在一次自我发现后，开始梳理自己如何一次次被突如其来的念头带离原来的计划。",
     "source": "https://www.moshtix.com.au/v2/event/thomas-green-brainstorm-2nd-show/197021",
     "booking": "https://www.moshtix.com.au/v2/event/thomas-green-brainstorm-2nd-show/197021",
     "bookingLabel": "官方场次与购票",
@@ -5459,10 +5459,14 @@ const SHOWS = [
         ""
       ]
     ],
-    "sessionsComplete": false,
-    "schedule": "已公布 1 场（2027-03-11 至 2027-03-11）。具体日期与时间见下方日历；不保证为全季总数。",
+    "sessionsComplete": true,
+    "schedule": "本票对应 19:00 场，其他场次另售。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.moshtix.com.au/v2/event/thomas-green-brainstorm-2nd-show/197021",
+      "https://www.factorytheatre.com.au/event/thomas-green/"
+    ]
   },
   {
     "id": "thomas-green-brainstorm",
@@ -5476,8 +5480,8 @@ const SHOWS = [
     "price": null,
     "priceText": "票价见官方售票页",
     "priceNote": "售票接口未返回票价，未作估算。",
-    "duration": "",
-    "desc": "Thomas Green - Brainstorm 在Factory Theatre上演，演期 2027-03-13 至 2027-03-13，已公布 1 场。本条目由官方售票页汇总，暂无官方剧情简介。",
+    "duration": "60 分钟",
+    "desc": "托马斯·格林在一次自我发现后，开始梳理自己如何一次次被突如其来的念头带离原来的计划。",
     "source": "https://www.moshtix.com.au/v2/event/thomas-green-brainstorm/196626",
     "booking": "https://www.moshtix.com.au/v2/event/thomas-green-brainstorm/196626",
     "bookingLabel": "官方场次与购票",
@@ -5488,10 +5492,14 @@ const SHOWS = [
         ""
       ]
     ],
-    "sessionsComplete": false,
-    "schedule": "已公布 1 场（2027-03-13 至 2027-03-13）。具体日期与时间见下方日历；不保证为全季总数。",
+    "sessionsComplete": true,
+    "schedule": "本票对应 19:00 场，其他场次另售。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.moshtix.com.au/v2/event/thomas-green-brainstorm/196626",
+      "https://www.factorytheatre.com.au/event/thomas-green/"
+    ]
   },
   {
     "id": "chris-marlton-global-financial-chysalis",
@@ -30813,5 +30821,3383 @@ SHOWS.push(...[
     "verifiedAt": "2026-12-30",
     "sessionsComplete": true,
     "schedule": "Enmore Theatre · 以剧院逐日公布时间为准。"
+  }
+]);
+
+SHOWS.push(...[
+  {
+    "id": "nt-hubris-and-humiliation-2027",
+    "title": "Hubris & Humiliation",
+    "aliases": [],
+    "venue": "newtheatre",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "New Theatre",
+    "start": "2027-02-02",
+    "end": "2027-03-06",
+    "price": 45,
+    "priceText": "全价 A$45，预演 A$25，另计手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "一场网恋骗局让母亲失去了房子。她把翻身的希望寄托在独子身上，要他去悉尼找个有钱丈夫。刘易斯·特雷斯顿把奥斯汀式婚恋喜剧搬进当代酷儿社交圈。",
+    "source": "https://newtheatre.org.au/hubris-and-humiliation/",
+    "booking": "https://AUNEWTHEATRE.sales.ticketsearch.com/sales/salesevent/171434",
+    "bookingLabel": "官方购票",
+    "access": "New Theatre, Newtown。无障碍座位请提前向场馆确认。",
+    "image": "https://newtheatre.org.au/wp-content/uploads/2026/11/HH-APPROVED-1-scaled.png",
+    "imageSource": "https://newtheatre.org.au/hubris-and-humiliation/",
+    "imageCredit": "官方宣传图 · New Theatre",
+    "evidenceUrls": [
+      "https://newtheatre.org.au/hubris-and-humiliation/",
+      "https://newtheatre.org.au/",
+      "https://newtheatre.org.au/map-and-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-02-02",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-02-03",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-02-04",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": false,
+    "schedule": "New Theatre, Newtown · 仅列已明确标注日期的场次，其余场次请查售票页。"
+  },
+  {
+    "id": "nt-underdog-the-other-other-bronte-2027",
+    "title": "Underdog: The Other Other Brontë",
+    "aliases": [],
+    "venue": "newtheatre",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "New Theatre",
+    "start": "2027-03-16",
+    "end": "2027-04-10",
+    "price": 45,
+    "priceText": "全价 A$45，预演 A$25，另计手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "夏洛蒂·勃朗特想讲讲妹妹安妮的故事。可当出版界只肯为极少数女作家留座时，姐妹之间的扶持和竞争也很难分开。",
+    "source": "https://newtheatre.org.au/underdog-the-other-other-bronte/",
+    "booking": "https://AUNEWTHEATRE.sales.ticketsearch.com/sales/salesevent/171436",
+    "bookingLabel": "官方购票",
+    "access": "New Theatre, Newtown。无障碍座位请提前向场馆确认。",
+    "image": "https://newtheatre.org.au/wp-content/uploads/2026/11/UNDERDOG-APPROVED-scaled.png",
+    "imageSource": "https://newtheatre.org.au/underdog-the-other-other-bronte/",
+    "imageCredit": "官方宣传图 · New Theatre",
+    "evidenceUrls": [
+      "https://newtheatre.org.au/underdog-the-other-other-bronte/",
+      "https://newtheatre.org.au/",
+      "https://newtheatre.org.au/map-and-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-03-16",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-03-17",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-03-18",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": false,
+    "schedule": "New Theatre, Newtown · 仅列已明确标注日期的场次，其余场次请查售票页。"
+  },
+  {
+    "id": "nt-mother-courage-and-her-children-2027",
+    "title": "Mother Courage and Her Children",
+    "aliases": [],
+    "venue": "newtheatre",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "New Theatre",
+    "start": "2027-04-20",
+    "end": "2027-05-22",
+    "price": 45,
+    "priceText": "全价 A$45，预演 A$25，另计手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "欧洲战火正盛，勇气妈妈拖着货车穿越不同阵营，靠战争养活三个孩子。安东尼·斯库斯改编布莱希特的剧作，追问这笔生意的代价。",
+    "source": "https://newtheatre.org.au/mother-courage-and-her-children/",
+    "booking": "https://AUNEWTHEATRE.sales.ticketsearch.com/sales/salesevent/171438",
+    "bookingLabel": "官方购票",
+    "access": "New Theatre, Newtown。无障碍座位请提前向场馆确认。",
+    "image": "https://newtheatre.org.au/wp-content/uploads/2026/11/MOTHER-COURAGE-APPROVED-scaled.png",
+    "imageSource": "https://newtheatre.org.au/mother-courage-and-her-children/",
+    "imageCredit": "官方宣传图 · New Theatre",
+    "evidenceUrls": [
+      "https://newtheatre.org.au/mother-courage-and-her-children/",
+      "https://newtheatre.org.au/",
+      "https://newtheatre.org.au/map-and-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-04-20",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-04-21",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-04-22",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": false,
+    "schedule": "New Theatre, Newtown · 仅列已明确标注日期的场次，其余场次请查售票页。"
+  },
+  {
+    "id": "nt-the-literati-2027",
+    "title": "The Literati",
+    "aliases": [],
+    "venue": "newtheatre",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "New Theatre",
+    "start": "2027-06-01",
+    "end": "2027-06-26",
+    "price": 45,
+    "priceText": "全价 A$45，预演 A$25，另计手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "朱丽叶想嫁给克林顿，偏爱高谈阔论的母亲和姐姐却相中了一个卖弄学问的诗人。贾斯廷·弗莱明借莫里哀的喜剧，写出全家争夺婚姻决定权的闹剧。",
+    "source": "https://newtheatre.org.au/the-literati/",
+    "booking": "https://AUNEWTHEATRE.sales.ticketsearch.com/sales/salesevent/171439",
+    "bookingLabel": "官方购票",
+    "access": "New Theatre, Newtown。无障碍座位请提前向场馆确认。",
+    "image": "https://newtheatre.org.au/wp-content/uploads/2026/11/The-Literati-APPROVED-scaled.png",
+    "imageSource": "https://newtheatre.org.au/the-literati/",
+    "imageCredit": "官方宣传图 · New Theatre",
+    "evidenceUrls": [
+      "https://newtheatre.org.au/the-literati/",
+      "https://newtheatre.org.au/",
+      "https://newtheatre.org.au/map-and-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-06-01",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-06-02",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-06-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-06-26",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": false,
+    "schedule": "New Theatre, Newtown · 仅列已明确标注日期的场次，其余场次请查售票页。"
+  },
+  {
+    "id": "nt-ruben-guthrie-2027",
+    "title": "Ruben Guthrie",
+    "aliases": [],
+    "venue": "newtheatre",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "New Theatre",
+    "start": "2027-07-06",
+    "end": "2027-07-31",
+    "price": 45,
+    "priceText": "全价 A$45，预演 A$25，另计手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "广告新贵鲁本事业顺利，婚事在即。一次醉酒后的危险举动迫使他正视自己的酒量，也让身边的人不得不重新看待澳洲的酒桌文化。",
+    "source": "https://newtheatre.org.au/ruben-guthrie/",
+    "booking": "https://AUNEWTHEATRE.sales.ticketsearch.com/sales/salesevent/171441",
+    "bookingLabel": "官方购票",
+    "access": "New Theatre, Newtown。无障碍座位请提前向场馆确认。",
+    "image": "https://newtheatre.org.au/wp-content/uploads/2026/11/RUBEN-GUTHRIE-APPROVED-scaled.png",
+    "imageSource": "https://newtheatre.org.au/ruben-guthrie/",
+    "imageCredit": "官方宣传图 · New Theatre",
+    "evidenceUrls": [
+      "https://newtheatre.org.au/ruben-guthrie/",
+      "https://newtheatre.org.au/",
+      "https://newtheatre.org.au/map-and-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-07-06",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-07-07",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-07-08",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-31",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": false,
+    "schedule": "New Theatre, Newtown · 仅列已明确标注日期的场次，其余场次请查售票页。"
+  },
+  {
+    "id": "nt-the-wolves-2027",
+    "title": "The Wolves",
+    "aliases": [],
+    "venue": "newtheatre",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "New Theatre",
+    "start": "2027-08-10",
+    "end": "2027-09-04",
+    "price": 45,
+    "priceText": "全价 A$45，预演 A$25，另计手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "距离足球决赛越来越近，九名少女在五次训练中谈友谊、前途和大学奖学金。队员们一边热身，一边试探自己在球队里的位置。",
+    "source": "https://newtheatre.org.au/the-wolves/",
+    "booking": "https://AUNEWTHEATRE.sales.ticketsearch.com/sales/salesevent/171442",
+    "bookingLabel": "官方购票",
+    "access": "New Theatre, Newtown。无障碍座位请提前向场馆确认。",
+    "image": "https://newtheatre.org.au/wp-content/uploads/2026/11/THE-WOLVES-APPROVED-scaled.png",
+    "imageSource": "https://newtheatre.org.au/the-wolves/",
+    "imageCredit": "官方宣传图 · New Theatre",
+    "evidenceUrls": [
+      "https://newtheatre.org.au/the-wolves/",
+      "https://newtheatre.org.au/",
+      "https://newtheatre.org.au/map-and-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-08-10",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-08-11",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-08-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-04",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": false,
+    "schedule": "New Theatre, Newtown · 仅列已明确标注日期的场次，其余场次请查售票页。"
+  },
+  {
+    "id": "nt-under-milkwood-2027",
+    "title": "Under Milk Wood",
+    "aliases": [],
+    "venue": "newtheatre",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "New Theatre",
+    "start": "2027-09-28",
+    "end": "2027-10-30",
+    "price": 45,
+    "priceText": "全价 A$45，预演 A$25，另计手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "海员在梦里归来，恋人再次相见。天亮后，威尔士小镇的居民带着各自的秘密醒来。迪伦·托马斯笔下的一天在众人的声音中展开。",
+    "source": "https://newtheatre.org.au/under-milkwood/",
+    "booking": "https://AUNEWTHEATRE.sales.ticketsearch.com/sales/salesevent/171443",
+    "bookingLabel": "官方购票",
+    "access": "New Theatre, Newtown。无障碍座位请提前向场馆确认。",
+    "image": "https://newtheatre.org.au/wp-content/uploads/2026/11/Under-Milk-Wood-APPROVED-scaled.png",
+    "imageSource": "https://newtheatre.org.au/under-milkwood/",
+    "imageCredit": "官方宣传图 · New Theatre",
+    "evidenceUrls": [
+      "https://newtheatre.org.au/under-milkwood/",
+      "https://newtheatre.org.au/",
+      "https://newtheatre.org.au/map-and-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-09-28",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-09-29",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-09-30",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-30",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": false,
+    "schedule": "New Theatre, Newtown · 仅列已明确标注日期的场次，其余场次请查售票页。"
+  },
+  {
+    "id": "nt-boeing-boeing-2027",
+    "title": "Boeing Boeing",
+    "aliases": [],
+    "venue": "newtheatre",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "New Theatre",
+    "start": "2027-11-09",
+    "end": "2027-12-11",
+    "price": 45,
+    "priceText": "全价 A$45，预演 A$25，另计手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "伯纳德根据航空时刻表周旋于三位空乘未婚妻之间。老友登门那天，航空公司偏偏调整了航班，他的精密计划就此乱套。",
+    "source": "https://newtheatre.org.au/boeing-boeing/",
+    "booking": "https://AUNEWTHEATRE.sales.ticketsearch.com/sales/salesevent/171444",
+    "bookingLabel": "官方购票",
+    "access": "New Theatre, Newtown。无障碍座位请提前向场馆确认。",
+    "image": "https://newtheatre.org.au/wp-content/uploads/2026/11/BOEING-BOEING-APPROVED-scaled.png",
+    "imageSource": "https://newtheatre.org.au/boeing-boeing/",
+    "imageCredit": "官方宣传图 · New Theatre",
+    "evidenceUrls": [
+      "https://newtheatre.org.au/boeing-boeing/",
+      "https://newtheatre.org.au/",
+      "https://newtheatre.org.au/map-and-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-11-09",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-11-10",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-11-11",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-12-11",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": false,
+    "schedule": "New Theatre, Newtown · 仅列已明确标注日期的场次，其余场次请查售票页。"
+  },
+  {
+    "id": "nt-crimes-of-the-heart-2027",
+    "title": "Crimes of the Heart",
+    "aliases": [],
+    "venue": "newtheatre",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "Sisterinct Productions / New Theatre",
+    "start": "2027-01-06",
+    "end": "2027-01-23",
+    "price": 40,
+    "priceText": "全价 A$40，预演 A$20，另计手续费",
+    "duration": "120 分钟，无中场休息",
+    "desc": "一连串危机让麦格拉思家的三姐妹回到密西西比的小镇。贝丝·亨利在这出黑色喜剧里，让她们翻出旧账，也重新寻找彼此能够依靠的地方。",
+    "source": "https://newtheatre.org.au/crimes-of-the-heart/",
+    "booking": "https://AUNEWTHEATRE.sales.ticketsearch.com/sales/salesevent/171374",
+    "bookingLabel": "官方购票",
+    "access": "New Theatre, Newtown。演出提及自杀和家庭暴力。",
+    "image": "https://newtheatre.org.au/wp-content/uploads/2026/11/Landscapecrimes-image.png",
+    "imageSource": "https://newtheatre.org.au/crimes-of-the-heart/",
+    "imageCredit": "官方宣传图 · New Theatre",
+    "evidenceUrls": [
+      "https://newtheatre.org.au/crimes-of-the-heart/",
+      "https://newtheatre.org.au/",
+      "https://newtheatre.org.au/map-and-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-01-06",
+        "19:30",
+        "Preview"
+      ],
+      [
+        "2027-01-07",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": false,
+    "schedule": "New Theatre, Newtown · 仅列已明确标注日期的场次，其余场次请查售票页。"
+  },
+  {
+    "id": "soh-burnout-paradise-2027",
+    "title": "Burnout Paradise",
+    "aliases": [],
+    "venue": "opera",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "Pony Cam",
+    "start": "2027-02-03",
+    "end": "2027-02-28",
+    "price": null,
+    "priceText": "A$55–109.90，每笔订单另加 A$8.95",
+    "duration": "70 分钟，无中场休息",
+    "desc": "五名演员、四台跑步机和一张越列越长的待办清单。Pony Cam 剧团要一边跑步，一边赶在倒计时结束前完成刷牙之类的日常任务，观众也成了这场实验的见证人。",
+    "source": "https://www.sydneyoperahouse.com/theatre/burnout-paradise",
+    "booking": "https://www.sydneyoperahouse.com/theatre/burnout-paradise",
+    "bookingLabel": "官方购票",
+    "access": "Sydney Opera House, Studio。8 岁及以上观众适宜。",
+    "image": "https://www.sydneyoperahouse.com/sites/default/files/styles/360x414/public/lookatmedam/48318266-8f61-4f2d-be09-b0c761ebfcfcl.jpg?itok=xAG_jJpf",
+    "imageSource": "https://www.sydneyoperahouse.com/theatre/burnout-paradise",
+    "imageCredit": "官方宣传图 · Sydney Opera House",
+    "evidenceUrls": [
+      "https://www.sydneyoperahouse.com/theatre/burnout-paradise",
+      "https://www.sydneyoperahouse.com/theatre",
+      "https://www.sydneyoperahouse.com/"
+    ],
+    "sessions": [
+      [
+        "2027-02-03",
+        "19:00",
+        "Preview"
+      ],
+      [
+        "2027-02-04",
+        "19:00",
+        "Preview"
+      ],
+      [
+        "2027-02-05",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-06",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-06",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-07",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-09",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-10",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-11",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-12",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-14",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-16",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-17",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-18",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-23",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-24",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-28",
+        "13:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Sydney Opera House, Studio · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "soh-roleplay-2027",
+    "title": "ROLEPLAY",
+    "aliases": [],
+    "venue": "opera",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "Hannah Reilly",
+    "start": "2027-03-03",
+    "end": "2027-03-21",
+    "price": null,
+    "priceText": "A$59.90–99.90，每笔订单另加 A$8.95",
+    "duration": "70 分钟，无中场休息",
+    "desc": "播客主持人丹妮为了成名重塑自己的公众形象。汉娜·赖利自编自演这部独角戏，让一场关于个人品牌的黑色喜剧逐渐变成心理惊悚故事。",
+    "source": "https://www.sydneyoperahouse.com/theatre/roleplay",
+    "booking": "https://www.sydneyoperahouse.com/theatre/roleplay",
+    "bookingLabel": "官方购票",
+    "access": "Sydney Opera House, Studio。18 岁及以上观众适宜。",
+    "image": "https://www.sydneyoperahouse.com/sites/default/files/styles/360x414/public/lookatmedam/404aedaa-2749-4929-8df2-62a363b2bc62l.jpg?itok=XJcJ92IZ",
+    "imageSource": "https://www.sydneyoperahouse.com/theatre/roleplay",
+    "imageCredit": "官方宣传图 · Sydney Opera House",
+    "evidenceUrls": [
+      "https://www.sydneyoperahouse.com/theatre/roleplay",
+      "https://www.sydneyoperahouse.com/theatre",
+      "https://www.sydneyoperahouse.com/"
+    ],
+    "sessions": [
+      [
+        "2027-03-03",
+        "19:15",
+        "Preview"
+      ],
+      [
+        "2027-03-04",
+        "19:15",
+        "Preview"
+      ],
+      [
+        "2027-03-05",
+        "19:15",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-03-07",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-09",
+        "19:15",
+        ""
+      ],
+      [
+        "2027-03-10",
+        "19:15",
+        ""
+      ],
+      [
+        "2027-03-11",
+        "19:15",
+        ""
+      ],
+      [
+        "2027-03-12",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-03-12",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-03-14",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-03-16",
+        "19:15",
+        ""
+      ],
+      [
+        "2027-03-17",
+        "19:15",
+        ""
+      ],
+      [
+        "2027-03-18",
+        "19:15",
+        ""
+      ],
+      [
+        "2027-03-19",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-03-19",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-03-21",
+        "17:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Sydney Opera House, Studio · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "seymour-hamlet-dickinson-2027",
+    "title": "Hamlet + Dickinson",
+    "aliases": [],
+    "venue": "seymour",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "Sport for Jove / Seymour Centre",
+    "start": "2027-05-19",
+    "end": "2027-05-28",
+    "price": 50,
+    "priceText": "公众票 A$50，另计手续费",
+    "duration": "约 150 分钟，含演后问答",
+    "desc": "莎士比亚笔下的哈姆雷特与奥菲莉娅身处巨变之中。Sport for Jove 剧团将两人的命运与艾米莉·狄金森的诗并置，探讨他们难以说出口的情感。",
+    "source": "https://www.seymourcentre.com/event/hamlet-dickinson/",
+    "booking": "https://www.seymourcentre.com/event/hamlet-dickinson/",
+    "bookingLabel": "官方购票",
+    "access": "Seymour Centre, York Theatre。含学校场次，公众可订场次请查看剧院页面的公众购票入口。",
+    "image": "https://www.seymourcentre.com/media/541gzgdd/seymour-social-hd.jpg?mode=pad&width=1200&height=630",
+    "imageSource": "https://www.seymourcentre.com/event/hamlet-dickinson/",
+    "imageCredit": "官方宣传图 · Seymour Centre",
+    "evidenceUrls": [
+      "https://www.seymourcentre.com/event/hamlet-dickinson/",
+      "https://www.seymourcentre.com/what-s-on/theatre/",
+      "https://www.seymourcentre.com/visit/location-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-05-19",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-05-20",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-05-21",
+        "09:30",
+        ""
+      ],
+      [
+        "2027-05-21",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-05-22",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-24",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-05-25",
+        "09:30",
+        ""
+      ],
+      [
+        "2027-05-25",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-05-26",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-05-27",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-05-28",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-05-28",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Seymour Centre, York Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "seymour-prometheus-2027",
+    "title": "Prometheus",
+    "aliases": [],
+    "venue": "seymour",
+    "genre": "话剧",
+    "scale": "独立制作",
+    "company": "Sport for Jove / Seymour Centre",
+    "start": "2027-11-26",
+    "end": "2027-11-26",
+    "price": 50,
+    "priceText": "公众票 A$50，另计手续费",
+    "duration": "约 80 分钟，含演后问答",
+    "desc": "普罗米修斯盗火的神话来到人工智能时代。在达米安·瑞安的新剧里，人类造出了会思考的机器，也要面对创造者的责任。",
+    "source": "https://www.seymourcentre.com/event/prometheus/",
+    "booking": "https://www.seymourcentre.com/event/prometheus/",
+    "bookingLabel": "官方购票",
+    "access": "Seymour Centre, Everest Theatre。含学校场次，公众可订场次请查看剧院页面的公众购票入口。",
+    "image": "https://www.seymourcentre.com/media/541lkyph/seymour-social-prometheus.png?mode=pad&width=1200&height=630",
+    "imageSource": "https://www.seymourcentre.com/event/prometheus/",
+    "imageCredit": "官方宣传图 · Seymour Centre",
+    "evidenceUrls": [
+      "https://www.seymourcentre.com/event/prometheus/",
+      "https://www.seymourcentre.com/what-s-on/theatre/",
+      "https://www.seymourcentre.com/visit/location-transport/"
+    ],
+    "sessions": [
+      [
+        "2027-11-26",
+        "11:00",
+        ""
+      ],
+      [
+        "2027-11-26",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Seymour Centre, Everest Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "enmore-lenamoon-2027",
+    "title": "Lena Moon: Underthinker",
+    "aliases": [],
+    "venue": "enmore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Lena Moon",
+    "start": "2027-05-06",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "莉娜·穆恩决定改掉想太多的习惯，于是写了一整场关于思考的喜剧。这个办法到底有没有用，她还在想。",
+    "source": "https://www.enmoretheatre.com.au/event/lenamoon/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173011",
+    "bookingLabel": "官方购票",
+    "access": "Enmore Loft。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/UNDE_SYCF_1600x900.jpg",
+    "imageSource": "https://www.enmoretheatre.com.au/event/lenamoon/",
+    "imageCredit": "官方宣传图 · Enmore Theatre",
+    "evidenceUrls": [
+      "https://www.enmoretheatre.com.au/event/lenamoon/",
+      "https://www.enmoretheatre.com.au/genre/comedy-stand-up/",
+      "https://www.enmoretheatre.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-06",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "17:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Enmore Loft · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-the-saturday-showcase-57-2027",
+    "title": "The Saturday Showcase",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "The Comedy Store",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "来自澳洲和海外的喜剧演员轮流上台，熟面孔和新秀分享同一个周六傍晚的舞台。",
+    "source": "https://www.comedystore.com.au/event/the-saturday-showcase-57/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173151",
+    "bookingLabel": "官方购票",
+    "access": "The Comedy Store。18:00 开门，18:30 开演。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/09/Showcase-Sat-Early-Show1.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/the-saturday-showcase-57/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/the-saturday-showcase-57/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-02",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "The Comedy Store · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-the-saturday-late-show-62-2027",
+    "title": "The Saturday Late Show",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "The Comedy Store",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "周六夜深，喜剧演员换上一套更放得开的段子，台下观众也随时可能接过话头。",
+    "source": "https://www.comedystore.com.au/event/the-saturday-late-show-62/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173151",
+    "bookingLabel": "官方购票",
+    "access": "The Comedy Store。20:30 开门，21:00 开演。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/11/Showcase-Sat-Late-Show1.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/the-saturday-late-show-62/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/the-saturday-late-show-62/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-02",
+        "21:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "The Comedy Store · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-sara-pascoe-jazz-work-in-progress-2027",
+    "title": "Sara Pascoe: Jazz (Work in Progress)",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Sara Pascoe",
+    "start": "2027-01-07",
+    "end": "2027-01-08",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "萨拉·帕斯科在小厅试演《Jazz》的新段子，从爵士乐的节奏聊到人们对这种音乐的想象。这是正式巡演前的试演。",
+    "source": "https://www.comedystore.com.au/event/sara-pascoe-jazz-work-in-progress/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172581",
+    "bookingLabel": "官方购票",
+    "access": "Comedy Store Too。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/CE27-SARA-PASCOE-HERO-16_9.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/sara-pascoe-jazz-work-in-progress/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/sara-pascoe-jazz-work-in-progress/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-07",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-01-08",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Comedy Store Too · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-cost-of-living-comedy-25-incl-drink-2027",
+    "title": "Weekend Warm Up: Thursday Showcase",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "The Comedy Store",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "周四就把周末提前开场，几位喜剧演员各带一段单口亮相。票价含一杯饮品。",
+    "source": "https://www.comedystore.com.au/event/cost-of-living-comedy-25-incl-drink/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173151",
+    "bookingLabel": "官方购票",
+    "access": "The Comedy Store。19:00 开门，19:30 开演。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Copy-of-Enmore-Comedy-Club-Line-Up-Tile-1600-×-900px.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/cost-of-living-comedy-25-incl-drink/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/cost-of-living-comedy-25-incl-drink/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-07",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "The Comedy Store · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-the-friday-showcase-56-2027",
+    "title": "The Friday Showcase",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "The Comedy Store",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "本地演员与来访的喜剧人轮番登场，把不同风格的单口喜剧装进同一个周五晚上。",
+    "source": "https://www.comedystore.com.au/event/the-friday-showcase-56/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173151",
+    "bookingLabel": "官方购票",
+    "access": "The Comedy Store。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Showcase-Friday.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/the-friday-showcase-56/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/the-friday-showcase-56/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-08",
+        "20:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "The Comedy Store · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-sunthar-v-live-in-australia-2027",
+    "title": "Sunthar V Live in Australia",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Sunthar V Live in Australia",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "泰米尔裔加拿大喜剧演员 Sunthar V 重返悉尼，把上次澳洲之行的见闻编成个人故事，聊不同文化之间的误会与默契。",
+    "source": "https://www.comedystore.com.au/event/sunthar-v-live-in-australia/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/174008",
+    "bookingLabel": "官方购票",
+    "access": "The Comedy Store。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/SuntharV_Sydney_Updated_16x9.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/sunthar-v-live-in-australia/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/sunthar-v-live-in-australia/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-09",
+        "16:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "The Comedy Store · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-roast-battle-3-2027",
+    "title": "Roast Battle",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "The Comedy Store",
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "八名喜剧演员两两交锋，用四轮互相调侃的比赛考验彼此的反应速度。",
+    "source": "https://www.comedystore.com.au/event/roast-battle-3/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/174065",
+    "bookingLabel": "官方购票",
+    "access": "Comedy Store Too。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Untitled-Design-11.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/roast-battle-3/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/roast-battle-3/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-27",
+        "21:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Comedy Store Too · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-fady-kassab-2027",
+    "title": "Fady Kassab",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Fady Kassab",
+    "start": "2027-02-26",
+    "end": "2027-02-26",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "悉尼喜剧人法迪·卡萨布曾赢得澳洲 RAW Comedy 大赛。这次他带着巡演专场《Alive on Stage》回到本地舞台。",
+    "source": "https://www.comedystore.com.au/event/fady-kassab/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/174063",
+    "bookingLabel": "官方购票",
+    "access": "The Comedy Store。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Fady-Kassab-1920x1080-1.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/fady-kassab/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/fady-kassab/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-26",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "The Comedy Store · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-anthony-locascio-festival-preview-2027",
+    "title": "Anthony Locascio: Festival Preview",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Anthony Locascio",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "安东尼·洛卡西奥用移民家庭里的故事试演新段子，聊一个人怎样同时应付传统观念和自己的想法。",
+    "source": "https://www.comedystore.com.au/event/anthony-locascio-festival-preview/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/174049",
+    "bookingLabel": "官方购票",
+    "access": "Comedy Store Too。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Joke-Lab-Festival-Previews-headers2.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/anthony-locascio-festival-preview/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/anthony-locascio-festival-preview/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-23",
+        "18:15",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Comedy Store Too · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-killian-sundermann-killian-dollar-baby-2027",
+    "title": "Killian Sundermann: Killian Dollar Baby",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Killian Sundermann",
+    "start": "2027-04-08",
+    "end": "2027-04-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "爱尔兰喜剧演员基利安·桑德曼把《Killian Dollar Baby》带到悉尼。观众熟悉的网络短剧表演，在这里换成近距离的现场演出。",
+    "source": "https://www.comedystore.com.au/event/killian-sundermann-killian-dollar-baby/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173796",
+    "bookingLabel": "官方购票",
+    "access": "Comedy Store Too。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/CE27-KILLIAN-SUNDERMANN-HERO-1600-x-900-px.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/killian-sundermann-killian-dollar-baby/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/killian-sundermann-killian-dollar-baby/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-08",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "18:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Comedy Store Too · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-alice-fraser-2027",
+    "title": "Alice Fraser",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Alice Fraser",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "研究过男子气概和科技的爱丽丝·弗雷泽想帮男人解决难题，手上却还接了另一份差事，得给扫地机器人上课。",
+    "source": "https://www.comedystore.com.au/event/alice-fraser/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172973",
+    "bookingLabel": "官方购票",
+    "access": "Comedy Store Too。18:30 开门，19:00 开演。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/main-image-16-9-update.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/alice-fraser/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/alice-fraser/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-09",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Comedy Store Too · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-ray-badran-festival-preview-2027",
+    "title": "Ray Badran: Festival Preview",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Ray Badran",
+    "start": "2027-01-14",
+    "end": "2027-01-23",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "雷·巴德兰把为喜剧节准备的新段子带进 Joke Lab，借两场试演看看哪些笑话能留下来。",
+    "source": "https://www.comedystore.com.au/event/ray-badran-festival-preview/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173334",
+    "bookingLabel": "官方购票",
+    "access": "Comedy Store Too。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/23.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/ray-badran-festival-preview/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/ray-badran-festival-preview/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-14",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Comedy Store Too · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-teardrops-on-my-dildo-the-endurance-2027",
+    "title": "Teardrops on My Dildo: The Endurance",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Teardrops on My Dildo",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "这场成人喜剧延续《Teardrops on My Dildo》系列，以两小时直白的笑话和故事挑战观众的笑点。",
+    "source": "https://www.comedystore.com.au/event/teardrops-on-my-dildo-the-endurance/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/169044",
+    "bookingLabel": "官方购票",
+    "access": "Comedy Store Too。本场含成人题材。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/09/Plain-169.png",
+    "imageSource": "https://www.comedystore.com.au/event/teardrops-on-my-dildo-the-endurance/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/teardrops-on-my-dildo-the-endurance/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-15",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Comedy Store Too · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-harry-jun-cameron-james-festival-preview-2027",
+    "title": "Harry Jun & Cameron James: Festival Preview",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Harry Jun & Cameron James",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "哈里·俊和卡梅伦·詹姆斯共用一晚的舞台，在喜剧节前各自试演新作。",
+    "source": "https://www.comedystore.com.au/event/harry-jun-cameron-james-festival-preview/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173339",
+    "bookingLabel": "官方购票",
+    "access": "Comedy Store Too。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Joke-Lab-Festival-Previews-headers1.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/harry-jun-cameron-james-festival-preview/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/harry-jun-cameron-james-festival-preview/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-21",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Comedy Store Too · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-the-saturday-showcase-61-2027",
+    "title": "The Saturday Showcase",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "The Comedy Store",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "一月第二个周六，喜剧俱乐部把巡演演员和本地新面孔排在同一场，让观众一晚听到几种不同的喜剧风格。",
+    "source": "https://www.comedystore.com.au/event/the-saturday-showcase-61/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173151",
+    "bookingLabel": "官方购票",
+    "access": "The Comedy Store。18:00 开门，18:30 开演。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/09/Showcase-Sat-Early-Show1.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/the-saturday-showcase-61/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/the-saturday-showcase-61/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-09",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "The Comedy Store · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "comedystore-the-saturday-late-show-49-2027",
+    "title": "The Saturday Late Show",
+    "aliases": [],
+    "venue": "comedystore",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "The Comedy Store",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "一月九日的周六晚场由多位喜剧人接力，把即兴交流和个人段子穿插在一起。",
+    "source": "https://www.comedystore.com.au/event/the-saturday-late-show-49/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173151",
+    "bookingLabel": "官方购票",
+    "access": "The Comedy Store。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/11/Showcase-Sat-Late-Show1.jpg",
+    "imageSource": "https://www.comedystore.com.au/event/the-saturday-late-show-49/",
+    "imageCredit": "官方宣传图 · The Comedy Store",
+    "evidenceUrls": [
+      "https://www.comedystore.com.au/event/the-saturday-late-show-49/",
+      "https://www.comedystore.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-09",
+        "20:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "The Comedy Store · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-robby-hoffman-2027",
+    "title": "Robby Hoffman",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Robby Hoffman",
+    "start": "2027-02-05",
+    "end": "2027-02-05",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "编剧、演员罗比·霍夫曼把自己在镜头前后的观察带到悉尼。在同晚的两场个人单口里，她亲自站到话筒前。",
+    "source": "https://www.factorytheatre.com.au/event/robby-hoffman/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=ROBBYHOF27",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/09/ROBBY_FACTORY_CLEAN_1600X900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/robby-hoffman/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/robby-hoffman/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-05",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-02-05",
+        "21:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-thalia-joan-everythings-fine-2027",
+    "title": "Thalia Joan: Everything’s Fine",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Thalia Joan",
+    "start": "2027-02-18",
+    "end": "2027-02-18",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "车坏了，蓝牙音箱还不停重复正在寻找连接。塔莉娅·琼忽然觉得，这台机器倒是说出了自己的心事。",
+    "source": "https://www.factorytheatre.com.au/event/thalia-joan-everythings-fine/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173144",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Fusebox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Untitled-Design-13.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/thalia-joan-everythings-fine/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/thalia-joan-everythings-fine/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-18",
+        "20:15",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Fusebox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-brandy-tsang-not-done-yet-2027",
+    "title": "Brandy Tsang: Not Done Yet",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Brandy Tsang",
+    "start": "2027-02-18",
+    "end": "2027-02-19",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "布兰迪·曾带着新故事回到舞台，聊自己作为女同性恋在悉尼的日常，以及越来越大胆的生活尝试。",
+    "source": "https://www.factorytheatre.com.au/event/brandy-tsang-not-done-yet/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173158",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Terminal。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Brandy-Tsang-Updated-16-x-9.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/brandy-tsang-not-done-yet/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/brandy-tsang-not-done-yet/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-18",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "20:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Terminal · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-perfectly-queer-chris-matthews-darby-2027",
+    "title": "Perfectly Queer: Chris Matthews-Darby",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Chris Matthews-Darby",
+    "start": "2027-02-19",
+    "end": "2027-02-19",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "克里斯·马修斯-达比拿自己对性身份的不安开玩笑，追问为什么连做自己也会有冒牌者的感觉。",
+    "source": "https://www.factorytheatre.com.au/event/perfectly-queer-chris-matthews-darby/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173159",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Terminal。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/IMG_8762.jpeg",
+    "imageSource": "https://www.factorytheatre.com.au/event/perfectly-queer-chris-matthews-darby/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/perfectly-queer-chris-matthews-darby/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-19",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Terminal · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-kath-ebbs-in-my-defence-2027",
+    "title": "Kath Ebbs: In My Defence",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Kath Ebbs",
+    "start": "2027-02-19",
+    "end": "2027-02-19",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "凯丝·埃布斯循着一次次分手的足迹重看自己的约会史，试着为当初那些混乱的选择辩护。",
+    "source": "https://www.factorytheatre.com.au/event/kath-ebbs-in-my-defence/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173145",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Fusebox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/KATH00421.JPEG",
+    "imageSource": "https://www.factorytheatre.com.au/event/kath-ebbs-in-my-defence/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/kath-ebbs-in-my-defence/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-19",
+        "20:15",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Fusebox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-frankie-rowsthorn-festival-preview-2027",
+    "title": "Frankie Rowsthorn: Festival Preview",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Frankie Rowsthorn",
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "弗兰基·罗斯索恩在 Joke Lab 先试一轮为喜剧节准备的段子，让观众听到作品成形前的版本。",
+    "source": "https://www.factorytheatre.com.au/event/frankie-rowsthorn-festival-preview/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173345",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Terminal。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Joke-Lab-Festival-Previews-headers-3.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/frankie-rowsthorn-festival-preview/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/frankie-rowsthorn-festival-preview/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-25",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Terminal · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-luke-heggie-festival-preview-2027",
+    "title": "Luke Heggie: Festival Preview",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Luke Heggie",
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "卢克·赫吉在正式喜剧节专场之前试讲新段子，现场反应将决定笑话的去留。",
+    "source": "https://www.factorytheatre.com.au/event/luke-heggie-festival-preview/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173346",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Terminal。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/1.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/luke-heggie-festival-preview/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/luke-heggie-festival-preview/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-25",
+        "20:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Terminal · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "thomas-green-brainstorm-3rd-show",
+    "title": "Thomas Green - Brainstorm | 3rd Show",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Thomas Green",
+    "start": "2027-03-13",
+    "end": "2027-03-13",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "60 分钟",
+    "desc": "托马斯·格林在一次自我发现后，开始梳理自己如何一次次被突如其来的念头带离原来的计划。",
+    "source": "https://www.factorytheatre.com.au/event/thomas-green/",
+    "booking": "https://moshtix.com.au/v2/event/thomas-green-brainstorm-3rd-show/200546",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。3 月 13 日 16:30 加场，晚场另售。请查余票及候补。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/06/1a7466e6-3c03-4a8e-9e0a-193bc3f1c259.jpeg",
+    "imageSource": "https://www.factorytheatre.com.au/event/thomas-green/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/thomas-green/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-03-13",
+        "16:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-giuseppe-the-mc-born-here-foreigner-2027",
+    "title": "Giuseppe the MC: Born Here Foreigner",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Giuseppe the MC",
+    "start": "2027-04-17",
+    "end": "2027-04-17",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "意大利裔加拿大喜剧演员朱塞佩讲述在加拿大出生、却在家中沿袭意大利生活方式的成长经历。",
+    "source": "https://www.factorytheatre.com.au/event/giuseppe-the-mc-born-here-foreigner/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/170922",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/10/01_SCF-PCF_Website_1600x900.png",
+    "imageSource": "https://www.factorytheatre.com.au/event/giuseppe-the-mc-born-here-foreigner/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/giuseppe-the-mc-born-here-foreigner/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-17",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-sarah-keyworth-sushi-and-a-pot-of-cream-2027",
+    "title": "Sarah Keyworth: Sushi and a Pot of Cream",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Sarah Keyworth",
+    "start": "2027-04-20",
+    "end": "2027-04-21",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "火车上一位陌生男子随口说了句话，萨拉·基沃思却想起了织毛衣。一趟旅途中的小插曲就此变成一场单口喜剧。",
+    "source": "https://www.factorytheatre.com.au/event/sarah-keyworth-sushi-and-a-pot-of-cream/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173057",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/SK-800x600.png",
+    "imageSource": "https://www.factorytheatre.com.au/event/sarah-keyworth-sushi-and-a-pot-of-cream/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/sarah-keyworth-sushi-and-a-pot-of-cream/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-20",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-21",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-kuah-jenhan-i-shouldnt-have-fallen-in-love-with-a-spy-2027",
+    "title": "Kuah Jenhan: I Shouldn’t Have Fallen in Love with a Spy",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Kuah Jenhan",
+    "start": "2027-04-21",
+    "end": "2027-04-23",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "2014 年，女友告诉 Kuah Jenhan 自己是间谍。他信了，转身就逃。这场单口重访浪漫幻想突然变成逃生故事的那一刻。",
+    "source": "https://www.factorytheatre.com.au/event/kuah-jenhan-i-shouldnt-have-fallen-in-love-with-a-spy/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172567",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Matchbox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/1600x900-1-2.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/kuah-jenhan-i-shouldnt-have-fallen-in-love-with-a-spy/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/kuah-jenhan-i-shouldnt-have-fallen-in-love-with-a-spy/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-21",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "18:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Matchbox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-lara-ricote-inkling-2027",
+    "title": "Lara Ricote: Inkling",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Lara Ricote",
+    "start": "2027-04-21",
+    "end": "2027-04-23",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "在博物馆跟陌生人吵了一架，拉拉·里科特决定认真面对自己的情绪，连一段六年感情的结束也得重新审视。",
+    "source": "https://www.factorytheatre.com.au/event/lara-ricote-inkling/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172885",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Terminal。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/LR-1600x900.png",
+    "imageSource": "https://www.factorytheatre.com.au/event/lara-ricote-inkling/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/lara-ricote-inkling/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-21",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Terminal · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-mark-watson-the-threshold-2027",
+    "title": "Mark Watson: The Threshold",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Mark Watson",
+    "start": "2027-04-21",
+    "end": "2027-04-21",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "讨债人突然找上门来，马克·沃森只得面对那些一直被自己挡在门外的难题。",
+    "source": "https://www.factorytheatre.com.au/event/mark-watson-the-threshold/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/171795",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/11/Mark-Watson-main-image.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/mark-watson-the-threshold/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/mark-watson-the-threshold/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-21",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-micky-overman-dont-threaten-me-with-a-good-time-2027",
+    "title": "Micky Overman: Don’t Threaten Me with a Good Time",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Micky Overman",
+    "start": "2027-04-21",
+    "end": "2027-04-25",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "米基·奥弗曼的日子越过越好，世界的新闻却越来越糟。她想弄明白，在这样的时刻该怎样享受自己的好运。",
+    "source": "https://www.factorytheatre.com.au/event/micky-overman-dont-threaten-me-with-a-good-time/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172091",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Workshop。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/CE27-MICKY-OVERMAN-HERO-1600-x-900-px.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/micky-overman-dont-threaten-me-with-a-good-time/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/micky-overman-dont-threaten-me-with-a-good-time/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-21",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "18:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Workshop · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-li-jin-hao-falling-from-a-moon-2027",
+    "title": "Li Jin Hao: Falling from a Moon",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Li Jin Hao",
+    "start": "2027-04-21",
+    "end": "2027-04-23",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "小时候 Li Jin Hao 偷偷藏鸡块，长大后瞒着妈妈的东西换成了香烟。他借这些小秘密回望轻得像在月球上生活的童年。",
+    "source": "https://www.factorytheatre.com.au/event/li-jin-hao-falling-from-a-moon/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/171894",
+    "bookingLabel": "官方购票",
+    "access": "Factory Floor。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Li-Jin-Hao-1600-x-900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/li-jin-hao-falling-from-a-moon/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/li-jin-hao-falling-from-a-moon/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-21",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "19:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Floor · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-sam-eley-is-basil-crumbwick-soul-sewage-2027",
+    "title": "Sam Eley Is Basil Crumbwick: Soul Sewage",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Sam Eley",
+    "start": "2027-04-21",
+    "end": "2027-04-25",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "萨姆·伊利化身令人坐立不安的坏家伙巴兹尔·克伦布威克，把反派角色放到深夜喜剧的正中央。",
+    "source": "https://www.factorytheatre.com.au/event/sam-eley-is-basil-crumbwick-soul-sewage/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172592",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Matchbox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/1600x900-2.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/sam-eley-is-basil-crumbwick-soul-sewage/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/sam-eley-is-basil-crumbwick-soul-sewage/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-21",
+        "21:30",
+        ""
+      ],
+      [
+        "2027-04-22",
+        "21:30",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "21:30",
+        ""
+      ],
+      [
+        "2027-04-24",
+        "21:30",
+        ""
+      ],
+      [
+        "2027-04-25",
+        "20:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Matchbox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-harland-williams-theyre-shrimp-not-prawns-2027",
+    "title": "Harland Williams: They’re Shrimp, Not Prawns!",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Harland Williams",
+    "start": "2027-04-22",
+    "end": "2027-04-23",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "哈兰·威廉姆斯从澳洲人给虾起的名字聊起，把熟悉的日常用语引向荒唐的联想。",
+    "source": "https://www.factorytheatre.com.au/event/harland-williams-theyre-shrimp-not-prawns/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173184",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Original-Textless-1600x900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/harland-williams-theyre-shrimp-not-prawns/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/harland-williams-theyre-shrimp-not-prawns/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-22",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-23",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-grace-campbell-2027",
+    "title": "Grace Campbell",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Grace Campbell",
+    "start": "2027-04-23",
+    "end": "2027-04-23",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "格蕾丝·坎贝尔在《The Lady Is a Tramp》里谈自己如何应对外界的标签，以及不再费力迎合这些期待之后的生活。",
+    "source": "https://www.factorytheatre.com.au/event/grace-campbell/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173963",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/GraceCampbell27-SCF-1600x900-TEXTFREE.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/grace-campbell/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/grace-campbell/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-23",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-joel-creasey-is-it-me-2027",
+    "title": "Joel Creasey: Is It Me?",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Joel Creasey",
+    "start": "2027-04-24",
+    "end": "2027-04-24",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "二十年前一个周四的晚上，乔尔·克里西第一次在北珀斯的酒吧讲单口。他从那个晚上讲起，回看此后的舞台生涯。",
+    "source": "https://www.factorytheatre.com.au/event/joel-creasey-is-it-me-the-factory-theatre/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172574",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/Untitled-design-7.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/joel-creasey-is-it-me-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/joel-creasey-is-it-me-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-24",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-lawrence-mooney-fools-paradise-2027",
+    "title": "Lawrence Mooney: Fool’s Paradise",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Lawrence Mooney",
+    "start": "2027-04-24",
+    "end": "2027-04-24",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "劳伦斯·穆尼邀请观众戴上他的玫瑰色眼镜，看看只要装作没看见，生活里的难题能被搁置多久。",
+    "source": "https://www.factorytheatre.com.au/event/lawrence-mooney-fools-paradise-the-factory-theatre/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172699",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/LawrenceMooney_1600x900-1.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/lawrence-mooney-fools-paradise-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/lawrence-mooney-fools-paradise-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-24",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-mish-wittrup-sooky-baby-2027",
+    "title": "Mish Wittrup: Sooky Baby",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Mish Wittrup",
+    "start": "2027-04-28",
+    "end": "2027-05-02",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "别人劝米什·威特鲁普别再这么爱哭，她索性把这句话搬上舞台，聊聊被人嫌太敏感的滋味。",
+    "source": "https://www.factorytheatre.com.au/event/mish-wittrup-sooky-baby/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172801",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Matchbox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/SCF-Mish-Wittrup-1600-x-900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/mish-wittrup-sooky-baby/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/mish-wittrup-sooky-baby/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-28",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-29",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Matchbox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-dan-rath-portal-2027",
+    "title": "Dan Rath: Portal",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Dan Rath",
+    "start": "2027-04-29",
+    "end": "2027-04-30",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "丹·拉斯从一次又一次的失败讲到在网上穷追不舍的汽车广告，把注意力被打断的日常编成喜剧。",
+    "source": "https://www.factorytheatre.com.au/event/dan-rath-portal/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172471",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/DanRath_2027_1080x1080.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/dan-rath-portal/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/dan-rath-portal/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-29",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-30",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-tofiga-fepuleai-fresh-since-ages-ago-2027",
+    "title": "Tofiga Fepulea’i: Fresh Since Ages Ago",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Tofiga Fepulea’i",
+    "start": "2027-04-30",
+    "end": "2027-04-30",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "托菲加·费普利艾让塔拉阿姨和山姆叔叔等熟悉的家庭角色重返舞台，串起一组关于家人的喜剧短剧。",
+    "source": "https://www.factorytheatre.com.au/event/tofiga-fepuleai-fresh-since-ages-ago-the-factory-theatre/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/171424",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/10/1600-x-900px1.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/tofiga-fepuleai-fresh-since-ages-ago-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/tofiga-fepuleai-fresh-since-ages-ago-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-30",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-hunter-smith-nan-man-2027",
+    "title": "Hunter Smith: Nan Man",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Hunter Smith",
+    "start": "2027-05-01",
+    "end": "2027-05-02",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "有些孩子更黏爸爸或妈妈，亨特·史密斯却从小就爱跟着奶奶。他的单口专场从这段祖孙关系讲起。",
+    "source": "https://www.factorytheatre.com.au/event/hunter-smith-nan-man/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172616",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Matchbox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/Website-1600-x-900-1.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/hunter-smith-nan-man/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/hunter-smith-nan-man/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-01",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "17:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Matchbox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-connor-burns-flow-2027",
+    "title": "Connor Burns: Flow",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Connor Burns",
+    "start": "2027-05-01",
+    "end": "2027-05-02",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "苏格兰喜剧人康纳·伯恩斯携全新专场《Flow》来到悉尼，在工厂剧院连演两晚。",
+    "source": "https://www.factorytheatre.com.au/event/connor-burns-flow-the-factory-theatre/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/170120",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/10/Connor-1600x90002.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/connor-burns-flow-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/connor-burns-flow-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-01",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "18:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-sammy-petersen-2027",
+    "title": "Sammy Petersen: Hi Depressed, I’m Dad.",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Sammy Petersen",
+    "start": "2027-05-05",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "萨米·彼得森试着弄清自己是什么样的人，故事里还有一只名叫 Missy Diggins 的狗。",
+    "source": "https://www.factorytheatre.com.au/event/sammy-petersen/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/171964",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Matchbox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/image3.jpeg",
+    "imageSource": "https://www.factorytheatre.com.au/event/sammy-petersen/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/sammy-petersen/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-05",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-05-06",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "17:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Matchbox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-daniel-connell-born-to-pull-legs-factory-floor-2027",
+    "title": "Daniel Connell: Born to Pull Legs",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Daniel Connell",
+    "start": "2027-05-05",
+    "end": "2027-05-07",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "丹尼尔·康奈尔带着一小时的新段子回到喜剧节，在 Factory Floor 连演三场。",
+    "source": "https://www.factorytheatre.com.au/event/daniel-connell-born-to-pull-legs-factory-floor/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172462",
+    "bookingLabel": "官方购票",
+    "access": "Factory Floor。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/DanielConnell_1600x900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/daniel-connell-born-to-pull-legs-factory-floor/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/daniel-connell-born-to-pull-legs-factory-floor/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-05",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-05-06",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "19:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Floor · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-luke-mcgregor-goooood-2027",
+    "title": "Luke McGregor: Goooood",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Luke McGregor",
+    "start": "2027-05-07",
+    "end": "2027-05-07",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "卢克·麦格雷戈嘴上说自己过得挺好，心里却装着一连串担忧，从世界局势一直想到亿万富豪们究竟替谁打算。",
+    "source": "https://www.factorytheatre.com.au/event/luke-mcgregor-goooood-the-factory-theatre/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/171332",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/11/LUK27_SCF_1600x9002.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/luke-mcgregor-goooood-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/luke-mcgregor-goooood-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-07",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-a-foreign-affair-jake-howie-2027",
+    "title": "Jake Howie: A Foreign Affair",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Jake Howie",
+    "start": "2027-05-08",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "杰克·豪伊回忆自己少年时迷上异国爱情喜剧的日子，聊电影里的旅行艳遇如何塑造他对爱情的期待。",
+    "source": "https://www.factorytheatre.com.au/event/a-foreign-affair-jake-howie/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172571",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Fusebox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/Untitled-design-5.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/a-foreign-affair-jake-howie/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/a-foreign-affair-jake-howie/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-08",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "17:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Fusebox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-rohanarneil-2027",
+    "title": "Rohan Arneil",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Rohan Arneil",
+    "start": "2027-05-08",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "罗汉·阿内尔把最近积攒的一肚子想法带上台，连叫外卖和快餐店不断变化的菜单都成了新段子。",
+    "source": "https://www.factorytheatre.com.au/event/rohanarneil/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173059",
+    "bookingLabel": "官方购票",
+    "access": "Factory Floor。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/1600x900-4.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/rohanarneil/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/rohanarneil/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-08",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "18:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Floor · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-jim-norton-stupid-smile-2027-australian-tour-2027",
+    "title": "Jim Norton: Stupid Smile",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Jim Norton",
+    "start": "2027-05-08",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "美国单口演员兼电台主持人吉姆·诺顿带着《Stupid Smile》来到悉尼，进行澳洲巡演的两场现场表演。",
+    "source": "https://www.factorytheatre.com.au/event/jim-norton-stupid-smile-2027-australian-tour/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172205",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/JimNorton_stupidsmile_1600x900-1.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/jim-norton-stupid-smile-2027-australian-tour/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/jim-norton-stupid-smile-2027-australian-tour/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-08",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "19:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-john-cruckshank-puzzles-2027",
+    "title": "John Cruckshank: Puzzles",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "John Cruckshank",
+    "start": "2027-05-08",
+    "end": "2027-05-09",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "约翰·克鲁克香克为自己的演艺履历列了一长串令人起疑的电视节目，带着这份幽默感在 Terminal 演出《Puzzles》。",
+    "source": "https://www.factorytheatre.com.au/event/john-cruckshank-puzzles-the-factory-theatre/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172572",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Terminal。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/SCF-John-Cruckshank-1600-x-9003.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/john-cruckshank-puzzles-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/john-cruckshank-puzzles-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-08",
+        "21:30",
+        ""
+      ],
+      [
+        "2027-05-09",
+        "20:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Terminal · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-takashi-wakasugi-japan-brain-2027",
+    "title": "Takashi Wakasugi: Japan Brain",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Takashi Wakasugi",
+    "start": "2027-05-12",
+    "end": "2027-05-14",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "Takashi Wakasugi 用英语讲日本生活经验，利用两种语言之间的距离制造笑料。",
+    "source": "https://www.factorytheatre.com.au/event/takashi-wakasugi-japan-brain-the-factory-theatre/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/173509",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Fusebox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Untitled-Design-19.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/takashi-wakasugi-japan-brain-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/takashi-wakasugi-japan-brain-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-12",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-05-13",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "18:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Fusebox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-frankie-rowsthorn-frank-you-frank-you-very-much-2027",
+    "title": "Frankie Rowsthorn: Frank You, Frank You Very Much",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Frankie Rowsthorn",
+    "start": "2027-05-12",
+    "end": "2027-05-16",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "弗兰基·罗斯索恩在五月带来完整的喜剧节专场，把自己的名字和一句道谢玩成双关。",
+    "source": "https://www.factorytheatre.com.au/event/frankie-rowsthorn-frank-you-frank-you-very-much/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/173053",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Workshop。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Frankie-Rowsthorn-1600-x-900.png",
+    "imageSource": "https://www.factorytheatre.com.au/event/frankie-rowsthorn-frank-you-frank-you-very-much/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/frankie-rowsthorn-frank-you-frank-you-very-much/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-12",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-13",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "18:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Workshop · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-nina-oyama-spf-2027",
+    "title": "Nina Oyama: SPF",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Nina Oyama",
+    "start": "2027-05-12",
+    "end": "2027-05-14",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "妮娜·大山用一小时的成人笑话和故事，给 SPF 这三个字母想出一串越来越离谱的解释。",
+    "source": "https://www.factorytheatre.com.au/event/nina-oyama-spf/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173032",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Fusebox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/ESPF_SYCF_1600x900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/nina-oyama-spf/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/nina-oyama-spf/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "20:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Fusebox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-kiyanoshsahebi-recognise-this-2027",
+    "title": "Kiyanosh Sahebi: Recognise This?",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Kiyanosh Sahebi",
+    "start": "2027-05-12",
+    "end": "2027-05-14",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "参加过 RAW Comedy 全国决赛的基亚诺什·萨赫比把短场经验带进自己的首个一小时单口专场。",
+    "source": "https://www.factorytheatre.com.au/event/kiyanoshsahebi-recognise-this/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173551",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Terminal。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/SCF-1600-x-900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/kiyanoshsahebi-recognise-this/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/kiyanoshsahebi-recognise-this/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-12",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-05-13",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "20:15",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Terminal · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-ivan-aristeguieta-bobs-not-my-uncle-2027",
+    "title": "Ivan Aristeguieta: Bob’s Not My Uncle",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Ivan Aristeguieta",
+    "start": "2027-05-13",
+    "end": "2027-05-13",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "澳洲人总说鲍勃是你叔叔，伊万却很清楚自家叔叔叫何塞。他把这些令人摸不着头脑的澳洲俗语逐句拆开来讲。",
+    "source": "https://www.factorytheatre.com.au/event/ivan-aristeguieta-bobs-not-my-uncle-the-factory-theatre/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172757",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/BOBS_SYCF-PCF_WEBSITE_1600x9001.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/ivan-aristeguieta-bobs-not-my-uncle-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/ivan-aristeguieta-bobs-not-my-uncle-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-13",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-luke-heggie-relic-2027",
+    "title": "Luke Heggie: Relic",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Luke Heggie",
+    "start": "2027-05-14",
+    "end": "2027-05-14",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "卢克·赫吉带来一小时新作，先从自己对观众的简单分类讲起，看看谁会被他的冷面笑话冒犯。",
+    "source": "https://www.factorytheatre.com.au/event/luke-heggie-relic-the-factory-theatre/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/170099",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/10/SCF-1600-x-900-px1.png",
+    "imageSource": "https://www.factorytheatre.com.au/event/luke-heggie-relic-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/luke-heggie-relic-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-14",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-the-fairbairns-rurals-2027",
+    "title": "The Fairbairns: Rurals",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "The Fairbairns",
+    "start": "2027-05-15",
+    "end": "2027-05-16",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "拉克兰和杰克森兄弟从南澳乡间来到城市，在这场双人喜剧里重新打量自己一直挂在嘴边的乡下人身份。",
+    "source": "https://www.factorytheatre.com.au/event/the-fairbairns-rurals-the-factory-theatre/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172857",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/FAI27_SCF_1600x900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/the-fairbairns-rurals-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/the-fairbairns-rurals-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-15",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "18:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-harry-jun-bright-brightness-2027",
+    "title": "Harry Jun: Bright Brightness",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Harry Jun",
+    "start": "2027-05-15",
+    "end": "2027-05-16",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "哈里·俊的韩文名字里，两个音节都有明亮的意思。他从这个巧合讲起，聊名字和身份的关系。",
+    "source": "https://www.factorytheatre.com.au/event/harry-jun-bright-brightness-the-factory-theatre/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/171727",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Fusebox。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/11/HJ-16x91.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/harry-jun-bright-brightness-the-factory-theatre/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/harry-jun-bright-brightness-the-factory-theatre/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-15",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-16",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Fusebox · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-michael-hing-tom-ballard-2027",
+    "title": "Michael Hing & Tom Ballard",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Michael Hing & Tom Ballard",
+    "start": "2027-05-15",
+    "end": "2027-05-15",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "两位曾在 triple j 工作的老朋友重聚舞台，迈克尔·兴和汤姆·巴拉德各带来一组笑话。",
+    "source": "https://www.factorytheatre.com.au/event/michael-hing-tom-ballard/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172873",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/BALHIN27_SCF_1600x900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/michael-hing-tom-ballard/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/michael-hing-tom-ballard/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-15",
+        "20:45",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-neel-kolhatkar-laughocracy-2027",
+    "title": "Neel Kolhatkar: Laughocracy",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Neel Kolhatkar",
+    "start": "2027-06-26",
+    "end": "2027-06-26",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "尼尔·科尔哈特卡尔用口音模仿和人物观察，串起关于阶层、文化差异与亲密关系的笑话。",
+    "source": "https://www.factorytheatre.com.au/event/neel-kolhatkar-laughocracy/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/173281",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。18:30 开门，19:00 开演。",
+    "image": "https://centurywpproduction.s3.ap-southeast-2.amazonaws.com/wp-content/uploads/sites/2/2026/12/07232046/1600-x-900-px-27.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/neel-kolhatkar-laughocracy/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/neel-kolhatkar-laughocracy/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-06-26",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  },
+  {
+    "id": "factory-jason-cheny-2-2027",
+    "title": "Jason Cheny",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Jason Cheny",
+    "start": "2027-08-20",
+    "end": "2027-08-20",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "台裔美国喜剧人 Jason Cheny 在恩莫尔剧院演出后的第二天来到马里克维尔，带来另一场单口喜剧。",
+    "source": "https://www.factorytheatre.com.au/event/jason-cheny-2/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent?ev=170720",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。此场在马里克维尔，另有前一天的恩莫尔剧院场次。请查余票及候补。",
+    "image": "https://centurywpproduction.s3.ap-southeast-2.amazonaws.com/wp-content/uploads/sites/12/2026/10/20212243/1600-x-900-px-11.png",
+    "imageSource": "https://www.factorytheatre.com.au/event/jason-cheny-2/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/jason-cheny-2/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-08-20",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2026-12-31",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
   }
 ]);

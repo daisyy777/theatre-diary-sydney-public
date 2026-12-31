@@ -18834,3 +18834,1098 @@ MELBOURNE_SHOWS.push(...[
     "duration": "135 min"
   }
 ]);
+
+// Melbourne official programme and public performance updates, 31 December 2026.
+MELBOURNE_SHOWS.push(...[
+  {
+    "id": "bette-joan-1812-2027",
+    "title": "Bette & Joan",
+    "venue": "mel-1812",
+    "genre": "话剧",
+    "company": "The 1812 Theatre / Le Blond Productions",
+    "scale": "社区剧团",
+    "start": "2027-04-01",
+    "end": "2027-04-24",
+    "source": "https://www.1812theatre.com.au/2027-season/",
+    "booking": "https://www.1812theatre.com.au/2027-season/bette-and-joan/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://www.1812theatre.com.au/wp-content/uploads/2026/10/02-Bette-Joan-scaled.png",
+    "imageSource": "https://www.1812theatre.com.au/2027-season/",
+    "desc": "On the set of What Ever Happened to Baby Jane? in 1962, Bette Davis and Joan Crawford have to work together. Anton Burge’s play follows the rivalry between the two stars behind the scenes.",
+    "descZh": "1962 年，贝蒂·戴维斯和琼·克劳馥要一起拍摄《兰闺惊变》。安东·伯奇把镜头转向片场幕后，看这两位好莱坞明星如何在合作时暗中较劲。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.1812theatre.com.au/2027-season/",
+      "https://www.1812theatre.com.au/2027-season/bette-and-joan/",
+      "https://1812theatre.sales.ticketsearch.com/sales/salesevent/173138"
+    ],
+    "space": "bakery@1812",
+    "priceText": "A$30"
+  },
+  {
+    "id": "girl-on-the-train-1812-2027",
+    "title": "The Girl on the Train",
+    "venue": "mel-1812",
+    "genre": "话剧",
+    "company": "The 1812 Theatre",
+    "scale": "社区剧团",
+    "start": "2027-08-05",
+    "end": "2027-08-28",
+    "source": "https://www.1812theatre.com.au/2027-season/",
+    "booking": "https://www.1812theatre.com.au/2027-season/the-girl-on-the-train/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://www.1812theatre.com.au/wp-content/uploads/2026/10/04-The-Girl-on-the-Train.jpg",
+    "imageSource": "https://www.1812theatre.com.au/2027-season/",
+    "desc": "On her daily train ride, Rachel Watson watches a couple whose life seems perfect. When the woman disappears, Rachel becomes both a witness and a suspect.",
+    "descZh": "每天坐火车时，蕾切尔·沃森都会从车窗里望见一对看似幸福的伴侣。一天，那个女人失踪了，蕾切尔既成了目击者，也成了嫌疑人。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.1812theatre.com.au/2027-season/",
+      "https://www.1812theatre.com.au/2027-season/the-girl-on-the-train/",
+      "https://1812theatre.sales.ticketsearch.com/sales/salesevent/170420"
+    ],
+    "space": "The Lowe Auditorium",
+    "priceText": "A$30"
+  },
+  {
+    "id": "apologia-1812-2027",
+    "title": "Apologia",
+    "venue": "mel-1812",
+    "genre": "话剧",
+    "company": "The 1812 Theatre",
+    "scale": "社区剧团",
+    "start": "2027-09-30",
+    "end": "2027-10-23",
+    "source": "https://www.1812theatre.com.au/2027-season/",
+    "booking": "https://www.1812theatre.com.au/2027-season/apologia/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://www.1812theatre.com.au/wp-content/uploads/2026/10/05-Apologia-scaled.png",
+    "imageSource": "https://www.1812theatre.com.au/2027-season/",
+    "desc": "Art historian Kristin Miller has left her sons out of her memoir. At her birthday celebration, Simon tells his side of the family story and asks what his mother’s public achievements cost them.",
+    "descZh": "艺术史学家克里斯汀·米勒写了本回忆录，却对儿子们只字未提。生日聚会上，西蒙讲起自己记得的往事，一家人不得不面对母亲追求理想时他们所付出的代价。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.1812theatre.com.au/2027-season/",
+      "https://www.1812theatre.com.au/2027-season/apologia/",
+      "https://1812theatre.sales.ticketsearch.com/sales/salesevent/170422"
+    ],
+    "space": "bakery@1812",
+    "priceText": "A$30"
+  },
+  {
+    "id": "sherlock-carol-1812-2027",
+    "title": "A Sherlock Carol",
+    "venue": "mel-1812",
+    "genre": "话剧",
+    "company": "The 1812 Theatre",
+    "scale": "社区剧团",
+    "start": "2027-11-11",
+    "end": "2027-12-04",
+    "source": "https://www.1812theatre.com.au/2027-season/",
+    "booking": "https://www.1812theatre.com.au/2027-season/a-sherlock-carol/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://www.1812theatre.com.au/wp-content/uploads/2026/10/06-A-Sherlock-Carol-scaled.png",
+    "imageSource": "https://www.1812theatre.com.au/2027-season/",
+    "desc": "A grown-up Tiny Tim asks Sherlock Holmes to investigate the death of Ebenezer Scrooge. Six actors bring the worlds of Charles Dickens and Arthur Conan Doyle together in a Christmas mystery.",
+    "descZh": "已经长大的小蒂姆请福尔摩斯调查斯克鲁奇的死因。六位演员在这场圣诞疑案里分饰多角，让狄更斯和柯南·道尔笔下的人物相遇。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.1812theatre.com.au/2027-season/",
+      "https://www.1812theatre.com.au/2027-season/a-sherlock-carol/",
+      "https://1812theatre.sales.ticketsearch.com/sales/salesevent/170425"
+    ],
+    "space": "The Lowe Auditorium",
+    "priceText": "A$30"
+  },
+  {
+    "id": "honour-red-stitch-parkdale-2027",
+    "title": "Honour",
+    "venue": "mel-shirley-burke",
+    "genre": "话剧",
+    "company": "Red Stitch Actors’ Theatre",
+    "scale": "独立制作",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "source": "https://www.kingstonarts.com.au/whats-on/honour",
+    "booking": "https://tickets.kingstonarts.com.au/tiny/Honour",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://www.kingstonarts.com.au/files/assets/arts/v/1/images/events/programming/2027/honour/honour.jpg?w=1200",
+    "imageSource": "https://www.kingstonarts.com.au/whats-on/honour",
+    "desc": "When her marriage breaks down, Honor has to rethink the roles that have shaped her life. Caroline Lee and Peter Houghton play Honor and George in Sam Strong’s production of Joanna Murray-Smith’s play.",
+    "descZh": "婚姻破裂后，霍诺尔熟悉的生活和身份也随之瓦解。她该如何重新认识自己？萨姆·斯特朗执导乔安娜·默里-史密斯的剧作，卡罗琳·李与彼得·霍顿分别饰演霍诺尔和乔治。",
+    "sessions": [
+      [
+        "2027-02-05",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-06",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-02-06",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.kingstonarts.com.au/whats-on/honour",
+      "https://www.redstitch.net/honour-on-tour-2027",
+      "https://tickets.kingstonarts.com.au/tiny/Honour"
+    ],
+    "calendarSource": "https://www.kingstonarts.com.au/whats-on/honour",
+    "calendarCheckedAt": "2026-12-31T01:04:10.327314+00:00"
+  },
+  {
+    "id": "meteor-shower-mordialloc-2027",
+    "title": "Meteor Shower",
+    "venue": "mel-shirley-burke",
+    "genre": "喜剧",
+    "company": "Mordialloc Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-03-05",
+    "end": "2027-03-13",
+    "source": "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-meteor-shower",
+    "booking": "https://tickets.kingstonarts.com.au/tiny/MTC2027",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://www.kingstonarts.com.au/files/assets/arts/v/1/images/events/hirer-images/mtc/mtc-2027/2027-mtc-season-1-meteor-shower.jpeg?w=1200",
+    "imageSource": "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-meteor-shower",
+    "desc": "Corky and Norm invite another couple over to watch a meteor shower outside Los Angeles. As the guests begin to flirt, Steve Martin’s comedy takes a strange turn and the hosts wonder whom they have let into their home.",
+    "descZh": "科基和诺姆邀请另一对夫妻来洛杉矶郊外的家中看流星雨。随着席间的调情越来越大胆，主人开始怀疑客人的来历。史蒂夫·马丁笔下的晚宴就这样走向荒诞。",
+    "sessions": [
+      [
+        "2027-03-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-07",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-12",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-meteor-shower",
+      "https://mordialloctheatre.com.au/meteor-shower/",
+      "https://vdl.org.au/vdl-play/meteor-shower/",
+      "https://www.kingstonarts.com.au/whats-on/mtc-season",
+      "https://tickets.kingstonarts.com.au/tiny/MTC2027"
+    ],
+    "calendarSource": "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-meteor-shower",
+    "calendarCheckedAt": "2026-12-31T01:03:45.197755+00:00"
+  },
+  {
+    "id": "never-too-late-mordialloc-2027",
+    "title": "It’s Never Too Late",
+    "venue": "mel-shirley-burke",
+    "genre": "喜剧",
+    "company": "Mordialloc Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-04-30",
+    "end": "2027-05-08",
+    "source": "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-its-never-too-late",
+    "booking": "https://tickets.kingstonarts.com.au/tiny/MTC2027",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://www.kingstonarts.com.au/files/assets/arts/v/1/images/events/hirer-images/mtc/mtc-2027/mtc-2027-season-2-its-never-too-late.jpg?w=1200",
+    "imageSource": "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-its-never-too-late",
+    "desc": "After her husband leaves, Susan’s friends on the village committee have plenty of ideas for her new life. A job, a fitness routine or an old flame? Susan has her own decision to make.",
+    "descZh": "丈夫离开后，村委会的朋友纷纷为苏珊出主意。找份工作、开始健身，还是和旧爱重逢？当重新开始的机会真的摆在面前，苏珊得自己做决定。",
+    "sessions": [
+      [
+        "2027-04-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-02",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-06",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-07",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-its-never-too-late",
+      "https://mordialloctheatre.com.au/its-never-too-late/",
+      "https://vdl.org.au/vdl-play/its-never-too-late-2/",
+      "https://www.kingstonarts.com.au/whats-on/mtc-season",
+      "https://tickets.kingstonarts.com.au/tiny/MTC2027"
+    ],
+    "calendarSource": "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-its-never-too-late",
+    "calendarCheckedAt": "2026-12-31T01:04:21.361920+00:00"
+  },
+  {
+    "id": "two-one-act-comedies-mordialloc-2027",
+    "title": "Two One Act Comedies",
+    "venue": "mel-shirley-burke",
+    "genre": "喜剧",
+    "company": "Mordialloc Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-07-30",
+    "end": "2027-08-07",
+    "source": "https://www.kingstonarts.com.au/whats-on/mtc-season/mtc-two-one-act-comedies",
+    "booking": "https://tickets.kingstonarts.com.au/tiny/MTC2027",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://www.kingstonarts.com.au/files/assets/arts/v/1/images/events/hirer-images/mtc/mtc-2027/mtc-two-one-act-comedies.jpg?w=1200",
+    "imageSource": "https://www.kingstonarts.com.au/whats-on/mtc-season/mtc-two-one-act-comedies",
+    "desc": "In Michael Frayn’s The New Quixote, a key turning in the door jogs Gina’s memory of the night before. In Alistair Faulkner’s Gloria’s Angel, a visitor brings news that upends a happy marriage.",
+    "descZh": "两出独幕喜剧连演。在迈克尔·弗雷恩的《新堂吉诃德》中，门锁转动的声音唤起吉娜对昨夜的记忆。在阿利斯泰尔·福克纳的《格洛丽亚的天使》中，一位访客带来的消息打乱了一对夫妻的幸福生活。",
+    "sessions": [
+      [
+        "2027-07-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-07-31",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-31",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-01",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-08-04",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-05",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-06",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-07",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-08-07",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.kingstonarts.com.au/whats-on/mtc-season/mtc-two-one-act-comedies",
+      "https://mordialloctheatre.com.au/two-one-act-comedies/",
+      "https://www.kingstonarts.com.au/whats-on/mtc-season",
+      "https://tickets.kingstonarts.com.au/tiny/MTC2027"
+    ],
+    "calendarSource": "https://www.kingstonarts.com.au/whats-on/mtc-season/mtc-two-one-act-comedies",
+    "calendarCheckedAt": "2026-12-31T01:04:27.938083+00:00"
+  },
+  {
+    "id": "real-thing-mordialloc-2027",
+    "title": "The Real Thing",
+    "venue": "mel-shirley-burke",
+    "genre": "话剧",
+    "company": "Mordialloc Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-10-01",
+    "end": "2027-10-09",
+    "source": "https://mordialloctheatre.com.au/the-real-thing/",
+    "booking": "https://mordialloctheatre.com.au/book-tickets/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://mordialloctheatre.com.au/wp-content/uploads/2026/12/PHOTO-2026-12-06-09-34-03.jpg",
+    "imageSource": "https://mordialloctheatre.com.au/the-real-thing/",
+    "desc": "Playwright Henry leaves Charlotte for Annie, the wife of his friend Max. In Tom Stoppard’s play within a play, Henry finds that his ideas about fidelity are much harder to live by than to write about.",
+    "descZh": "剧作家亨利离开夏洛特，和好友马克斯的妻子安妮走到一起。汤姆·斯托帕德借戏中戏追问，亨利在纸上写下的爱情与忠诚，到了生活里能否兑现？",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://mordialloctheatre.com.au/the-real-thing/",
+      "https://mordialloctheatre.com.au/2027-season/",
+      "https://mordialloctheatre.com.au/book-tickets/"
+    ]
+  },
+  {
+    "id": "ought-to-be-in-pictures-mordialloc-2027",
+    "title": "I Ought To Be In Pictures",
+    "venue": "mel-shirley-burke",
+    "genre": "喜剧",
+    "company": "Mordialloc Theatre Company",
+    "scale": "社区剧团",
+    "start": "2027-12-03",
+    "end": "2027-12-11",
+    "source": "https://mordialloctheatre.com.au/i-ought-to-be-in-pictures/",
+    "booking": "https://mordialloctheatre.com.au/book-tickets/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://mordialloctheatre.com.au/wp-content/uploads/2026/12/PHOTO-2026-12-06-09-34-04.jpg",
+    "imageSource": "https://mordialloctheatre.com.au/i-ought-to-be-in-pictures/",
+    "desc": "Libby arrives in West Hollywood to see Herb, the screenwriter father she last saw at three. She says she wants a start in the movies, but what she really wants is to get to know him.",
+    "descZh": "莉比来到西好莱坞，敲开编剧父亲赫伯的家门。上次见到他时，她才三岁。嘴上说是来找机会拍电影，她真正想要的是认识这个几乎陌生的父亲。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://mordialloctheatre.com.au/i-ought-to-be-in-pictures/",
+      "https://mordialloctheatre.com.au/2027-season/",
+      "https://mordialloctheatre.com.au/book-tickets/"
+    ]
+  },
+  {
+    "id": "emergence-stag-2027",
+    "title": "Emergence: A Season of Short Plays",
+    "venue": "mel-stag",
+    "genre": "话剧",
+    "company": "Strathmore Theatrical Arts Group",
+    "scale": "社区剧团",
+    "start": "2027-05-27",
+    "end": "2027-06-05",
+    "source": "https://www.stagtheatre.org/",
+    "booking": "https://www.stagtheatre.org/emergence-one-act-plays",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://images.squarespace-cdn.com/content/v1/6ad5bf47313da16b636717e7/60b02276-7afd-4ecd-a096-946f664aa84e/stagtheatre_insta-Emergence_01_21173_HQ.png",
+    "imageSource": "https://www.stagtheatre.org/",
+    "desc": "Strathmore Theatrical Arts Group brings several directors together for a season of one-act plays. The company has yet to announce the individual titles.",
+    "descZh": "斯特拉斯莫尔剧团邀请多位导演，各自执导独幕短剧，组成这一季的短剧专场。具体篇目尚待剧团公布。",
+    "sessions": [
+      [
+        "2027-05-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-28",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-29",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-30",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.stagtheatre.org/",
+      "https://www.stagtheatre.org/emergence-one-act-plays",
+      "https://www.stagtheatre.org/tickets-memberships"
+    ],
+    "bookingNote": "For single tickets, contact the theatre on 0419 505 231.",
+    "bookingNoteZh": "单场票请致电剧院 0419 505 231 咨询。",
+    "calendarSource": "https://www.stagtheatre.org/emergence-one-act-plays",
+    "calendarCheckedAt": "2026-12-31T01:02:03.619381+00:00"
+  },
+  {
+    "id": "pygmalion-stag-2027",
+    "title": "Pygmalion",
+    "venue": "mel-stag",
+    "genre": "喜剧",
+    "company": "Strathmore Theatrical Arts Group",
+    "scale": "社区剧团",
+    "start": "2027-08-19",
+    "end": "2027-08-28",
+    "source": "https://www.stagtheatre.org/",
+    "booking": "https://www.stagtheatre.org/pygmalion",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://images.squarespace-cdn.com/content/v1/6ad5bf47313da16b636717e7/f153170e-af8c-41dd-9b60-ad896b73f6aa/stagtheatre_insta-Pygmalion_01_21173_HQ.png",
+    "imageSource": "https://www.stagtheatre.org/",
+    "desc": "Henry Higgins bets he can pass off Eliza Doolittle as an aristocrat by changing her accent. As the embassy ball approaches, Eliza begins to question who gets to decide her worth.",
+    "descZh": "希金斯打赌，只要改变街头小贩伊莱莎的口音，就能让她在使馆舞会上被当作贵族。舞会将近，伊莱莎开始追问，谁有资格决定她的价值？",
+    "sessions": [
+      [
+        "2027-08-19",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-20",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-21",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-08-22",
+        "14:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "partial",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.stagtheatre.org/",
+      "https://www.stagtheatre.org/pygmalion",
+      "https://www.stagtheatre.org/tickets-memberships"
+    ],
+    "bookingNote": "For single tickets, contact the theatre on 0419 505 231.",
+    "bookingNoteZh": "单场票请致电剧院 0419 505 231 咨询。",
+    "calendarSource": "https://www.stagtheatre.org/pygmalion",
+    "calendarCheckedAt": "2026-12-31T01:02:08.974465+00:00"
+  },
+  {
+    "id": "amateur-rites-stag-2027",
+    "title": "Amateur Rites",
+    "venue": "mel-stag",
+    "genre": "喜剧",
+    "company": "Strathmore Theatrical Arts Group",
+    "scale": "社区剧团",
+    "start": "2027-11-11",
+    "end": "2027-11-20",
+    "source": "https://www.stagtheatre.org/",
+    "booking": "https://www.stagtheatre.org/amateur-rites",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://images.squarespace-cdn.com/content/v1/6ad5bf47313da16b636717e7/cb970c7a-abac-4f7a-aa65-b820349ed091/stagtheatre_insta-AmateurRites_01_21173_HQ.png",
+    "imageSource": "https://www.stagtheatre.org/",
+    "desc": "A village theatre group is rehearsing Jane Austen’s Northanger Abbey. As opening night looms, secret crushes and rival ambitions threaten to stop the production in its tracks.",
+    "descZh": "村里的业余剧团正排练简·奥斯汀的《诺桑觉寺》。首演在即，团员们各怀心事，暗恋和竞争接连浮出水面，戏还没开演就险些散了场。",
+    "sessions": [],
+    "calendarCoverage": "unavailable",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://www.stagtheatre.org/",
+      "https://www.stagtheatre.org/amateur-rites",
+      "https://www.stagtheatre.org/tickets-memberships"
+    ],
+    "bookingNote": "For single tickets, contact the theatre on 0419 505 231.",
+    "bookingNoteZh": "单场票请致电剧院 0419 505 231 咨询。"
+  },
+  {
+    "id": "katering-show-micf-2027",
+    "title": "The Katering Show: The 12¼-Year Anniversary Special",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Kate McCartney & Kate McLennan",
+    "scale": "独立制作",
+    "start": "2027-03-27",
+    "end": "2027-04-17",
+    "source": "https://marrinergroup.com.au/shows/kate-mccartney-kate-mclennan",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/kate-mccartney-kate-mclennan/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/TKS_27_MAR_2426x1365_565cc49cdc.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/kate-mccartney-kate-mclennan",
+    "desc": "Kate McCartney and Kate McLennan bring their cooking-show parody to the stage. Without the quick cuts of their online series, the two Kates have to make their anniversary special work in real time.",
+    "descZh": "凯特·麦卡特尼和凯特·麦克伦南把恶搞烹饪节目的网剧搬上舞台。这次没有剪辑救场，两位凯特得当着观众的面完成这场周年特别节目。",
+    "sessions": [
+      [
+        "2027-03-27",
+        "16:30",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "16:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "15:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "15:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/kate-mccartney-kate-mclennan",
+      "https://www.comedyfestival.com.au/browse-shows/kate-mccartney-kate-mclennan/",
+      "https://marrinergroup.com.au/whats-on"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/kate-mccartney-kate-mclennan/",
+    "calendarCheckedAt": "2026-12-31T01:04:44.026933+00:00"
+  },
+  {
+    "id": "alexei-vhs-micf-2027",
+    "title": "Alexei Toliopoulos — VHS",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Alexei Toliopoulos",
+    "scale": "独立制作",
+    "start": "2027-04-10",
+    "end": "2027-04-10",
+    "source": "https://marrinergroup.com.au/shows/alexei-toliopoulos",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/alexei-toliopoulos-vhs/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/ALT_27_MAR_2426x1365_c4ce65a1d5.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/alexei-toliopoulos",
+    "desc": "Alexei Toliopoulos revisits the genre films that turned him into a movie obsessive. His stand-up show looks at the tricks filmmakers use to make an audience feel exactly what they want.",
+    "descZh": "阿列克谢·托利奥普洛斯在单口喜剧里重温让自己着迷的类型片，拆解电影人怎样用镜头和叙事牵动观众的情绪。",
+    "sessions": [
+      [
+        "2027-04-10",
+        "20:50",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/alexei-toliopoulos",
+      "https://www.comedyfestival.com.au/browse-shows/alexei-toliopoulos-vhs/",
+      "https://marrinergroup.com.au/whats-on"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/alexei-toliopoulos-vhs/",
+    "calendarCheckedAt": "2026-12-31T01:04:57.033984+00:00"
+  },
+  {
+    "id": "stand-up-for-refugees-micf-2027",
+    "title": "Stand Up for Refugees: A Benefit for the ASRC",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Tom Ballard & Wil Anderson",
+    "scale": "独立制作",
+    "start": "2027-04-11",
+    "end": "2027-04-11",
+    "source": "https://marrinergroup.com.au/shows/stand_up_for_refugees",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/stand-up-for-refugees-a-benefit-for-the-asrc/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/ASRC_27_MAR_EPB_2_3840x2160_559d33ba2e.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/stand_up_for_refugees",
+    "desc": "Tom Ballard and Wil Anderson host a benefit for the Asylum Seeker Resource Centre. A rotating line-up of comedians donates its time to support the centre’s work.",
+    "descZh": "汤姆·巴拉德和威尔·安德森主持这场喜剧义演，多位喜剧演员轮番登台，为寻求庇护者资源中心筹款。",
+    "sessions": [
+      [
+        "2027-04-11",
+        "14:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/stand_up_for_refugees",
+      "https://www.comedyfestival.com.au/browse-shows/stand-up-for-refugees-a-benefit-for-the-asrc/",
+      "https://marrinergroup.com.au/whats-on"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/stand-up-for-refugees-a-benefit-for-the-asrc/",
+    "calendarCheckedAt": "2026-12-31T01:05:03.405721+00:00"
+  },
+  {
+    "id": "david-cross-micf-2027",
+    "title": "David Cross — Fake Joy",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Century",
+    "scale": "独立制作",
+    "start": "2027-04-15",
+    "end": "2027-04-16",
+    "source": "https://marrinergroup.com.au/shows/david-cross",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/david-cross-fake-joy/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/Hi_Res_JPEG_4852x2730_526c05fb5a.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/david-cross",
+    "desc": "David Cross brings his Fake Joy stand-up tour to Melbourne. Two dollars from each ticket go to the Victorian Aboriginal Legal Service.",
+    "descZh": "大卫·克罗斯带着单口喜剧《Fake Joy》巡演来到墨尔本。每售出一张票，就有两澳元捐给维多利亚州原住民法律服务机构。",
+    "sessions": [
+      [
+        "2027-04-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/david-cross",
+      "https://www.comedyfestival.com.au/browse-shows/david-cross-fake-joy/",
+      "https://marrinergroup.com.au/whats-on"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/david-cross-fake-joy/",
+    "calendarCheckedAt": "2026-12-31T01:04:50.514943+00:00"
+  },
+  {
+    "id": "rhys-darby-micf-2027",
+    "title": "Rhys Darby — A Fool’s Journey",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Bohm Presents",
+    "scale": "独立制作",
+    "start": "2027-04-15",
+    "end": "2027-04-15",
+    "source": "https://marrinergroup.com.au/shows/rhys-darby",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/rhys-darby-a-fool-s-journey/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/Rhys_Darby27_Melbourne_Comedy_Theatre_2426x1365_85d4482ae4.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/rhys-darby",
+    "desc": "Rhys Darby hunts for lost memories in a medieval world inside his head. Characters, sound effects and improvised songs accompany him on the search.",
+    "descZh": "里斯·达比走进脑海里一座中世纪的记忆宫殿，寻找遗失的往事。他一路变换角色，用口技和即兴歌曲讲述这段冒险。",
+    "sessions": [
+      [
+        "2027-04-15",
+        "20:50",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/rhys-darby",
+      "https://www.comedyfestival.com.au/browse-shows/rhys-darby-a-fool-s-journey/",
+      "https://marrinergroup.com.au/whats-on"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/rhys-darby-a-fool-s-journey/",
+    "calendarCheckedAt": "2026-12-31T01:05:10.835151+00:00"
+  },
+  {
+    "id": "adam-hills-micf-2027",
+    "title": "The Best Bits of Adam Hills",
+    "venue": "mel-comedy",
+    "genre": "喜剧",
+    "company": "Adam Hills",
+    "scale": "独立制作",
+    "start": "2027-04-17",
+    "end": "2027-04-17",
+    "source": "https://marrinergroup.com.au/shows/the-best-bits-of-adam-hills",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/the-best-bits-of-adam-hills/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://cdn.marrinergroup.com.au/strapi/uploads/HIL_27_MAR_2426x1365_f9808f8590.jpg",
+    "imageSource": "https://marrinergroup.com.au/shows/the-best-bits-of-adam-hills",
+    "desc": "Adam Hills looks back over his stand-up career and brings his favourite jokes, stories and observations together for one night.",
+    "descZh": "亚当·希尔斯回顾自己的单口喜剧生涯，挑出最喜欢的笑话、故事和生活观察，在这一晚重新讲给观众听。",
+    "sessions": [
+      [
+        "2027-04-17",
+        "19:30",
+        "Auslan interpreted",
+        "澳大利亚手语传译场"
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2026-12-31",
+    "evidenceUrls": [
+      "https://marrinergroup.com.au/shows/the-best-bits-of-adam-hills",
+      "https://www.comedyfestival.com.au/browse-shows/the-best-bits-of-adam-hills/",
+      "https://marrinergroup.com.au/whats-on"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/the-best-bits-of-adam-hills/",
+    "calendarCheckedAt": "2026-12-31T01:05:17.368305+00:00"
+  }
+]);
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "luke-mcgregor-micf-2027"), {
+  "sessions": [
+    [
+      "2027-03-25",
+      "18:00",
+      "Preview",
+      "预演"
+    ],
+    [
+      "2027-03-26",
+      "18:00",
+      "Preview",
+      "预演"
+    ],
+    [
+      "2027-03-27",
+      "18:00",
+      "Preview",
+      "预演"
+    ],
+    [
+      "2027-03-28",
+      "16:00",
+      "Preview",
+      "预演"
+    ],
+    [
+      "2027-03-30",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-03-31",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-01",
+      "18:00",
+      "Auslan interpreted",
+      "澳大利亚手语传译场"
+    ],
+    [
+      "2027-04-02",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-03",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-04",
+      "16:00",
+      ""
+    ]
+  ],
+  "calendarCoverage": "published",
+  "calendarSource": "https://www.comedyfestival.com.au/browse-shows/luke-mcgregor-goooood/",
+  "calendarCheckedAt": "2026-12-31T01:04:18.316400+00:00",
+  "evidenceUrls": [
+    "https://marrinergroup.com.au/shows/luke-mcgregor",
+    "https://marrinergroup.com.au/accessible-performances",
+    "https://www.comedyfestival.com.au/browse-shows/luke-mcgregor-goooood/"
+  ],
+  "checkedAt": "2026-12-31"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "tommy-little-micf-2027"), {
+  "sessions": [
+    [
+      "2027-03-25",
+      "19:30",
+      "Preview",
+      "预演"
+    ],
+    [
+      "2027-03-26",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-03-27",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-03-28",
+      "17:30",
+      ""
+    ],
+    [
+      "2027-03-30",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-03-31",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-01",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-02",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-03",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-04",
+      "17:30",
+      ""
+    ],
+    [
+      "2027-04-06",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-07",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-08",
+      "19:30",
+      "Auslan interpreted",
+      "澳大利亚手语传译场"
+    ]
+  ],
+  "calendarCoverage": "published",
+  "calendarSource": "https://www.comedyfestival.com.au/browse-shows/tommy-little-shafted/",
+  "calendarCheckedAt": "2026-12-31T01:04:24.746764+00:00",
+  "evidenceUrls": [
+    "https://marrinergroup.com.au/shows/tommy-little",
+    "https://marrinergroup.com.au/accessible-performances",
+    "https://www.comedyfestival.com.au/browse-shows/tommy-little-shafted/"
+  ],
+  "checkedAt": "2026-12-31"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "anne-edmonds-micf-2027"), {
+  "sessions": [
+    [
+      "2027-04-06",
+      "18:00",
+      "Preview",
+      "预演"
+    ],
+    [
+      "2027-04-07",
+      "18:00",
+      "Preview",
+      "预演"
+    ],
+    [
+      "2027-04-08",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-09",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-10",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-11",
+      "16:30",
+      ""
+    ],
+    [
+      "2027-04-13",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-14",
+      "18:00",
+      "Auslan interpreted",
+      "澳大利亚手语传译场"
+    ],
+    [
+      "2027-04-15",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-16",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-17",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-18",
+      "16:00",
+      ""
+    ]
+  ],
+  "calendarCoverage": "published",
+  "calendarSource": "https://www.comedyfestival.com.au/browse-shows/anne-edmonds-the-end-is-nigh-lol/",
+  "calendarCheckedAt": "2026-12-31T01:04:31.101193+00:00",
+  "evidenceUrls": [
+    "https://marrinergroup.com.au/shows/anne-edmonds",
+    "https://marrinergroup.com.au/accessible-performances",
+    "https://www.comedyfestival.com.au/browse-shows/anne-edmonds-the-end-is-nigh-lol/"
+  ],
+  "checkedAt": "2026-12-31"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "lano-woodley-comedy-2027"), {
+  "sessions": [
+    [
+      "2027-04-09",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-10",
+      "16:30",
+      ""
+    ],
+    [
+      "2027-04-10",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-11",
+      "18:00",
+      ""
+    ],
+    [
+      "2027-04-13",
+      "19:30",
+      ""
+    ],
+    [
+      "2027-04-14",
+      "19:30",
+      ""
+    ]
+  ],
+  "calendarCoverage": "published",
+  "calendarSource": "https://www.comedyfestival.com.au/browse-shows/lano-woodley-in-space/",
+  "calendarCheckedAt": "2026-12-31T01:04:37.680104+00:00",
+  "evidenceUrls": [
+    "https://marrinergroup.com.au/shows/lano-woodley",
+    "https://www.comedyfestival.com.au/browse-shows/lano-woodley-in-space/"
+  ],
+  "checkedAt": "2026-12-31"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "dinoworldlive-round"), {
+  "price": 49.9,
+  "priceText": "A$49.90 full / A$44.90 group of 4+",
+  "priceTextZh": "全票 A$49.90，四人及以上每人 A$44.90",
+  "checkedAt": "2026-12-31"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "figaro-horti-vo"), {
+  "bookingNote": "Victorian Opera’s current programme lists Ballarat and the Playhouse. Please confirm the March dates at Horti Hall with the box office before making plans.",
+  "bookingNoteZh": "维多利亚歌剧院目前的节目表只列出巴拉瑞特和墨尔本艺术中心 Playhouse 的演出。计划前往 Horti Hall 观看三月场次前，请先向票房确认。"
+});

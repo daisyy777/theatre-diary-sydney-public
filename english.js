@@ -7247,3 +7247,1251 @@ Object.assign(SHOW_SYNOPSES, {
     "checkedAt": "2026-12-30"
   }
 });
+
+Object.assign(EN_SHOWS, {
+  "nt-hubris-and-humiliation-2027": {
+    "desc": "After an online romance costs a mother her home, she sends her only son to find a rich husband in Sydney. Lewis Treston turns an Austen-style marriage plot into a queer comedy about class.",
+    "priceText": "A$45 full price, A$25 previews, plus booking fees",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "New Theatre, Newtown. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · New Theatre",
+    "schedule": "New Theatre, Newtown · Only individually dated performances are listed. Check ticketing for the rest of the season."
+  },
+  "nt-underdog-the-other-other-bronte-2027": {
+    "desc": "Charlotte Brontë takes the stage to tell her sister Anne’s story. Sarah Gordon explores the rivalry that grows between gifted sisters when publishers make room for so few women.",
+    "priceText": "A$45 full price, A$25 previews, plus booking fees",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "New Theatre, Newtown. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · New Theatre",
+    "schedule": "New Theatre, Newtown · Only individually dated performances are listed. Check ticketing for the rest of the season."
+  },
+  "nt-mother-courage-and-her-children-2027": {
+    "desc": "Mother Courage pulls a cart across war-torn Europe, trading with rival armies to feed her children. Anthony Skuse adapts Brecht’s play about the cost of making a living from war.",
+    "priceText": "A$45 full price, A$25 previews, plus booking fees",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "New Theatre, Newtown. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · New Theatre",
+    "schedule": "New Theatre, Newtown · Only individually dated performances are listed. Check ticketing for the rest of the season."
+  },
+  "nt-the-literati-2027": {
+    "desc": "Juliet wants to marry Clinton. Her mother and sister prefer an insufferable poet. Justin Fleming reworks Molière’s comedy into a family battle over language, pretension and who gets to choose a husband.",
+    "priceText": "A$45 full price, A$25 previews, plus booking fees",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "New Theatre, Newtown. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · New Theatre",
+    "schedule": "New Theatre, Newtown · Only individually dated performances are listed. Check ticketing for the rest of the season."
+  },
+  "nt-ruben-guthrie-2027": {
+    "desc": "A dangerous stunt after a drinking binge forces a successful young ad man to confront his dependence on alcohol. Brendan Cowell’s dark comedy asks why giving up the bottle unsettles everyone around him.",
+    "priceText": "A$45 full price, A$25 previews, plus booking fees",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "New Theatre, Newtown. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · New Theatre",
+    "schedule": "New Theatre, Newtown · Only individually dated performances are listed. Check ticketing for the rest of the season."
+  },
+  "nt-the-wolves-2027": {
+    "desc": "Over five training sessions, nine teenage footballers warm up for a final that could win them college scholarships. Sarah DeLappe lets their rivalries and friendships surface in overlapping conversations.",
+    "priceText": "A$45 full price, A$25 previews, plus booking fees",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "New Theatre, Newtown. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · New Theatre",
+    "schedule": "New Theatre, Newtown · Only individually dated performances are listed. Check ticketing for the rest of the season."
+  },
+  "nt-under-milkwood-2027": {
+    "desc": "Dead sailors return and lovers meet in the dreams of a small Welsh town. As morning arrives, the voices of Dylan Thomas’s townspeople reveal the secrets they carry through an ordinary day.",
+    "priceText": "A$45 full price, A$25 previews, plus booking fees",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "New Theatre, Newtown. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · New Theatre",
+    "schedule": "New Theatre, Newtown · Only individually dated performances are listed. Check ticketing for the rest of the season."
+  },
+  "nt-boeing-boeing-2027": {
+    "desc": "Bernard uses airline timetables to keep his three flight-attendant fiancées apart. When an old friend visits just as the schedules change, his carefully organised life descends into farce.",
+    "priceText": "A$45 full price, A$25 previews, plus booking fees",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "New Theatre, Newtown. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · New Theatre",
+    "schedule": "New Theatre, Newtown · Only individually dated performances are listed. Check ticketing for the rest of the season."
+  },
+  "nt-crimes-of-the-heart-2027": {
+    "desc": "Three sisters reunite in their Mississippi hometown as a series of crises brings old wounds to the surface. Beth Henley’s dark comedy follows their attempts to face the past and stand by one another.",
+    "priceText": "A$40 full price, A$20 previews, plus booking fees",
+    "duration": "120 minutes, no interval",
+    "bookingLabel": "Official tickets",
+    "access": "New Theatre, Newtown. References to suicide and domestic violence.",
+    "imageCredit": "Official artwork · New Theatre",
+    "schedule": "New Theatre, Newtown · Only individually dated performances are listed. Check ticketing for the rest of the season."
+  },
+  "soh-burnout-paradise-2027": {
+    "desc": "Five performers share four treadmills and race a clock while tackling a growing list of chores. In Pony Cam’s live experiment, even brushing your teeth becomes a test of endurance.",
+    "priceText": "A$55–109.90 plus A$8.95 per transaction",
+    "duration": "70 minutes, no interval",
+    "bookingLabel": "Official tickets",
+    "access": "Sydney Opera House, Studio. Recommended for ages 8+.",
+    "imageCredit": "Official artwork · Sydney Opera House",
+    "schedule": "Sydney Opera House, Studio · Individual times listed by the venue."
+  },
+  "soh-roleplay-2027": {
+    "desc": "Danni reinvents her feminist podcast in pursuit of fame. As the distance between host and persona shrinks, Hannah Reilly’s solo comedy about personal branding takes a turn into psychological suspense.",
+    "priceText": "A$59.90–99.90 plus A$8.95 per transaction",
+    "duration": "70 minutes, no interval",
+    "bookingLabel": "Official tickets",
+    "access": "Sydney Opera House, Studio. Recommended for ages 18+.",
+    "imageCredit": "Official artwork · Sydney Opera House",
+    "schedule": "Sydney Opera House, Studio · Individual times listed by the venue."
+  },
+  "seymour-hamlet-dickinson-2027": {
+    "desc": "Sport for Jove sets Hamlet and Ophelia’s experiences of upheaval alongside the poetry of Emily Dickinson, drawing out feelings the characters struggle to express.",
+    "priceText": "A$50 general public, plus booking fee",
+    "duration": "About 150 minutes including a post-show Q&A",
+    "bookingLabel": "Official tickets",
+    "access": "Seymour Centre, York Theatre. Includes school performances. Check the general public booking link for dates available to the public.",
+    "imageCredit": "Official artwork · Seymour Centre",
+    "schedule": "Seymour Centre, York Theatre · Individual times listed by the venue."
+  },
+  "seymour-prometheus-2027": {
+    "desc": "Damien Ryan retells the story of Prometheus through the rise of artificial intelligence. The gift of fire becomes a question about what people owe the thinking machines they create.",
+    "priceText": "A$50 general public, plus booking fee",
+    "duration": "About 80 minutes including a post-show Q&A",
+    "bookingLabel": "Official tickets",
+    "access": "Seymour Centre, Everest Theatre. Includes school performances. Check the general public booking link for dates available to the public.",
+    "imageCredit": "Official artwork · Seymour Centre",
+    "schedule": "Seymour Centre, Everest Theatre · Individual times listed by the venue."
+  },
+  "enmore-lenamoon-2027": {
+    "desc": "Lena Moon tries to break her habit of overthinking by writing a whole comedy show about it. She is still considering whether it worked.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Enmore Loft. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Enmore Theatre",
+    "schedule": "Enmore Loft · Individual times listed by the venue."
+  },
+  "comedystore-the-saturday-showcase-57-2027": {
+    "desc": "Local comics and visiting acts share the Saturday evening bill, with newcomers appearing alongside familiar faces.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Comedy Store. Doors open at 18:00. The show starts at 18:30.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "The Comedy Store · Individual times listed by the venue."
+  },
+  "comedystore-the-saturday-late-show-62-2027": {
+    "desc": "The late Saturday line-up trades polished routines for a looser exchange between comedians and the night crowd.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Comedy Store. Doors open at 20:30. The show starts at 21:00.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "The Comedy Store · Individual times listed by the venue."
+  },
+  "comedystore-sara-pascoe-jazz-work-in-progress-2027": {
+    "desc": "Sara Pascoe tests early material for Jazz in the smaller Comedy Store Too room, playing with rhythm and the assumptions people make about jazz.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Comedy Store Too. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "Comedy Store Too · Individual times listed by the venue."
+  },
+  "comedystore-cost-of-living-comedy-25-incl-drink-2027": {
+    "desc": "A Thursday bill of short stand-up sets gives the weekend an early start. A drink is included in the ticket.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Comedy Store. Doors open at 19:00. The show starts at 19:30.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "The Comedy Store · Individual times listed by the venue."
+  },
+  "comedystore-the-friday-showcase-56-2027": {
+    "desc": "Australian performers and visiting comics take turns at the microphone in the Comedy Store’s Friday showcase.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Comedy Store. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "The Comedy Store · Individual times listed by the venue."
+  },
+  "comedystore-sunthar-v-live-in-australia-2027": {
+    "desc": "Tamil Canadian comedian Sunthar V returns to Sydney for an encore, drawing on encounters from his last Australian trip for stories about culture and belonging.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Comedy Store. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "The Comedy Store · Individual times listed by the venue."
+  },
+  "comedystore-roast-battle-3-2027": {
+    "desc": "Eight comics face off in four head-to-head bouts, trading personal jokes and trying to land the quickest comeback.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Comedy Store Too. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "Comedy Store Too · Individual times listed by the venue."
+  },
+  "comedystore-fady-kassab-2027": {
+    "desc": "Sydney-based RAW Comedy winner Fady Kassab brings his touring solo set Alive on Stage back to his home city.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Comedy Store. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "The Comedy Store · Individual times listed by the venue."
+  },
+  "comedystore-anthony-locascio-festival-preview-2027": {
+    "desc": "Anthony Locascio tries out festival material about the contradictions of growing up in an immigrant community while questioning its conventions.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Comedy Store Too. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "Comedy Store Too · Individual times listed by the venue."
+  },
+  "comedystore-killian-sundermann-killian-dollar-baby-2027": {
+    "desc": "Irish sketch comedian Killian Sundermann brings Killian Dollar Baby to Sydney after touring Ireland and the UK, moving from filmed sketches to a small live stage.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Comedy Store Too. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "Comedy Store Too · Individual times listed by the venue."
+  },
+  "comedystore-alice-fraser-2027": {
+    "desc": "In Oh Man!, Alice Fraser draws on her studies of masculinity and technology while juggling a second teaching assignment involving a robot vacuum cleaner.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Comedy Store Too. Doors open at 18:30. The show starts at 19:00.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "Comedy Store Too · Individual times listed by the venue."
+  },
+  "comedystore-ray-badran-festival-preview-2027": {
+    "desc": "Ray Badran takes fresh festival material into Joke Lab for two previews, using the audience’s response to shape the set.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Comedy Store Too. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "Comedy Store Too · Individual times listed by the venue."
+  },
+  "comedystore-teardrops-on-my-dildo-the-endurance-2027": {
+    "desc": "This two-hour instalment of Teardrops on My Dildo brings the series’ frank adult humour to a small Sydney stage.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Comedy Store Too. This performance contains adult themes.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "Comedy Store Too · Individual times listed by the venue."
+  },
+  "comedystore-harry-jun-cameron-james-festival-preview-2027": {
+    "desc": "Harry Jun and Cameron James share a Joke Lab bill, trying out new material before their festival appearances.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Comedy Store Too. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "Comedy Store Too · Individual times listed by the venue."
+  },
+  "comedystore-the-saturday-showcase-61-2027": {
+    "desc": "The second Saturday of January brings a mixed bill of visiting performers and local talent to the Comedy Store.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Comedy Store. Doors open at 18:00. The show starts at 18:30.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "The Comedy Store · Individual times listed by the venue."
+  },
+  "comedystore-the-saturday-late-show-49-2027": {
+    "desc": "The Comedy Store’s late show on 9 January brings several comics together for an evening of stand-up and exchanges with the audience.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Comedy Store. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Comedy Store",
+    "schedule": "The Comedy Store · Individual times listed by the venue."
+  },
+  "factory-robby-hoffman-2027": {
+    "desc": "Actor and writer Robby Hoffman steps up to the microphone for two Sydney sets on her Australian and New Zealand stand-up tour.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-thalia-joan-everythings-fine-2027": {
+    "desc": "A broken-down car and a Bluetooth speaker stuck searching for a connection give Thalia Joan an unexpectedly apt description of her own predicament.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Fusebox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Fusebox · Individual times listed by the venue."
+  },
+  "factory-brandy-tsang-not-done-yet-2027": {
+    "desc": "Brandy Tsang has more to get off her chest in a new hour of stories about life as a lesbian in Sydney and her increasingly adventurous pursuits.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Terminal. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Terminal · Individual times listed by the venue."
+  },
+  "factory-perfectly-queer-chris-matthews-darby-2027": {
+    "desc": "Chris Matthews-Darby turns imposter syndrome into a stand-up question about sexuality and the pressure to prove that you belong.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Terminal. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Terminal · Individual times listed by the venue."
+  },
+  "factory-kath-ebbs-in-my-defence-2027": {
+    "desc": "Kath Ebbs revisits the scene of each breakup, retracing a chaotic dating history and making a case for the choices that led there.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Fusebox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Fusebox · Individual times listed by the venue."
+  },
+  "factory-frankie-rowsthorn-festival-preview-2027": {
+    "desc": "Frankie Rowsthorn takes new material into Joke Lab, giving the audience an early listen before the festival season.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Terminal. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Terminal · Individual times listed by the venue."
+  },
+  "factory-luke-heggie-festival-preview-2027": {
+    "desc": "Luke Heggie gives fresh stand-up material a trial run in front of a live audience before his festival appearances.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Terminal. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Terminal · Individual times listed by the venue."
+  },
+  "thomas-green-brainstorm-2nd-show": {
+    "priceNote": "No verified ticket price is available.",
+    "desc": "After a revelation about himself, Thomas Green traces the impulsive decisions and unexpected tangents that have shaped his life.",
+    "priceText": "Check the ticket page",
+    "bookingLabel": "Official tickets",
+    "duration": "60 minutes",
+    "access": "Check ticket availability with the venue.",
+    "schedule": "This ticket covers the 19:00 performance. Other performances are ticketed separately."
+  },
+  "thomas-green-brainstorm": {
+    "priceNote": "No verified ticket price is available.",
+    "desc": "After a revelation about himself, Thomas Green traces the impulsive decisions and unexpected tangents that have shaped his life.",
+    "priceText": "Check the ticket page",
+    "bookingLabel": "Official tickets",
+    "duration": "60 minutes",
+    "access": "Check ticket availability with the venue.",
+    "schedule": "This ticket covers the 19:00 performance. Other performances are ticketed separately."
+  },
+  "thomas-green-brainstorm-3rd-show": {
+    "desc": "After a revelation about himself, Thomas Green traces the impulsive decisions and unexpected tangents that have shaped his life.",
+    "priceText": "Check the official ticket page",
+    "duration": "60 minutes",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Additional 16:30 performance on 13 March. Evening shows have separate tickets. Check availability and waitlist.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-giuseppe-the-mc-born-here-foreigner-2027": {
+    "desc": "Italian Canadian comedian Giuseppe the MC looks back on growing up in Canada in a household that kept the traditions of the old country very much alive.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-sarah-keyworth-sushi-and-a-pot-of-cream-2027": {
+    "desc": "A stranger’s remark on a train sends Sarah Keyworth down a surprising train of thought about knitting in this new stand-up show.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-kuah-jenhan-i-shouldnt-have-fallen-in-love-with-a-spy-2027": {
+    "desc": "In 2014 Kuah Jenhan’s girlfriend told him she was a spy. He believed her and ran. The comedian revisits the moment a romance became a story of survival.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Matchbox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Matchbox · Individual times listed by the venue."
+  },
+  "factory-lara-ricote-inkling-2027": {
+    "desc": "A confrontation in a museum prompts Lara Ricote to look closely at her feelings, including the fallout from the end of a six-year relationship.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Terminal. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Terminal · Individual times listed by the venue."
+  },
+  "factory-mark-watson-the-threshold-2027": {
+    "desc": "An unexpected knock from a debt collector gives Mark Watson a reason to reconsider the problems he has managed to keep at arm’s length.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-micky-overman-dont-threaten-me-with-a-good-time-2027": {
+    "desc": "Micky Overman tries to reconcile two opposite trends in her life. Her own fortunes keep improving while the world around her seems to get worse.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Workshop. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Workshop · Individual times listed by the venue."
+  },
+  "factory-li-jin-hao-falling-from-a-moon-2027": {
+    "desc": "Li Jin Hao once hid chicken nuggets from his mother. Now he hides cigarettes. Those small secrets take him back to a childhood that felt as weightless as life on the moon.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Floor. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Floor · Individual times listed by the venue."
+  },
+  "factory-sam-eley-is-basil-crumbwick-soul-sewage-2027": {
+    "desc": "Sam Eley inhabits the thoroughly unpleasant Basil Crumbwick in a late-night character comedy that gives the villain the floor.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Matchbox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Matchbox · Individual times listed by the venue."
+  },
+  "factory-harland-williams-theyre-shrimp-not-prawns-2027": {
+    "desc": "Harland Williams brings his surreal brand of stand-up to Australia, starting with a disagreement about what to call a prawn.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-grace-campbell-2027": {
+    "desc": "In The Lady Is a Tramp, Grace Campbell considers the labels people put on her and what happens when she gives up trying to fit them.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-joel-creasey-is-it-me-2027": {
+    "desc": "Joel Creasey looks back over two decades of stand-up, starting with his first attempt at a microphone in a North Perth pub one Thursday evening.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-lawrence-mooney-fools-paradise-2027": {
+    "desc": "Lawrence Mooney invites the audience into his world of cheerful denial to see how long life’s problems can be kept at bay with a little selective optimism.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-mish-wittrup-sooky-baby-2027": {
+    "desc": "Mish Wittrup takes the familiar advice to stop being such a crybaby and turns it into a stand-up set about being told she feels too much.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Matchbox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Matchbox · Individual times listed by the venue."
+  },
+  "factory-dan-rath-portal-2027": {
+    "desc": "Dan Rath moves from repeated failures to a car advertisement that follows him around the internet in a set about the distractions of everyday life.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-tofiga-fepuleai-fresh-since-ages-ago-2027": {
+    "desc": "Tofiga Fepulea’i brings back Aunty Tala, Uncle Sam and other familiar family characters for a collection of comic sketches.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-hunter-smith-nan-man-2027": {
+    "desc": "Hunter Smith grew up devoted to his grandmother. Their bond gives him the starting point for a solo show about being a lifelong Nan Man.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Matchbox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Matchbox · Individual times listed by the venue."
+  },
+  "factory-connor-burns-flow-2027": {
+    "desc": "Scottish stand-up Connor Burns brings his new solo show Flow to Sydney for a pair of performances at the Factory Theatre.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-sammy-petersen-2027": {
+    "desc": "Sammy Petersen sets out to work out who he is, with a dog called Missy Diggins along for the ride.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Matchbox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Matchbox · Individual times listed by the venue."
+  },
+  "factory-daniel-connell-born-to-pull-legs-factory-floor-2027": {
+    "desc": "Daniel Connell returns to the comedy festival with a new hour of stand-up for three performances in the Factory Floor room.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Floor. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Floor · Individual times listed by the venue."
+  },
+  "factory-luke-mcgregor-goooood-2027": {
+    "desc": "Luke McGregor stretches out a reassuring answer to a familiar greeting while wrestling with world events and the question of whose interests billionaires really serve.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-a-foreign-affair-jake-howie-2027": {
+    "desc": "Jake Howie revisits the international romantic comedies he loved as a gay teenager and the expectations they gave him about finding love abroad.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Fusebox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Fusebox · Individual times listed by the venue."
+  },
+  "factory-rohanarneil-2027": {
+    "desc": "Rohan Arneil tries out his latest observations on everyday life, from ordering dinner on an app to keeping up with changing fast-food menus.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Floor. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Floor · Individual times listed by the venue."
+  },
+  "factory-jim-norton-stupid-smile-2027-australian-tour-2027": {
+    "desc": "American stand-up and radio host Jim Norton brings Stupid Smile to Sydney for two dates on his Australian tour.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-john-cruckshank-puzzles-2027": {
+    "desc": "John Cruckshank introduces Puzzles with an improbable list of television credits before bringing his deadpan stand-up to the Terminal stage.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Terminal. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Terminal · Individual times listed by the venue."
+  },
+  "factory-takashi-wakasugi-japan-brain-2027": {
+    "desc": "Takashi Wakasugi performs in English, exploring the comic distance between the language he speaks on stage and his Japanese frame of reference.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Fusebox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Fusebox · Individual times listed by the venue."
+  },
+  "factory-frankie-rowsthorn-frank-you-frank-you-very-much-2027": {
+    "desc": "Frankie Rowsthorn turns a play on her own name into the starting point for her May festival run, following a separate preview earlier in the year.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Workshop. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Workshop · Individual times listed by the venue."
+  },
+  "factory-nina-oyama-spf-2027": {
+    "desc": "Nina Oyama spends an hour telling irreverent stories and inventing increasingly unlikely meanings for the initials SPF.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Fusebox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Fusebox · Individual times listed by the venue."
+  },
+  "factory-kiyanoshsahebi-recognise-this-2027": {
+    "desc": "Former RAW Comedy national finalist Kiyanosh Sahebi makes the leap from short sets to his first full hour of solo stand-up.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Terminal. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Terminal · Individual times listed by the venue."
+  },
+  "factory-ivan-aristeguieta-bobs-not-my-uncle-2027": {
+    "desc": "Ivan Aristeguieta knows his uncle’s name is José, so why do Australians keep telling him it’s Bob? He takes local expressions apart one by one.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-luke-heggie-relic-2027": {
+    "desc": "Luke Heggie opens a new hour of dry stand-up by dividing the world into people who like his jokes and everyone else.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-the-fairbairns-rurals-2027": {
+    "desc": "Brothers Lachlan and Jaxon Fairbairn revisit their rural South Australian roots and the move to city life in a live double act.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-harry-jun-bright-brightness-2027": {
+    "desc": "Both halves of Harry Jun’s Korean name carry the meaning of brightness. He uses that coincidence to open a conversation about names and identity.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Fusebox. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Fusebox · Individual times listed by the venue."
+  },
+  "factory-michael-hing-tom-ballard-2027": {
+    "desc": "Friends and former triple j presenters Michael Hing and Tom Ballard reunite on stage for a shared night of stand-up.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-neel-kolhatkar-laughocracy-2027": {
+    "desc": "Neel Kolhatkar uses accents and impressions to explore how class and culture shape relationships and everyday encounters.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Doors open at 18:30. The show starts at 19:00.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  },
+  "factory-jason-cheny-2-2027": {
+    "desc": "Taiwanese American comedian Jason Cheny brings his stand-up to Marrickville the night after his separate Enmore Theatre appearance.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Marrickville show. The previous evening is at Enmore Theatre. Check availability and waitlist.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual times listed by the venue."
+  }
+});
+Object.assign(SHOW_SYNOPSES, {
+  "nt-hubris-and-humiliation-2027": {
+    "zh": "一场网恋骗局让母亲失去了房子。她把翻身的希望寄托在独子身上，要他去悉尼找个有钱丈夫。刘易斯·特雷斯顿把奥斯汀式婚恋喜剧搬进当代酷儿社交圈。",
+    "en": "After an online romance costs a mother her home, she sends her only son to find a rich husband in Sydney. Lewis Treston turns an Austen-style marriage plot into a queer comedy about class.",
+    "sourceUrl": "https://newtheatre.org.au/hubris-and-humiliation/",
+    "checkedAt": "2026-12-31"
+  },
+  "nt-underdog-the-other-other-bronte-2027": {
+    "zh": "夏洛蒂·勃朗特想讲讲妹妹安妮的故事。可当出版界只肯为极少数女作家留座时，姐妹之间的扶持和竞争也很难分开。",
+    "en": "Charlotte Brontë takes the stage to tell her sister Anne’s story. Sarah Gordon explores the rivalry that grows between gifted sisters when publishers make room for so few women.",
+    "sourceUrl": "https://newtheatre.org.au/underdog-the-other-other-bronte/",
+    "checkedAt": "2026-12-31"
+  },
+  "nt-mother-courage-and-her-children-2027": {
+    "zh": "欧洲战火正盛，勇气妈妈拖着货车穿越不同阵营，靠战争养活三个孩子。安东尼·斯库斯改编布莱希特的剧作，追问这笔生意的代价。",
+    "en": "Mother Courage pulls a cart across war-torn Europe, trading with rival armies to feed her children. Anthony Skuse adapts Brecht’s play about the cost of making a living from war.",
+    "sourceUrl": "https://newtheatre.org.au/mother-courage-and-her-children/",
+    "checkedAt": "2026-12-31"
+  },
+  "nt-the-literati-2027": {
+    "zh": "朱丽叶想嫁给克林顿，偏爱高谈阔论的母亲和姐姐却相中了一个卖弄学问的诗人。贾斯廷·弗莱明借莫里哀的喜剧，写出全家争夺婚姻决定权的闹剧。",
+    "en": "Juliet wants to marry Clinton. Her mother and sister prefer an insufferable poet. Justin Fleming reworks Molière’s comedy into a family battle over language, pretension and who gets to choose a husband.",
+    "sourceUrl": "https://newtheatre.org.au/the-literati/",
+    "checkedAt": "2026-12-31"
+  },
+  "nt-ruben-guthrie-2027": {
+    "zh": "广告新贵鲁本事业顺利，婚事在即。一次醉酒后的危险举动迫使他正视自己的酒量，也让身边的人不得不重新看待澳洲的酒桌文化。",
+    "en": "A dangerous stunt after a drinking binge forces a successful young ad man to confront his dependence on alcohol. Brendan Cowell’s dark comedy asks why giving up the bottle unsettles everyone around him.",
+    "sourceUrl": "https://newtheatre.org.au/ruben-guthrie/",
+    "checkedAt": "2026-12-31"
+  },
+  "nt-the-wolves-2027": {
+    "zh": "距离足球决赛越来越近，九名少女在五次训练中谈友谊、前途和大学奖学金。队员们一边热身，一边试探自己在球队里的位置。",
+    "en": "Over five training sessions, nine teenage footballers warm up for a final that could win them college scholarships. Sarah DeLappe lets their rivalries and friendships surface in overlapping conversations.",
+    "sourceUrl": "https://newtheatre.org.au/the-wolves/",
+    "checkedAt": "2026-12-31"
+  },
+  "nt-under-milkwood-2027": {
+    "zh": "海员在梦里归来，恋人再次相见。天亮后，威尔士小镇的居民带着各自的秘密醒来。迪伦·托马斯笔下的一天在众人的声音中展开。",
+    "en": "Dead sailors return and lovers meet in the dreams of a small Welsh town. As morning arrives, the voices of Dylan Thomas’s townspeople reveal the secrets they carry through an ordinary day.",
+    "sourceUrl": "https://newtheatre.org.au/under-milkwood/",
+    "checkedAt": "2026-12-31"
+  },
+  "nt-boeing-boeing-2027": {
+    "zh": "伯纳德根据航空时刻表周旋于三位空乘未婚妻之间。老友登门那天，航空公司偏偏调整了航班，他的精密计划就此乱套。",
+    "en": "Bernard uses airline timetables to keep his three flight-attendant fiancées apart. When an old friend visits just as the schedules change, his carefully organised life descends into farce.",
+    "sourceUrl": "https://newtheatre.org.au/boeing-boeing/",
+    "checkedAt": "2026-12-31"
+  },
+  "nt-crimes-of-the-heart-2027": {
+    "zh": "一连串危机让麦格拉思家的三姐妹回到密西西比的小镇。贝丝·亨利在这出黑色喜剧里，让她们翻出旧账，也重新寻找彼此能够依靠的地方。",
+    "en": "Three sisters reunite in their Mississippi hometown as a series of crises brings old wounds to the surface. Beth Henley’s dark comedy follows their attempts to face the past and stand by one another.",
+    "sourceUrl": "https://newtheatre.org.au/crimes-of-the-heart/",
+    "checkedAt": "2026-12-31"
+  },
+  "soh-burnout-paradise-2027": {
+    "zh": "五名演员、四台跑步机和一张越列越长的待办清单。Pony Cam 剧团要一边跑步，一边赶在倒计时结束前完成刷牙之类的日常任务，观众也成了这场实验的见证人。",
+    "en": "Five performers share four treadmills and race a clock while tackling a growing list of chores. In Pony Cam’s live experiment, even brushing your teeth becomes a test of endurance.",
+    "sourceUrl": "https://www.sydneyoperahouse.com/theatre/burnout-paradise",
+    "checkedAt": "2026-12-31"
+  },
+  "soh-roleplay-2027": {
+    "zh": "播客主持人丹妮为了成名重塑自己的公众形象。汉娜·赖利自编自演这部独角戏，让一场关于个人品牌的黑色喜剧逐渐变成心理惊悚故事。",
+    "en": "Danni reinvents her feminist podcast in pursuit of fame. As the distance between host and persona shrinks, Hannah Reilly’s solo comedy about personal branding takes a turn into psychological suspense.",
+    "sourceUrl": "https://www.sydneyoperahouse.com/theatre/roleplay",
+    "checkedAt": "2026-12-31"
+  },
+  "seymour-hamlet-dickinson-2027": {
+    "zh": "莎士比亚笔下的哈姆雷特与奥菲莉娅身处巨变之中。Sport for Jove 剧团将两人的命运与艾米莉·狄金森的诗并置，探讨他们难以说出口的情感。",
+    "en": "Sport for Jove sets Hamlet and Ophelia’s experiences of upheaval alongside the poetry of Emily Dickinson, drawing out feelings the characters struggle to express.",
+    "sourceUrl": "https://www.seymourcentre.com/event/hamlet-dickinson/",
+    "checkedAt": "2026-12-31"
+  },
+  "seymour-prometheus-2027": {
+    "zh": "普罗米修斯盗火的神话来到人工智能时代。在达米安·瑞安的新剧里，人类造出了会思考的机器，也要面对创造者的责任。",
+    "en": "Damien Ryan retells the story of Prometheus through the rise of artificial intelligence. The gift of fire becomes a question about what people owe the thinking machines they create.",
+    "sourceUrl": "https://www.seymourcentre.com/event/prometheus/",
+    "checkedAt": "2026-12-31"
+  },
+  "enmore-lenamoon-2027": {
+    "zh": "莉娜·穆恩决定改掉想太多的习惯，于是写了一整场关于思考的喜剧。这个办法到底有没有用，她还在想。",
+    "en": "Lena Moon tries to break her habit of overthinking by writing a whole comedy show about it. She is still considering whether it worked.",
+    "sourceUrl": "https://www.enmoretheatre.com.au/event/lenamoon/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-the-saturday-showcase-57-2027": {
+    "zh": "来自澳洲和海外的喜剧演员轮流上台，熟面孔和新秀分享同一个周六傍晚的舞台。",
+    "en": "Local comics and visiting acts share the Saturday evening bill, with newcomers appearing alongside familiar faces.",
+    "sourceUrl": "https://www.comedystore.com.au/event/the-saturday-showcase-57/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-the-saturday-late-show-62-2027": {
+    "zh": "周六夜深，喜剧演员换上一套更放得开的段子，台下观众也随时可能接过话头。",
+    "en": "The late Saturday line-up trades polished routines for a looser exchange between comedians and the night crowd.",
+    "sourceUrl": "https://www.comedystore.com.au/event/the-saturday-late-show-62/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-sara-pascoe-jazz-work-in-progress-2027": {
+    "zh": "萨拉·帕斯科在小厅试演《Jazz》的新段子，从爵士乐的节奏聊到人们对这种音乐的想象。这是正式巡演前的试演。",
+    "en": "Sara Pascoe tests early material for Jazz in the smaller Comedy Store Too room, playing with rhythm and the assumptions people make about jazz.",
+    "sourceUrl": "https://www.comedystore.com.au/event/sara-pascoe-jazz-work-in-progress/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-cost-of-living-comedy-25-incl-drink-2027": {
+    "zh": "周四就把周末提前开场，几位喜剧演员各带一段单口亮相。票价含一杯饮品。",
+    "en": "A Thursday bill of short stand-up sets gives the weekend an early start. A drink is included in the ticket.",
+    "sourceUrl": "https://www.comedystore.com.au/event/cost-of-living-comedy-25-incl-drink/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-the-friday-showcase-56-2027": {
+    "zh": "本地演员与来访的喜剧人轮番登场，把不同风格的单口喜剧装进同一个周五晚上。",
+    "en": "Australian performers and visiting comics take turns at the microphone in the Comedy Store’s Friday showcase.",
+    "sourceUrl": "https://www.comedystore.com.au/event/the-friday-showcase-56/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-sunthar-v-live-in-australia-2027": {
+    "zh": "泰米尔裔加拿大喜剧演员 Sunthar V 重返悉尼，把上次澳洲之行的见闻编成个人故事，聊不同文化之间的误会与默契。",
+    "en": "Tamil Canadian comedian Sunthar V returns to Sydney for an encore, drawing on encounters from his last Australian trip for stories about culture and belonging.",
+    "sourceUrl": "https://www.comedystore.com.au/event/sunthar-v-live-in-australia/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-roast-battle-3-2027": {
+    "zh": "八名喜剧演员两两交锋，用四轮互相调侃的比赛考验彼此的反应速度。",
+    "en": "Eight comics face off in four head-to-head bouts, trading personal jokes and trying to land the quickest comeback.",
+    "sourceUrl": "https://www.comedystore.com.au/event/roast-battle-3/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-fady-kassab-2027": {
+    "zh": "悉尼喜剧人法迪·卡萨布曾赢得澳洲 RAW Comedy 大赛。这次他带着巡演专场《Alive on Stage》回到本地舞台。",
+    "en": "Sydney-based RAW Comedy winner Fady Kassab brings his touring solo set Alive on Stage back to his home city.",
+    "sourceUrl": "https://www.comedystore.com.au/event/fady-kassab/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-anthony-locascio-festival-preview-2027": {
+    "zh": "安东尼·洛卡西奥用移民家庭里的故事试演新段子，聊一个人怎样同时应付传统观念和自己的想法。",
+    "en": "Anthony Locascio tries out festival material about the contradictions of growing up in an immigrant community while questioning its conventions.",
+    "sourceUrl": "https://www.comedystore.com.au/event/anthony-locascio-festival-preview/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-killian-sundermann-killian-dollar-baby-2027": {
+    "zh": "爱尔兰喜剧演员基利安·桑德曼把《Killian Dollar Baby》带到悉尼。观众熟悉的网络短剧表演，在这里换成近距离的现场演出。",
+    "en": "Irish sketch comedian Killian Sundermann brings Killian Dollar Baby to Sydney after touring Ireland and the UK, moving from filmed sketches to a small live stage.",
+    "sourceUrl": "https://www.comedystore.com.au/event/killian-sundermann-killian-dollar-baby/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-alice-fraser-2027": {
+    "zh": "研究过男子气概和科技的爱丽丝·弗雷泽想帮男人解决难题，手上却还接了另一份差事，得给扫地机器人上课。",
+    "en": "In Oh Man!, Alice Fraser draws on her studies of masculinity and technology while juggling a second teaching assignment involving a robot vacuum cleaner.",
+    "sourceUrl": "https://www.comedystore.com.au/event/alice-fraser/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-ray-badran-festival-preview-2027": {
+    "zh": "雷·巴德兰把为喜剧节准备的新段子带进 Joke Lab，借两场试演看看哪些笑话能留下来。",
+    "en": "Ray Badran takes fresh festival material into Joke Lab for two previews, using the audience’s response to shape the set.",
+    "sourceUrl": "https://www.comedystore.com.au/event/ray-badran-festival-preview/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-teardrops-on-my-dildo-the-endurance-2027": {
+    "zh": "这场成人喜剧延续《Teardrops on My Dildo》系列，以两小时直白的笑话和故事挑战观众的笑点。",
+    "en": "This two-hour instalment of Teardrops on My Dildo brings the series’ frank adult humour to a small Sydney stage.",
+    "sourceUrl": "https://www.comedystore.com.au/event/teardrops-on-my-dildo-the-endurance/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-harry-jun-cameron-james-festival-preview-2027": {
+    "zh": "哈里·俊和卡梅伦·詹姆斯共用一晚的舞台，在喜剧节前各自试演新作。",
+    "en": "Harry Jun and Cameron James share a Joke Lab bill, trying out new material before their festival appearances.",
+    "sourceUrl": "https://www.comedystore.com.au/event/harry-jun-cameron-james-festival-preview/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-the-saturday-showcase-61-2027": {
+    "zh": "一月第二个周六，喜剧俱乐部把巡演演员和本地新面孔排在同一场，让观众一晚听到几种不同的喜剧风格。",
+    "en": "The second Saturday of January brings a mixed bill of visiting performers and local talent to the Comedy Store.",
+    "sourceUrl": "https://www.comedystore.com.au/event/the-saturday-showcase-61/",
+    "checkedAt": "2026-12-31"
+  },
+  "comedystore-the-saturday-late-show-49-2027": {
+    "zh": "一月九日的周六晚场由多位喜剧人接力，把即兴交流和个人段子穿插在一起。",
+    "en": "The Comedy Store’s late show on 9 January brings several comics together for an evening of stand-up and exchanges with the audience.",
+    "sourceUrl": "https://www.comedystore.com.au/event/the-saturday-late-show-49/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-robby-hoffman-2027": {
+    "zh": "编剧、演员罗比·霍夫曼把自己在镜头前后的观察带到悉尼。在同晚的两场个人单口里，她亲自站到话筒前。",
+    "en": "Actor and writer Robby Hoffman steps up to the microphone for two Sydney sets on her Australian and New Zealand stand-up tour.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/robby-hoffman/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-thalia-joan-everythings-fine-2027": {
+    "zh": "车坏了，蓝牙音箱还不停重复正在寻找连接。塔莉娅·琼忽然觉得，这台机器倒是说出了自己的心事。",
+    "en": "A broken-down car and a Bluetooth speaker stuck searching for a connection give Thalia Joan an unexpectedly apt description of her own predicament.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/thalia-joan-everythings-fine/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-brandy-tsang-not-done-yet-2027": {
+    "zh": "布兰迪·曾带着新故事回到舞台，聊自己作为女同性恋在悉尼的日常，以及越来越大胆的生活尝试。",
+    "en": "Brandy Tsang has more to get off her chest in a new hour of stories about life as a lesbian in Sydney and her increasingly adventurous pursuits.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/brandy-tsang-not-done-yet/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-perfectly-queer-chris-matthews-darby-2027": {
+    "zh": "克里斯·马修斯-达比拿自己对性身份的不安开玩笑，追问为什么连做自己也会有冒牌者的感觉。",
+    "en": "Chris Matthews-Darby turns imposter syndrome into a stand-up question about sexuality and the pressure to prove that you belong.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/perfectly-queer-chris-matthews-darby/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-kath-ebbs-in-my-defence-2027": {
+    "zh": "凯丝·埃布斯循着一次次分手的足迹重看自己的约会史，试着为当初那些混乱的选择辩护。",
+    "en": "Kath Ebbs revisits the scene of each breakup, retracing a chaotic dating history and making a case for the choices that led there.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/kath-ebbs-in-my-defence/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-frankie-rowsthorn-festival-preview-2027": {
+    "zh": "弗兰基·罗斯索恩在 Joke Lab 先试一轮为喜剧节准备的段子，让观众听到作品成形前的版本。",
+    "en": "Frankie Rowsthorn takes new material into Joke Lab, giving the audience an early listen before the festival season.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/frankie-rowsthorn-festival-preview/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-luke-heggie-festival-preview-2027": {
+    "zh": "卢克·赫吉在正式喜剧节专场之前试讲新段子，现场反应将决定笑话的去留。",
+    "en": "Luke Heggie gives fresh stand-up material a trial run in front of a live audience before his festival appearances.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/luke-heggie-festival-preview/",
+    "checkedAt": "2026-12-31"
+  },
+  "thomas-green-brainstorm-2nd-show": {
+    "zh": "托马斯·格林在一次自我发现后，开始梳理自己如何一次次被突如其来的念头带离原来的计划。",
+    "en": "After a revelation about himself, Thomas Green traces the impulsive decisions and unexpected tangents that have shaped his life.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/thomas-green/",
+    "checkedAt": "2026-12-31"
+  },
+  "thomas-green-brainstorm": {
+    "zh": "托马斯·格林在一次自我发现后，开始梳理自己如何一次次被突如其来的念头带离原来的计划。",
+    "en": "After a revelation about himself, Thomas Green traces the impulsive decisions and unexpected tangents that have shaped his life.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/thomas-green/",
+    "checkedAt": "2026-12-31"
+  },
+  "thomas-green-brainstorm-3rd-show": {
+    "zh": "托马斯·格林在一次自我发现后，开始梳理自己如何一次次被突如其来的念头带离原来的计划。",
+    "en": "After a revelation about himself, Thomas Green traces the impulsive decisions and unexpected tangents that have shaped his life.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/thomas-green/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-giuseppe-the-mc-born-here-foreigner-2027": {
+    "zh": "意大利裔加拿大喜剧演员朱塞佩讲述在加拿大出生、却在家中沿袭意大利生活方式的成长经历。",
+    "en": "Italian Canadian comedian Giuseppe the MC looks back on growing up in Canada in a household that kept the traditions of the old country very much alive.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/giuseppe-the-mc-born-here-foreigner/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-sarah-keyworth-sushi-and-a-pot-of-cream-2027": {
+    "zh": "火车上一位陌生男子随口说了句话，萨拉·基沃思却想起了织毛衣。一趟旅途中的小插曲就此变成一场单口喜剧。",
+    "en": "A stranger’s remark on a train sends Sarah Keyworth down a surprising train of thought about knitting in this new stand-up show.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/sarah-keyworth-sushi-and-a-pot-of-cream/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-kuah-jenhan-i-shouldnt-have-fallen-in-love-with-a-spy-2027": {
+    "zh": "2014 年，女友告诉 Kuah Jenhan 自己是间谍。他信了，转身就逃。这场单口重访浪漫幻想突然变成逃生故事的那一刻。",
+    "en": "In 2014 Kuah Jenhan’s girlfriend told him she was a spy. He believed her and ran. The comedian revisits the moment a romance became a story of survival.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/kuah-jenhan-i-shouldnt-have-fallen-in-love-with-a-spy/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-lara-ricote-inkling-2027": {
+    "zh": "在博物馆跟陌生人吵了一架，拉拉·里科特决定认真面对自己的情绪，连一段六年感情的结束也得重新审视。",
+    "en": "A confrontation in a museum prompts Lara Ricote to look closely at her feelings, including the fallout from the end of a six-year relationship.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/lara-ricote-inkling/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-mark-watson-the-threshold-2027": {
+    "zh": "讨债人突然找上门来，马克·沃森只得面对那些一直被自己挡在门外的难题。",
+    "en": "An unexpected knock from a debt collector gives Mark Watson a reason to reconsider the problems he has managed to keep at arm’s length.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/mark-watson-the-threshold/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-micky-overman-dont-threaten-me-with-a-good-time-2027": {
+    "zh": "米基·奥弗曼的日子越过越好，世界的新闻却越来越糟。她想弄明白，在这样的时刻该怎样享受自己的好运。",
+    "en": "Micky Overman tries to reconcile two opposite trends in her life. Her own fortunes keep improving while the world around her seems to get worse.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/micky-overman-dont-threaten-me-with-a-good-time/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-li-jin-hao-falling-from-a-moon-2027": {
+    "zh": "小时候 Li Jin Hao 偷偷藏鸡块，长大后瞒着妈妈的东西换成了香烟。他借这些小秘密回望轻得像在月球上生活的童年。",
+    "en": "Li Jin Hao once hid chicken nuggets from his mother. Now he hides cigarettes. Those small secrets take him back to a childhood that felt as weightless as life on the moon.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/li-jin-hao-falling-from-a-moon/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-sam-eley-is-basil-crumbwick-soul-sewage-2027": {
+    "zh": "萨姆·伊利化身令人坐立不安的坏家伙巴兹尔·克伦布威克，把反派角色放到深夜喜剧的正中央。",
+    "en": "Sam Eley inhabits the thoroughly unpleasant Basil Crumbwick in a late-night character comedy that gives the villain the floor.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/sam-eley-is-basil-crumbwick-soul-sewage/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-harland-williams-theyre-shrimp-not-prawns-2027": {
+    "zh": "哈兰·威廉姆斯从澳洲人给虾起的名字聊起，把熟悉的日常用语引向荒唐的联想。",
+    "en": "Harland Williams brings his surreal brand of stand-up to Australia, starting with a disagreement about what to call a prawn.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/harland-williams-theyre-shrimp-not-prawns/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-grace-campbell-2027": {
+    "zh": "格蕾丝·坎贝尔在《The Lady Is a Tramp》里谈自己如何应对外界的标签，以及不再费力迎合这些期待之后的生活。",
+    "en": "In The Lady Is a Tramp, Grace Campbell considers the labels people put on her and what happens when she gives up trying to fit them.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/grace-campbell/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-joel-creasey-is-it-me-2027": {
+    "zh": "二十年前一个周四的晚上，乔尔·克里西第一次在北珀斯的酒吧讲单口。他从那个晚上讲起，回看此后的舞台生涯。",
+    "en": "Joel Creasey looks back over two decades of stand-up, starting with his first attempt at a microphone in a North Perth pub one Thursday evening.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/joel-creasey-is-it-me-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-lawrence-mooney-fools-paradise-2027": {
+    "zh": "劳伦斯·穆尼邀请观众戴上他的玫瑰色眼镜，看看只要装作没看见，生活里的难题能被搁置多久。",
+    "en": "Lawrence Mooney invites the audience into his world of cheerful denial to see how long life’s problems can be kept at bay with a little selective optimism.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/lawrence-mooney-fools-paradise-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-mish-wittrup-sooky-baby-2027": {
+    "zh": "别人劝米什·威特鲁普别再这么爱哭，她索性把这句话搬上舞台，聊聊被人嫌太敏感的滋味。",
+    "en": "Mish Wittrup takes the familiar advice to stop being such a crybaby and turns it into a stand-up set about being told she feels too much.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/mish-wittrup-sooky-baby/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-dan-rath-portal-2027": {
+    "zh": "丹·拉斯从一次又一次的失败讲到在网上穷追不舍的汽车广告，把注意力被打断的日常编成喜剧。",
+    "en": "Dan Rath moves from repeated failures to a car advertisement that follows him around the internet in a set about the distractions of everyday life.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/dan-rath-portal/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-tofiga-fepuleai-fresh-since-ages-ago-2027": {
+    "zh": "托菲加·费普利艾让塔拉阿姨和山姆叔叔等熟悉的家庭角色重返舞台，串起一组关于家人的喜剧短剧。",
+    "en": "Tofiga Fepulea’i brings back Aunty Tala, Uncle Sam and other familiar family characters for a collection of comic sketches.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/tofiga-fepuleai-fresh-since-ages-ago-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-hunter-smith-nan-man-2027": {
+    "zh": "有些孩子更黏爸爸或妈妈，亨特·史密斯却从小就爱跟着奶奶。他的单口专场从这段祖孙关系讲起。",
+    "en": "Hunter Smith grew up devoted to his grandmother. Their bond gives him the starting point for a solo show about being a lifelong Nan Man.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/hunter-smith-nan-man/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-connor-burns-flow-2027": {
+    "zh": "苏格兰喜剧人康纳·伯恩斯携全新专场《Flow》来到悉尼，在工厂剧院连演两晚。",
+    "en": "Scottish stand-up Connor Burns brings his new solo show Flow to Sydney for a pair of performances at the Factory Theatre.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/connor-burns-flow-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-sammy-petersen-2027": {
+    "zh": "萨米·彼得森试着弄清自己是什么样的人，故事里还有一只名叫 Missy Diggins 的狗。",
+    "en": "Sammy Petersen sets out to work out who he is, with a dog called Missy Diggins along for the ride.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/sammy-petersen/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-daniel-connell-born-to-pull-legs-factory-floor-2027": {
+    "zh": "丹尼尔·康奈尔带着一小时的新段子回到喜剧节，在 Factory Floor 连演三场。",
+    "en": "Daniel Connell returns to the comedy festival with a new hour of stand-up for three performances in the Factory Floor room.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/daniel-connell-born-to-pull-legs-factory-floor/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-luke-mcgregor-goooood-2027": {
+    "zh": "卢克·麦格雷戈嘴上说自己过得挺好，心里却装着一连串担忧，从世界局势一直想到亿万富豪们究竟替谁打算。",
+    "en": "Luke McGregor stretches out a reassuring answer to a familiar greeting while wrestling with world events and the question of whose interests billionaires really serve.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/luke-mcgregor-goooood-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-a-foreign-affair-jake-howie-2027": {
+    "zh": "杰克·豪伊回忆自己少年时迷上异国爱情喜剧的日子，聊电影里的旅行艳遇如何塑造他对爱情的期待。",
+    "en": "Jake Howie revisits the international romantic comedies he loved as a gay teenager and the expectations they gave him about finding love abroad.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/a-foreign-affair-jake-howie/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-rohanarneil-2027": {
+    "zh": "罗汉·阿内尔把最近积攒的一肚子想法带上台，连叫外卖和快餐店不断变化的菜单都成了新段子。",
+    "en": "Rohan Arneil tries out his latest observations on everyday life, from ordering dinner on an app to keeping up with changing fast-food menus.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/rohanarneil/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-jim-norton-stupid-smile-2027-australian-tour-2027": {
+    "zh": "美国单口演员兼电台主持人吉姆·诺顿带着《Stupid Smile》来到悉尼，进行澳洲巡演的两场现场表演。",
+    "en": "American stand-up and radio host Jim Norton brings Stupid Smile to Sydney for two dates on his Australian tour.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/jim-norton-stupid-smile-2027-australian-tour/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-john-cruckshank-puzzles-2027": {
+    "zh": "约翰·克鲁克香克为自己的演艺履历列了一长串令人起疑的电视节目，带着这份幽默感在 Terminal 演出《Puzzles》。",
+    "en": "John Cruckshank introduces Puzzles with an improbable list of television credits before bringing his deadpan stand-up to the Terminal stage.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/john-cruckshank-puzzles-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-takashi-wakasugi-japan-brain-2027": {
+    "zh": "Takashi Wakasugi 用英语讲日本生活经验，利用两种语言之间的距离制造笑料。",
+    "en": "Takashi Wakasugi performs in English, exploring the comic distance between the language he speaks on stage and his Japanese frame of reference.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/takashi-wakasugi-japan-brain-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-frankie-rowsthorn-frank-you-frank-you-very-much-2027": {
+    "zh": "弗兰基·罗斯索恩在五月带来完整的喜剧节专场，把自己的名字和一句道谢玩成双关。",
+    "en": "Frankie Rowsthorn turns a play on her own name into the starting point for her May festival run, following a separate preview earlier in the year.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/frankie-rowsthorn-frank-you-frank-you-very-much/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-nina-oyama-spf-2027": {
+    "zh": "妮娜·大山用一小时的成人笑话和故事，给 SPF 这三个字母想出一串越来越离谱的解释。",
+    "en": "Nina Oyama spends an hour telling irreverent stories and inventing increasingly unlikely meanings for the initials SPF.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/nina-oyama-spf/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-kiyanoshsahebi-recognise-this-2027": {
+    "zh": "参加过 RAW Comedy 全国决赛的基亚诺什·萨赫比把短场经验带进自己的首个一小时单口专场。",
+    "en": "Former RAW Comedy national finalist Kiyanosh Sahebi makes the leap from short sets to his first full hour of solo stand-up.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/kiyanoshsahebi-recognise-this/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-ivan-aristeguieta-bobs-not-my-uncle-2027": {
+    "zh": "澳洲人总说鲍勃是你叔叔，伊万却很清楚自家叔叔叫何塞。他把这些令人摸不着头脑的澳洲俗语逐句拆开来讲。",
+    "en": "Ivan Aristeguieta knows his uncle’s name is José, so why do Australians keep telling him it’s Bob? He takes local expressions apart one by one.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/ivan-aristeguieta-bobs-not-my-uncle-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-luke-heggie-relic-2027": {
+    "zh": "卢克·赫吉带来一小时新作，先从自己对观众的简单分类讲起，看看谁会被他的冷面笑话冒犯。",
+    "en": "Luke Heggie opens a new hour of dry stand-up by dividing the world into people who like his jokes and everyone else.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/luke-heggie-relic-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-the-fairbairns-rurals-2027": {
+    "zh": "拉克兰和杰克森兄弟从南澳乡间来到城市，在这场双人喜剧里重新打量自己一直挂在嘴边的乡下人身份。",
+    "en": "Brothers Lachlan and Jaxon Fairbairn revisit their rural South Australian roots and the move to city life in a live double act.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/the-fairbairns-rurals-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-harry-jun-bright-brightness-2027": {
+    "zh": "哈里·俊的韩文名字里，两个音节都有明亮的意思。他从这个巧合讲起，聊名字和身份的关系。",
+    "en": "Both halves of Harry Jun’s Korean name carry the meaning of brightness. He uses that coincidence to open a conversation about names and identity.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/harry-jun-bright-brightness-the-factory-theatre/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-michael-hing-tom-ballard-2027": {
+    "zh": "两位曾在 triple j 工作的老朋友重聚舞台，迈克尔·兴和汤姆·巴拉德各带来一组笑话。",
+    "en": "Friends and former triple j presenters Michael Hing and Tom Ballard reunite on stage for a shared night of stand-up.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/michael-hing-tom-ballard/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-neel-kolhatkar-laughocracy-2027": {
+    "zh": "尼尔·科尔哈特卡尔用口音模仿和人物观察，串起关于阶层、文化差异与亲密关系的笑话。",
+    "en": "Neel Kolhatkar uses accents and impressions to explore how class and culture shape relationships and everyday encounters.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/neel-kolhatkar-laughocracy/",
+    "checkedAt": "2026-12-31"
+  },
+  "factory-jason-cheny-2-2027": {
+    "zh": "台裔美国喜剧人 Jason Cheny 在恩莫尔剧院演出后的第二天来到马里克维尔，带来另一场单口喜剧。",
+    "en": "Taiwanese American comedian Jason Cheny brings his stand-up to Marrickville the night after his separate Enmore Theatre appearance.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/jason-cheny-2/",
+    "checkedAt": "2026-12-31"
+  }
+});
+
+
+Object.assign(SHOW_SYNOPSES, {
+  "bette-joan-1812-2027": {
+    "en": "On the set of What Ever Happened to Baby Jane? in 1962, Bette Davis and Joan Crawford have to work together. Anton Burge’s play follows the rivalry between the two stars behind the scenes.",
+    "zh": "1962 年，贝蒂·戴维斯和琼·克劳馥要一起拍摄《兰闺惊变》。安东·伯奇把镜头转向片场幕后，看这两位好莱坞明星如何在合作时暗中较劲。",
+    "sourceUrl": "https://www.1812theatre.com.au/2027-season/bette-and-joan/",
+    "checkedAt": "2026-12-31"
+  },
+  "girl-on-the-train-1812-2027": {
+    "en": "On her daily train ride, Rachel Watson watches a couple whose life seems perfect. When the woman disappears, Rachel becomes both a witness and a suspect.",
+    "zh": "每天坐火车时，蕾切尔·沃森都会从车窗里望见一对看似幸福的伴侣。一天，那个女人失踪了，蕾切尔既成了目击者，也成了嫌疑人。",
+    "sourceUrl": "https://www.1812theatre.com.au/2027-season/the-girl-on-the-train/",
+    "checkedAt": "2026-12-31"
+  },
+  "apologia-1812-2027": {
+    "en": "Art historian Kristin Miller has left her sons out of her memoir. At her birthday celebration, Simon tells his side of the family story and asks what his mother’s public achievements cost them.",
+    "zh": "艺术史学家克里斯汀·米勒写了本回忆录，却对儿子们只字未提。生日聚会上，西蒙讲起自己记得的往事，一家人不得不面对母亲追求理想时他们所付出的代价。",
+    "sourceUrl": "https://www.1812theatre.com.au/2027-season/apologia/",
+    "checkedAt": "2026-12-31"
+  },
+  "sherlock-carol-1812-2027": {
+    "en": "A grown-up Tiny Tim asks Sherlock Holmes to investigate the death of Ebenezer Scrooge. Six actors bring the worlds of Charles Dickens and Arthur Conan Doyle together in a Christmas mystery.",
+    "zh": "已经长大的小蒂姆请福尔摩斯调查斯克鲁奇的死因。六位演员在这场圣诞疑案里分饰多角，让狄更斯和柯南·道尔笔下的人物相遇。",
+    "sourceUrl": "https://www.1812theatre.com.au/2027-season/a-sherlock-carol/",
+    "checkedAt": "2026-12-31"
+  },
+  "honour-red-stitch-parkdale-2027": {
+    "en": "When her marriage breaks down, Honor has to rethink the roles that have shaped her life. Caroline Lee and Peter Houghton play Honor and George in Sam Strong’s production of Joanna Murray-Smith’s play.",
+    "zh": "婚姻破裂后，霍诺尔熟悉的生活和身份也随之瓦解。她该如何重新认识自己？萨姆·斯特朗执导乔安娜·默里-史密斯的剧作，卡罗琳·李与彼得·霍顿分别饰演霍诺尔和乔治。",
+    "sourceUrl": "https://www.kingstonarts.com.au/whats-on/honour",
+    "checkedAt": "2026-12-31"
+  },
+  "meteor-shower-mordialloc-2027": {
+    "en": "Corky and Norm invite another couple over to watch a meteor shower outside Los Angeles. As the guests begin to flirt, Steve Martin’s comedy takes a strange turn and the hosts wonder whom they have let into their home.",
+    "zh": "科基和诺姆邀请另一对夫妻来洛杉矶郊外的家中看流星雨。随着席间的调情越来越大胆，主人开始怀疑客人的来历。史蒂夫·马丁笔下的晚宴就这样走向荒诞。",
+    "sourceUrl": "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-meteor-shower",
+    "checkedAt": "2026-12-31"
+  },
+  "never-too-late-mordialloc-2027": {
+    "en": "After her husband leaves, Susan’s friends on the village committee have plenty of ideas for her new life. A job, a fitness routine or an old flame? Susan has her own decision to make.",
+    "zh": "丈夫离开后，村委会的朋友纷纷为苏珊出主意。找份工作、开始健身，还是和旧爱重逢？当重新开始的机会真的摆在面前，苏珊得自己做决定。",
+    "sourceUrl": "https://www.kingstonarts.com.au/whats-on/mtc-season/MTC-its-never-too-late",
+    "checkedAt": "2026-12-31"
+  },
+  "two-one-act-comedies-mordialloc-2027": {
+    "en": "In Michael Frayn’s The New Quixote, a key turning in the door jogs Gina’s memory of the night before. In Alistair Faulkner’s Gloria’s Angel, a visitor brings news that upends a happy marriage.",
+    "zh": "两出独幕喜剧连演。在迈克尔·弗雷恩的《新堂吉诃德》中，门锁转动的声音唤起吉娜对昨夜的记忆。在阿利斯泰尔·福克纳的《格洛丽亚的天使》中，一位访客带来的消息打乱了一对夫妻的幸福生活。",
+    "sourceUrl": "https://www.kingstonarts.com.au/whats-on/mtc-season/mtc-two-one-act-comedies",
+    "checkedAt": "2026-12-31"
+  },
+  "real-thing-mordialloc-2027": {
+    "en": "Playwright Henry leaves Charlotte for Annie, the wife of his friend Max. In Tom Stoppard’s play within a play, Henry finds that his ideas about fidelity are much harder to live by than to write about.",
+    "zh": "剧作家亨利离开夏洛特，和好友马克斯的妻子安妮走到一起。汤姆·斯托帕德借戏中戏追问，亨利在纸上写下的爱情与忠诚，到了生活里能否兑现？",
+    "sourceUrl": "https://mordialloctheatre.com.au/the-real-thing/",
+    "checkedAt": "2026-12-31"
+  },
+  "ought-to-be-in-pictures-mordialloc-2027": {
+    "en": "Libby arrives in West Hollywood to see Herb, the screenwriter father she last saw at three. She says she wants a start in the movies, but what she really wants is to get to know him.",
+    "zh": "莉比来到西好莱坞，敲开编剧父亲赫伯的家门。上次见到他时，她才三岁。嘴上说是来找机会拍电影，她真正想要的是认识这个几乎陌生的父亲。",
+    "sourceUrl": "https://mordialloctheatre.com.au/i-ought-to-be-in-pictures/",
+    "checkedAt": "2026-12-31"
+  },
+  "emergence-stag-2027": {
+    "en": "Strathmore Theatrical Arts Group brings several directors together for a season of one-act plays. The company has yet to announce the individual titles.",
+    "zh": "斯特拉斯莫尔剧团邀请多位导演，各自执导独幕短剧，组成这一季的短剧专场。具体篇目尚待剧团公布。",
+    "sourceUrl": "https://www.stagtheatre.org/emergence-one-act-plays",
+    "checkedAt": "2026-12-31"
+  },
+  "pygmalion-stag-2027": {
+    "en": "Henry Higgins bets he can pass off Eliza Doolittle as an aristocrat by changing her accent. As the embassy ball approaches, Eliza begins to question who gets to decide her worth.",
+    "zh": "希金斯打赌，只要改变街头小贩伊莱莎的口音，就能让她在使馆舞会上被当作贵族。舞会将近，伊莱莎开始追问，谁有资格决定她的价值？",
+    "sourceUrl": "https://www.stagtheatre.org/pygmalion",
+    "checkedAt": "2026-12-31"
+  },
+  "amateur-rites-stag-2027": {
+    "en": "A village theatre group is rehearsing Jane Austen’s Northanger Abbey. As opening night looms, secret crushes and rival ambitions threaten to stop the production in its tracks.",
+    "zh": "村里的业余剧团正排练简·奥斯汀的《诺桑觉寺》。首演在即，团员们各怀心事，暗恋和竞争接连浮出水面，戏还没开演就险些散了场。",
+    "sourceUrl": "https://www.stagtheatre.org/amateur-rites",
+    "checkedAt": "2026-12-31"
+  },
+  "katering-show-micf-2027": {
+    "en": "Kate McCartney and Kate McLennan bring their cooking-show parody to the stage. Without the quick cuts of their online series, the two Kates have to make their anniversary special work in real time.",
+    "zh": "凯特·麦卡特尼和凯特·麦克伦南把恶搞烹饪节目的网剧搬上舞台。这次没有剪辑救场，两位凯特得当着观众的面完成这场周年特别节目。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/kate-mccartney-kate-mclennan",
+    "checkedAt": "2026-12-31"
+  },
+  "alexei-vhs-micf-2027": {
+    "en": "Alexei Toliopoulos revisits the genre films that turned him into a movie obsessive. His stand-up show looks at the tricks filmmakers use to make an audience feel exactly what they want.",
+    "zh": "阿列克谢·托利奥普洛斯在单口喜剧里重温让自己着迷的类型片，拆解电影人怎样用镜头和叙事牵动观众的情绪。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/alexei-toliopoulos",
+    "checkedAt": "2026-12-31"
+  },
+  "stand-up-for-refugees-micf-2027": {
+    "en": "Tom Ballard and Wil Anderson host a benefit for the Asylum Seeker Resource Centre. A rotating line-up of comedians donates its time to support the centre’s work.",
+    "zh": "汤姆·巴拉德和威尔·安德森主持这场喜剧义演，多位喜剧演员轮番登台，为寻求庇护者资源中心筹款。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/stand_up_for_refugees",
+    "checkedAt": "2026-12-31"
+  },
+  "david-cross-micf-2027": {
+    "en": "David Cross brings his Fake Joy stand-up tour to Melbourne. Two dollars from each ticket go to the Victorian Aboriginal Legal Service.",
+    "zh": "大卫·克罗斯带着单口喜剧《Fake Joy》巡演来到墨尔本。每售出一张票，就有两澳元捐给维多利亚州原住民法律服务机构。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/david-cross",
+    "checkedAt": "2026-12-31"
+  },
+  "rhys-darby-micf-2027": {
+    "en": "Rhys Darby hunts for lost memories in a medieval world inside his head. Characters, sound effects and improvised songs accompany him on the search.",
+    "zh": "里斯·达比走进脑海里一座中世纪的记忆宫殿，寻找遗失的往事。他一路变换角色，用口技和即兴歌曲讲述这段冒险。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/rhys-darby",
+    "checkedAt": "2026-12-31"
+  },
+  "adam-hills-micf-2027": {
+    "en": "Adam Hills looks back over his stand-up career and brings his favourite jokes, stories and observations together for one night.",
+    "zh": "亚当·希尔斯回顾自己的单口喜剧生涯，挑出最喜欢的笑话、故事和生活观察，在这一晚重新讲给观众听。",
+    "sourceUrl": "https://marrinergroup.com.au/shows/the-best-bits-of-adam-hills",
+    "checkedAt": "2026-12-31"
+  }
+});
