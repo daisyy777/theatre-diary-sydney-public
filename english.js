@@ -5375,7 +5375,7 @@ Object.assign(EN_SHOWS, {
     "duration": "Approx. 80 minutes, no interval",
     "priceText": "A$49.90–69.90 · adult",
     "priceNote": "Transaction fees apply.",
-    "schedule": "This Wharf 1 listing includes three explicitly dated accessible performances.",
+    "schedule": "The Wharf 1 booking calendar lists five performances, including three access sessions.",
     "access": "Audio described, relaxed and Auslan interpreted performances are listed.",
     "bookingLabel": "Official dates and tickets",
     "dateNote": "Griffin lists both venues together. Wharf 1 runs 8–12 January and PHIVE runs 21–23 January."
@@ -8493,5 +8493,685 @@ Object.assign(SHOW_SYNOPSES, {
     "zh": "亚当·希尔斯回顾自己的单口喜剧生涯，挑出最喜欢的笑话、故事和生活观察，在这一晚重新讲给观众听。",
     "sourceUrl": "https://marrinergroup.com.au/shows/the-best-bits-of-adam-hills",
     "checkedAt": "2026-12-31"
+  }
+});
+
+Object.assign(EN_SHOWS, {
+  "concourse-beetlejuice-2027": {
+    "desc": "Lydia Deetz moves in with two recent ghosts and a demon with a talent for trouble. Willoughby Theatre Company stages the musical as part of its 70th anniversary season.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · Theatre · Individual starts listed by the venue."
+  },
+  "concourse-dinosaur-world-live-2027": {
+    "desc": "Giant dinosaur puppets bring a prehistoric expedition to life in this interactive family show. A 15-minute dinosaur encounter follows the performance.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · Theatre · Individual starts listed by the venue."
+  },
+  "concourse-coppelia-2027": {
+    "desc": "Students of NSW Youth Ballet Company take on the classical ballet Coppelia in a two-act production at Chatswood.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · Theatre · Individual starts listed by the venue."
+  },
+  "concourse-emmanuel-sonubi-2027": {
+    "desc": "After surviving heart failure and reaching the goals he set himself, Emmanuel Sonubi takes stock of what comes next in this stand-up show.",
+    "priceText": "General admission A$49.90",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · The Lounge. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · The Lounge · Individual starts listed by the venue."
+  },
+  "concourse-superwog-2027": {
+    "desc": "The Superwog duo reunites its cast of familiar screen characters on stage for an encore of the Big Daddy Energy comedy tour.",
+    "priceText": "B reserve A$79.90, A reserve A$89.90, VIP A$150",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · Theatre. Strong language and adult themes. Recommended for ages 15+.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · Theatre · Individual starts listed by the venue."
+  },
+  "concourse-japan-brain-2027": {
+    "desc": "Takashi Wakasugi thinks in Japanese and tells jokes in English. The gap between the thought and the punchline becomes the subject of the show.",
+    "priceText": "Full A$37, concession or groups of 6+ A$34",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · The Lounge. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · The Lounge · Individual starts listed by the venue."
+  },
+  "concourse-douglas-lim-2027": {
+    "desc": "Malaysian comedian Douglas Lim marks his 50th birthday and two decades in stand-up with a new set of observations on life close to home.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · Pat Reilly Concert Hall. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · Pat Reilly Concert Hall · Individual starts listed by the venue."
+  },
+  "concourse-daniel-muggleton-2027": {
+    "desc": "After a year of touring Australia, stand-up Daniel Muggleton brings The Price Is White to the intimate Lounge at Chatswood.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · The Lounge. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · The Lounge · Individual starts listed by the venue."
+  },
+  "concourse-sashi-perera-2027": {
+    "desc": "A lawyer becomes a comedian almost by accident. Sashi Perera puts her own career change on trial in front of a live audience.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · Theatre · Individual starts listed by the venue."
+  },
+  "concourse-ivan-aristeguieta-2027": {
+    "desc": "Venezuelan comedian Ivan Aristeguieta wants to know why Australians insist that Bob is his uncle. A tour of the mysterious people in Australian expressions follows.",
+    "priceText": "Full A$42, concession A$40, groups of 6+ A$38",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · Theatre · Individual starts listed by the venue."
+  },
+  "concourse-amandeep-singh-2027": {
+    "desc": "Indian storyteller Amandeep Singh moves between poetry and personal stories in Dhak-Dhak, an evening about love and the value of a single breath.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · The Lounge. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · The Lounge · Individual starts listed by the venue."
+  },
+  "concourse-sonu-venugopal-2027": {
+    "desc": "Sonu Venugopal revisits risky investments and even riskier life decisions in a stand-up set performed in Kannada and English.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · The Lounge. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · The Lounge · Individual starts listed by the venue."
+  },
+  "concourse-joe-wong-2027": {
+    "desc": "Joe Wong draws on his experiences as an immigrant in America for an hour about culture clashes, identity and encounters with immigration enforcement.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "The Concourse · Pat Reilly Concert Hall. Recommended for ages 16+.",
+    "imageCredit": "Official artwork · The Concourse",
+    "schedule": "The Concourse · Pat Reilly Concert Hall · Individual starts listed by the venue."
+  },
+  "factory-will-gibb-trial-2027": {
+    "desc": "Will Gibb still feels like a teenager in his late twenties. At this work-in-progress performance he tries out new material by offering advice on other people’s problems.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre · Terminal. Doors open at 19:00. The act starts at 19:15.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Terminal · Individual starts listed by the venue."
+  },
+  "factory-josh-wolf-2027": {
+    "desc": "Stand-up comic, writer and actor Josh Wolf brings his Touring Hard stand-up show to Marrickville after three decades on stage and screen.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Doors open at 19:00. The act starts at 19:30.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual starts listed by the venue."
+  },
+  "factory-alexei-vhs-2027": {
+    "desc": "Alexei Toliopoulos takes apart the tricks filmmakers use to move an audience in a stand-up show that shifts between movie genres.",
+    "priceText": "Check the official ticket page",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "Factory Theatre. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Factory Theatre",
+    "schedule": "Factory Theatre · Individual starts listed by the venue."
+  },
+  "state-lucy-darling-2027": {
+    "desc": "Carisa Hendrix reprises her cocktail-loving alter ego Lucy Darling for a tenth-anniversary variety show with Tom Cardy, mixing magic, quick wit and questionable advice.",
+    "priceText": "C reserve A$91.48, fees may apply",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "State Theatre, Sydney. Recommended for ages 15+. Meet-and-greet passes do not include a seat.",
+    "imageCredit": "Official artwork · State Theatre",
+    "schedule": "State Theatre, Sydney · Individual starts listed by the venue."
+  },
+  "state-eireborne-2027": {
+    "desc": "Champion Irish dancers trade rhythms with singers and a live band as Eireborne brings Irish dance and rock music together on stage.",
+    "priceText": "Adult B reserve A$89.90, junior tickets available",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "State Theatre, Sydney. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · State Theatre",
+    "schedule": "State Theatre, Sydney · Individual starts listed by the venue."
+  },
+  "state-wankernomics-2027": {
+    "desc": "Two management consultants have an hour to defuse a bomb with nothing but their professional skills. Corporate jargon gets a high-stakes field test.",
+    "priceText": "A reserve A$59, groups of 6+ A$49",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "State Theatre, Sydney. Recommended for ages 15+.",
+    "imageCredit": "Official artwork · State Theatre",
+    "schedule": "State Theatre, Sydney · Individual starts listed by the venue."
+  },
+  "state-arj-barker-2027": {
+    "desc": "Arj Barker brings an hour of new stand-up to Sydney, tackling the supposedly urgent matters competing for attention in his head.",
+    "priceText": "Adult purple tier A$69",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "State Theatre, Sydney. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · State Theatre",
+    "schedule": "State Theatre, Sydney · Individual starts listed by the venue."
+  },
+  "state-swan-lake-2027": {
+    "desc": "Victorian State Ballet moves from a moonlit lake to a royal ballroom as a deception puts a prince’s vow to the test, set to Tchaikovsky’s score.",
+    "priceText": "Adults from A$79, ages 2–11 from A$59",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "State Theatre, Sydney. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · State Theatre",
+    "schedule": "State Theatre, Sydney · Individual starts listed by the venue."
+  },
+  "state-guy-montgomery-2027": {
+    "desc": "Guy Montgomery sets out to discover how people fill their days and soon finds he can barely account for his own.",
+    "priceText": "Reserved seating A$50.90, fees may apply",
+    "duration": "Check with the venue",
+    "bookingLabel": "Official tickets",
+    "access": "State Theatre, Sydney. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · State Theatre",
+    "schedule": "State Theatre, Sydney · Individual starts listed by the venue."
+  },
+  "coliseum-xanadu-2027": {
+    "desc": "In 1980 Venice Beach, a Greek muse puts on roller skates to inspire a struggling artist. Prospero Arts stages the disco musical for six performances at Rooty Hill.",
+    "priceText": "Check the official ticket page",
+    "duration": "About 90 minutes without interval",
+    "bookingLabel": "Official tickets",
+    "access": "Coliseum Theatre, Rooty Hill. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Coliseum Theatre",
+    "schedule": "Coliseum Theatre, Rooty Hill · Individual starts listed by the venue."
+  },
+  "coliseum-cirque-empire-2027": {
+    "desc": "In 1922 a young impresario stakes his inheritance on a New York nightspot. An international circus company brings his extravagant gamble to life.",
+    "priceText": "C reserve from A$69, B from A$99, A from A$129",
+    "duration": "About two hours including a 20-minute interval",
+    "bookingLabel": "Official tickets",
+    "access": "Coliseum Theatre, Rooty Hill. Recommended for ages 4+.",
+    "imageCredit": "Official artwork · Coliseum Theatre",
+    "schedule": "Coliseum Theatre, Rooty Hill · Individual starts listed by the venue."
+  },
+  "coliseum-bron-lewis-2027": {
+    "desc": "Between a chaotic household and exhausting social obligations, Bron Lewis spends the day biting her tongue. On stage she finally gets to say what she was thinking.",
+    "priceText": "All tickets A$50.90",
+    "duration": "About 60 minutes",
+    "bookingLabel": "Official tickets",
+    "access": "Coliseum Theatre, Rooty Hill. Recommended for ages 15+. All patrons require a ticket. Separate from the Enmore dates.",
+    "imageCredit": "Official artwork · Coliseum Theatre",
+    "schedule": "Coliseum Theatre, Rooty Hill · Individual starts listed by the venue."
+  },
+  "coliseum-music-of-the-night-2027": {
+    "desc": "Joey Fimmano presents an afternoon revue of musical theatre numbers drawn from the work of Andrew Lloyd Webber and the West End.",
+    "priceText": "A reserve A$89.95, pensioner with card A$84.95",
+    "duration": "About 150 minutes including a 20-minute interval",
+    "bookingLabel": "Official tickets",
+    "access": "Coliseum Theatre, Rooty Hill. Contact the venue in advance for accessible seating.",
+    "imageCredit": "Official artwork · Coliseum Theatre",
+    "schedule": "Coliseum Theatre, Rooty Hill · Individual starts listed by the venue."
+  }
+});
+Object.assign(SHOW_SYNOPSES, {
+  "concourse-beetlejuice-2027": {
+    "zh": "少女莉迪娅搬进新家，碰上了一对新近去世的夫妇和爱捣乱的恶魔。威洛比剧团把这场鬼屋闹剧搬上舞台，庆祝剧团成立七十周年。",
+    "en": "Lydia Deetz moves in with two recent ghosts and a demon with a talent for trouble. Willoughby Theatre Company stages the musical as part of its 70th anniversary season.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/beetlejuice/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-dinosaur-world-live-2027": {
+    "zh": "舞台上的巨型恐龙木偶带领一家人走进史前世界。演出结束后，还有十五分钟的恐龙见面会。",
+    "en": "Giant dinosaur puppets bring a prehistoric expedition to life in this interactive family show. A 15-minute dinosaur encounter follows the performance.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/dinosaur-world-live/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-coppelia-2027": {
+    "zh": "新南威尔士青年芭蕾舞团的学生演绎两幕版古典芭蕾《葛蓓莉亚》。",
+    "en": "Students of NSW Youth Ballet Company take on the classical ballet Coppelia in a two-act production at Chatswood.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/nsw-youth-ballet-company-coppelia/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-emmanuel-sonubi-2027": {
+    "zh": "走出心衰的阴影，也实现了曾经的目标。埃马纽埃尔在单口秀里追问，当人生清单上的大事都打了勾，接下来该干什么？",
+    "en": "After surviving heart failure and reaching the goals he set himself, Emmanuel Sonubi takes stock of what comes next in this stand-up show.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/emmanuelsonubi/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-superwog-2027": {
+    "zh": "喜剧双人组把荧幕上的招牌角色带回现场，在加演版里把日常摩擦变成一连串失控的闹剧。",
+    "en": "The Superwog duo reunites its cast of familiar screen characters on stage for an encore of the Big Daddy Energy comedy tour.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/superwog-big-daddy-energy-encore-the-concourse-chatswood/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-japan-brain-2027": {
+    "zh": "用日语想出笑点，再用英语讲给观众听，中间会发生什么？Takashi 把脑内翻译的过程变成一整场单口喜剧。",
+    "en": "Takashi Wakasugi thinks in Japanese and tells jokes in English. The gap between the thought and the punchline becomes the subject of the show.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/takashi-wakasugi-japan-brain-the-concourse-chatswood/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-douglas-lim-2027": {
+    "zh": "马来西亚喜剧演员 Douglas Lim 用新作庆祝五十岁生日、入行三十年和登上单口舞台二十年。",
+    "en": "Malaysian comedian Douglas Lim marks his 50th birthday and two decades in stand-up with a new set of observations on life close to home.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/douglas-lim-3/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-daniel-muggleton-2027": {
+    "zh": "在澳洲各地巡演一年后，丹尼尔来到查茨伍德的小剧场，让观众近距离听他讲笑话。",
+    "en": "After a year of touring Australia, stand-up Daniel Muggleton brings The Price Is White to the intimate Lounge at Chatswood.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/daniel-muggleton-the-price-is-white-the-concourse-chatswood/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-sashi-perera-2027": {
+    "zh": "一位律师误打误撞成了喜剧演员。如今她把自己的转行决定送上被告席，请观众一起评判。",
+    "en": "A lawyer becomes a comedian almost by accident. Sashi Perera puts her own career change on trial in front of a live audience.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/sashi-perera-the-people-vs-sashi-perera-the-concourse-chatswood/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-ivan-aristeguieta-2027": {
+    "zh": "澳洲人为什么总说鲍勃是他舅舅？委内瑞拉喜剧演员伊万从一句英语俗语说起，追问澳洲口头禅里那些神秘人物究竟是谁。",
+    "en": "Venezuelan comedian Ivan Aristeguieta wants to know why Australians insist that Bob is his uncle. A tour of the mysterious people in Australian expressions follows.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/ivan-aristeguieta-bobs-not-my-uncle-the-concourse-chatswood/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-amandeep-singh-2027": {
+    "zh": "印度说书人 Amandeep Singh 把故事和诗歌交织在一起，谈爱，也谈如何珍惜自己的每一次呼吸。",
+    "en": "Indian storyteller Amandeep Singh moves between poetry and personal stories in Dhak-Dhak, an evening about love and the value of a single breath.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/amandeep-singh/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-sonu-venugopal-2027": {
+    "zh": "从失败的投资到糟糕的人生选择，索努回看那些费尽力气却收获甚微的冒险。演出使用卡纳达语和英语。",
+    "en": "Sonu Venugopal revisits risky investments and even riskier life decisions in a stand-up set performed in Kannada and English.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/sonu-venugopal/",
+    "checkedAt": "2027-01-01"
+  },
+  "concourse-joe-wong-2027": {
+    "zh": "黄西以移民的亲身经历讲述文化碰撞和身份认同，也用幽默回应美国移民执法带来的压力。",
+    "en": "Joe Wong draws on his experiences as an immigrant in America for an hour about culture clashes, identity and encounters with immigration enforcement.",
+    "sourceUrl": "https://www.theconcourse.com.au/event/joe-wong-2/",
+    "checkedAt": "2027-01-01"
+  },
+  "factory-will-gibb-trial-2027": {
+    "zh": "快到三十岁，威尔还是觉得自己像个没长大的少年。他在这场新作试演中尝试给观众的人生难题出主意。",
+    "en": "Will Gibb still feels like a teenager in his late twenties. At this work-in-progress performance he tries out new material by offering advice on other people’s problems.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/will-gibb-trial-show/",
+    "checkedAt": "2027-01-01"
+  },
+  "factory-josh-wolf-2027": {
+    "zh": "从波士顿起步，乔希在喜剧舞台和电视圈工作了三十多年。这次他带着巡演单口秀来到马里克维尔。",
+    "en": "Stand-up comic, writer and actor Josh Wolf brings his Touring Hard stand-up show to Marrickville after three decades on stage and screen.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/josh-wolf-2/",
+    "checkedAt": "2027-01-01"
+  },
+  "factory-alexei-vhs-2027": {
+    "zh": "阿列克谢借不同电影类型讲自己的故事，拆解电影人如何用熟悉的手法让观众笑出来或掉眼泪。",
+    "en": "Alexei Toliopoulos takes apart the tricks filmmakers use to move an audience in a stand-up show that shifts between movie genres.",
+    "sourceUrl": "https://www.factorytheatre.com.au/event/alexei-toliopoulos/",
+    "checkedAt": "2027-01-01"
+  },
+  "state-lucy-darling-2027": {
+    "zh": "卡里莎化身爱喝鸡尾酒的社交名媛露西，和汤姆一起用魔术、机智的即兴回应和不靠谱的建议庆祝角色诞生十周年。",
+    "en": "Carisa Hendrix reprises her cocktail-loving alter ego Lucy Darling for a tenth-anniversary variety show with Tom Cardy, mixing magic, quick wit and questionable advice.",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/lucy-darling-cheers/",
+    "checkedAt": "2027-01-01"
+  },
+  "state-eireborne-2027": {
+    "zh": "爱尔兰舞者、歌手和现场乐队同台，以密集的脚步声回应摇滚节奏。",
+    "en": "Champion Irish dancers trade rhythms with singers and a live band as Eireborne brings Irish dance and rock music together on stage.",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/eireborne/",
+    "checkedAt": "2027-01-01"
+  },
+  "state-wankernomics-2027": {
+    "zh": "两个管理顾问只剩六十分钟拆除炸弹，手边只有平时开会用的那套本事。一场企业话术的极限测试就此开始。",
+    "en": "Two management consultants have an hour to defuse a bomb with nothing but their professional skills. Corporate jargon gets a high-stakes field test.",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/wankernomics-2027/",
+    "checkedAt": "2027-01-01"
+  },
+  "state-arj-barker-2027": {
+    "zh": "阿吉把脑海里越积越多的紧迫问题整理成一小时的新段子，带到悉尼州立剧院。",
+    "en": "Arj Barker brings an hour of new stand-up to Sydney, tackling the supposedly urgent matters competing for attention in his head.",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/arj-barker/",
+    "checkedAt": "2027-01-01"
+  },
+  "state-swan-lake-2027": {
+    "zh": "维多利亚州芭蕾舞团以柴科夫斯基的音乐串起湖畔与宫廷舞会，讲述王子的誓言如何在一场骗局中受到考验。",
+    "en": "Victorian State Ballet moves from a moonlit lake to a royal ballroom as a deception puts a prince’s vow to the test, set to Tchaikovsky’s score.",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/swan-lake/",
+    "checkedAt": "2027-01-01"
+  },
+  "state-guy-montgomery-2027": {
+    "zh": "别人整天都在忙什么？盖伊从这个看似简单的问题出发，连自己每天到底干了些什么都越想越糊涂。",
+    "en": "Guy Montgomery sets out to discover how people fill their days and soon finds he can barely account for his own.",
+    "sourceUrl": "https://www.statetheatre.com.au/show-calendar/guy-montgomery/",
+    "checkedAt": "2027-01-01"
+  },
+  "coliseum-xanadu-2027": {
+    "zh": "一九八〇年的威尼斯海滩，希腊缪斯克莉奥穿上轮滑鞋，想给失意的艺术家送去灵感，却让自己也卷入一场浪漫冒险。",
+    "en": "In 1980 Venice Beach, a Greek muse puts on roller skates to inspire a struggling artist. Prospero Arts stages the disco musical for six performances at Rooty Hill.",
+    "sourceUrl": "https://coliseumtheatre.com.au/whats-on/xanadu/",
+    "checkedAt": "2027-01-01"
+  },
+  "coliseum-cirque-empire-2027": {
+    "zh": "一九二二年，年轻的演出经理把继承的财富全押在纽约一家新夜场。来自世界各地的马戏演员轮番登台，撑起他的豪赌。",
+    "en": "In 1922 a young impresario stakes his inheritance on a New York nightspot. An international circus company brings his extravagant gamble to life.",
+    "sourceUrl": "https://coliseumtheatre.com.au/whats-on/cirque-empire/",
+    "checkedAt": "2027-01-01"
+  },
+  "coliseum-bron-lewis-2027": {
+    "zh": "家里的孩子越来越会顶嘴，社交场合又处处得忍住不发作。布朗把白天咽下的话留到台上，一口气讲出来。",
+    "en": "Between a chaotic household and exhausting social obligations, Bron Lewis spends the day biting her tongue. On stage she finally gets to say what she was thinking.",
+    "sourceUrl": "https://coliseumtheatre.com.au/whats-on/bron-lewis-brutal/",
+    "checkedAt": "2027-01-01"
+  },
+  "coliseum-music-of-the-night-2027": {
+    "zh": "乔伊以音乐剧选段串起一场午后演出，回顾安德鲁·劳埃德·韦伯与伦敦西区的舞台作品。",
+    "en": "Joey Fimmano presents an afternoon revue of musical theatre numbers drawn from the work of Andrew Lloyd Webber and the West End.",
+    "sourceUrl": "https://coliseumtheatre.com.au/whats-on/music-of-the-night/",
+    "checkedAt": "2027-01-01"
+  }
+});
+
+Object.assign(SHOW_SYNOPSES, {
+  "dilruk-jayasinha-micf-2027": {
+    "en": "Dilruk Jayasinha moved from a Melbourne flat to a beach house in Mandurah. With sharks for neighbours, he looks again at what he thought he knew about relationships, mental health and his troublesome back.",
+    "zh": "迪尔鲁克从墨尔本的公寓搬到曼杜拉的海滨小屋，和鲨鱼做了邻居。谈起感情、心理健康和老犯毛病的后背，他发现自己过去说过的话有不少得收回。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/dilruk-jayasinha/",
+    "checkedAt": "2027-01-01"
+  },
+  "luke-heggie-micf-2027": {
+    "en": "Luke Heggie tries to keep up with the times without giving up the old-fashioned insults he loves. His solution is an hour of barbed stand-up about the perils of staying relevant.",
+    "zh": "卢克·赫吉既想跟上时代，又舍不得那些早已过时的挖苦话。他用一小时的单口喜剧，调侃自己为免被时代抛下所做的种种努力。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/luke-heggie/",
+    "checkedAt": "2027-01-01"
+  },
+  "jimeoin-bunjil-micf-2027": {
+    "en": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "zh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "checkedAt": "2027-01-01"
+  },
+  "jimeoin-cardinia-micf-2027": {
+    "en": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "zh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "checkedAt": "2027-01-01"
+  },
+  "jimeoin-clocktower-micf-2027": {
+    "en": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "zh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "checkedAt": "2027-01-01"
+  },
+  "jimeoin-plenty-ranges-micf-2027": {
+    "en": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "zh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "checkedAt": "2027-01-01"
+  },
+  "jimeoin-ringwood-micf-2027": {
+    "en": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "zh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "checkedAt": "2027-01-01"
+  },
+  "lewis-garnham-micf-2027": {
+    "en": "Lewis Garnham wants to take a walk without counting his steps. He asks what happens to loneliness and stress when every spare moment becomes another chance to improve yourself.",
+    "zh": "刘易斯想散一次不用计步的步。当每一刻空闲都成了自我提升的机会，他开始追问，这种生活又给孤独和压力留下了多少空间。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/lewis-garnham-can-they-just-be-moments/",
+    "checkedAt": "2027-01-01"
+  },
+  "the-gala-micf-2027": {
+    "en": "More than twenty comedians each bring five minutes of material to the Palais Theatre. This festival benefit raises funds for Oxfam Australia’s work against poverty.",
+    "zh": "二十多位喜剧演员轮番登上帕莱剧院的舞台，每人拿出五分钟的拿手段子，为澳大利亚乐施会的扶贫项目筹款。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/the-gala/",
+    "checkedAt": "2027-01-01"
+  },
+  "mel-buttle-micf-2027": {
+    "en": "Mel Buttle has questions about perimenopause, the band East 17 and the price of broccolini. Her new stand-up hour follows those thoughts to some very dry conclusions.",
+    "zh": "从围绝经期聊到英国男团 East 17，梅尔·巴特尔还有个疑问，西兰花苗是不是贵得离谱？她用一贯的冷幽默追究这些看似毫不相干的小事。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/mel-buttle-well-sorry-i-asked/",
+    "checkedAt": "2027-01-01"
+  },
+  "guy-montgomery-athenaeum-micf-2027": {
+    "en": "Guy Montgomery can account for waking up and going to bed. In between lies a mystery. He takes a comic inventory of the things he and everyone else do to fill a day.",
+    "zh": "盖伊·蒙哥马利能确定自己每天醒来，也会按时睡觉。可中间那段时间去了哪里？他把自己和旁人打发一天的方式逐一拿出来盘点。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "checkedAt": "2027-01-01"
+  },
+  "guy-montgomery-hamer-hall-micf-2027": {
+    "en": "Guy Montgomery can account for waking up and going to bed. In between lies a mystery. He takes a comic inventory of the things he and everyone else do to fill a day.",
+    "zh": "盖伊·蒙哥马利能确定自己每天醒来，也会按时睡觉。可中间那段时间去了哪里？他把自己和旁人打发一天的方式逐一拿出来盘点。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "checkedAt": "2027-01-01"
+  },
+  "amy-ruffle-micf-2027": {
+    "en": "Amy Ruffle revisits her debut comedy hour in an encore about brains, bodies and the worst possible place to find a burrito.",
+    "zh": "艾米·拉夫尔带着首部个人喜剧重返舞台，话题从大脑和身体一路聊到最不该发现墨西哥卷饼的地方。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/vampire/",
+    "checkedAt": "2027-01-01"
+  },
+  "pauline-hamster-micf-2027": {
+    "en": "Pauline Hamster brings her online persona into the room for a live mix of political rants, songs and guest appearances.",
+    "zh": "保琳·哈姆斯特把网上的喜剧角色搬进现场，穿插政治吐槽、招牌歌曲和嘉宾表演。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/red-dog-gangster/",
+    "checkedAt": "2027-01-01"
+  },
+  "lauren-edwards-micf-2027": {
+    "en": "Lauren Edwards once worked in the Bermuda Triangle, a ride at Sea World on the Gold Coast. Malfunctioning mechanical aliens and big ambitions feature in her comic return to the theme park.",
+    "zh": "劳伦曾在百慕大三角工作，那是黄金海岸海洋世界的一项游乐设施。她带观众重返这段青春往事，回忆远大抱负和动不动就罢工的机械外星人。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/lauren-edwards-and-the-bermuda-triangle/",
+    "checkedAt": "2027-01-01"
+  },
+  "business-womens-luncheon-micf-2027": {
+    "en": "Deidre and Pam are here to turn you into the boss of your own business. Sarah Bartolo and Lauren Edwards send up the promises of empowerment and easy money at a motivational seminar.",
+    "zh": "黛德丽和帕姆要教你当老板。莎拉和劳伦把励志讲座演成一场骗局，拿那些让人重获自信、轻松致富的承诺开涮。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/business-women-s-luncheon-level-up-for-success/",
+    "checkedAt": "2027-01-01"
+  },
+  "nicole-gulasekharam-micf-2027": {
+    "en": "When Nicole’s mother tells her she thinks too much, Nicole gives the matter plenty of thought. A family observation becomes the starting point for her stand-up show.",
+    "zh": "母亲说妮可最大的问题是想得太多。听了这句话，妮可又认真想了很久。这场单口喜剧就从母女之间的这句闲话讲起。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/don-t-overthink-it/",
+    "checkedAt": "2027-01-01"
+  },
+  "beginners-guide-universe-micf-2027": {
+    "en": "Comedian AJ Lamarque and Dr Kirsten Banks tackle black holes, time travel and the possibility of alien life in a comic tour of astronomy.",
+    "zh": "喜剧演员 AJ Lamarque 与天文学家 Kirsten Banks 博士带观众畅游宇宙，从黑洞聊到时间旅行，还要探讨外星生命究竟存不存在。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/a-beginner-s-guide-to-the-universe/",
+    "checkedAt": "2027-01-01"
+  },
+  "ashley-apap-micf-2027": {
+    "en": "If you had all the time in the world, what would you do with it? Ashley Apap turns that question into an hour of comedy about paying attention to the present.",
+    "zh": "假如有用不完的时间，你会拿它来做什么？阿什莉·阿帕普用一小时的喜剧，让观众留意眼下正在度过的每一刻。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/well-spent/",
+    "checkedAt": "2027-01-01"
+  },
+  "best-of-pals-micf-2027": {
+    "en": "Samantha Hannah and Lesa MacLeod-Whiting step away from the microphones of their podcast Are We Pals? to share a live stand-up bill.",
+    "zh": "播客《Are We Pals?》的两位主持人萨曼莎与莱莎走出录音室，在同一个舞台上轮番表演单口喜剧。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/best-of-pals/",
+    "checkedAt": "2027-01-01"
+  },
+  "noni-field-micf-2027": {
+    "en": "In the near future, a theatrical police officer takes a rookie under her wing. Noni Field plays the officer in a character comedy about life on the force.",
+    "zh": "在不远的将来，一名戏瘾十足的警察带着新手入行。诺妮·菲尔德扮演这位师傅，用角色喜剧揭开警队生活中荒诞又严酷的一面。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/stage-hog/",
+    "checkedAt": "2027-01-01"
+  },
+  "nonna-and-yiayia-micf-2027": {
+    "en": "George Kapiniaris and James Liotta bring an Italian nonna and a Greek yiayia together on stage to trade stories and compare family traditions.",
+    "zh": "乔治和詹姆斯分别化身意大利奶奶和希腊奶奶，两位老人同台聊家常，比较各自家里的规矩。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/nonna-and-yiayia-live-on-stage/",
+    "checkedAt": "2027-01-01"
+  },
+  "freddie-arthur-micf-2027": {
+    "en": "Freddie Arthur discovers that another comedian has released a diss track about her private life. She takes to the stage to tell her side of the story.",
+    "zh": "弗雷迪发现一位喜剧同行把她的私生活写成了一首嘲讽说唱。现在轮到她登台，讲讲自己眼中的那段经历。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/freddie-or-not/",
+    "checkedAt": "2027-01-01"
+  },
+  "jez-watts-ballers-micf-2027": {
+    "en": "Jez Watts looks at the odd things people will do for the animals they love and for the people who love those animals.",
+    "zh": "杰兹·沃茨聊起人们为心爱的动物做过的怪事，也聊那些爱上动物迷的人，日子过得有多热闹。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "checkedAt": "2027-01-01"
+  },
+  "jez-watts-fringe-bard-s-apothecary-micf-2027": {
+    "en": "Jez Watts looks at the odd things people will do for the animals they love and for the people who love those animals.",
+    "zh": "杰兹·沃茨聊起人们为心爱的动物做过的怪事，也聊那些爱上动物迷的人，日子过得有多热闹。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "checkedAt": "2027-01-01"
+  },
+  "josh-glanc-micf-2027": {
+    "en": "Josh Glanc has written a musical about motor racing. With Connor Morel beside him, he also turns the process of making that musical into part of the show.",
+    "zh": "乔什写了一部赛车音乐剧。他与康纳一起演出，还把自己构思和排练这部音乐剧的过程也搬上了台。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/josh-glanc-the-race-car-musical/",
+    "checkedAt": "2027-01-01"
+  },
+  "bell-woolley-micf-2027": {
+    "en": "Bell Woolley tries to survive office life and get a full night of sleep while everyone else offers advice. In this stand-up set, she gives a few unsolicited opinions of her own.",
+    "zh": "贝尔只想应付好办公室里的事，再睡足八个钟头。偏偏身边人人都有建议，于是她也决定在台上发表几句没人问过的意见。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/unsolicited/",
+    "checkedAt": "2027-01-01"
+  },
+  "tegan-higginbotham-micf-2027": {
+    "en": "Tegan Higginbotham said yes to the wrong opportunity. In a stand-up account of what unravelled next, she revisits the choices people make in pursuit of a dream.",
+    "zh": "蒂根答应了一个本该拒绝的邀约，生活从此乱了套。她用单口喜剧重走那条追梦路，回想自己为什么会在关键时刻点头。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/follow-that-turtle/",
+    "checkedAt": "2027-01-01"
+  },
+  "bron-lewis-micf-2027": {
+    "en": "Bron Lewis spends her days holding back what she really wants to say to her family and friends. On stage she lets the sharpest of those thoughts out.",
+    "zh": "孩子越来越会顶嘴，家里乱成一团，每次社交都让布朗筋疲力尽。白天忍住没说出口的那些刻薄话，到了台上终于能说个痛快。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/brutal/",
+    "checkedAt": "2027-01-01"
+  },
+  "adrastea-jacobs-micf-2027": {
+    "en": "Adrastea Jacobs hosts a mock children’s lesson on disability, inaccessible public transport and the problem of strangers touching other people’s things. A sock puppet joins in.",
+    "zh": "阿德拉斯蒂娅把舞台变成一间少儿课堂，带着袜子手偶聊残障用语、无障碍公交的难题，还有陌生人为什么总爱乱碰别人的东西。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/damn-standing-people-2/",
+    "checkedAt": "2027-01-01"
+  },
+  "shrink-wrapped-micf-2027": {
+    "en": "Three comedians join a psychologist or therapist on stage. Robyn Perkins’ live format gives the audience a chance to hear what a practitioner makes of the comics’ stories.",
+    "zh": "三名喜剧演员和一位心理学家或治疗师同台。观众一边听段子，一边听专业人士解读这些故事背后的想法。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/shrink-wrapped-a-psychologist-analyses-comedians-live/",
+    "checkedAt": "2027-01-01"
+  },
+  "amna-bee-micf-2027": {
+    "en": "Amna Bee, a divorced Pakistani woman without children, goes looking for joy while dating apps, social expectations and political hostility all try to tell her where she belongs.",
+    "zh": "离异、没有孩子的巴基斯坦女性阿姆娜想给生活找点乐趣。约会软件、社会偏见和排外声浪却轮番来告诉她，她究竟该待在哪里。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/sex-death-chkn-roll/",
+    "checkedAt": "2027-01-01"
+  },
+  "matt-stewart-bluestone-micf-2027": {
+    "en": "Matt Stewart grew up Catholic and has a confession to make. He has drifted away from the church, leaving him with an hour’s worth of questions about faith and family life.",
+    "zh": "马特在天主教家庭长大，如今却有一件事要告解。他已经渐渐远离教会，回头看儿时的信仰和家庭生活，难免有不少话想说。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "checkedAt": "2027-01-01"
+  },
+  "matt-stewart-heritage-micf-2027": {
+    "en": "Matt Stewart grew up Catholic and has a confession to make. He has drifted away from the church, leaving him with an hour’s worth of questions about faith and family life.",
+    "zh": "马特在天主教家庭长大，如今却有一件事要告解。他已经渐渐远离教会，回头看儿时的信仰和家庭生活，难免有不少话想说。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "checkedAt": "2027-01-01"
+  },
+  "rama-nicholas-micf-2027": {
+    "en": "Rama Nicholas plays Thistle, an old fairy with a wicked imagination. Her bawdy fantasy puts warrior heroines, scheming villains and wisecracking dragons in the same adventure.",
+    "zh": "拉玛扮演一位满嘴俏皮话的老仙女，给观众讲一段大胆的奇幻爱情故事。女战士、诡计多端的反派和爱插嘴的龙接连登场。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/rama-nicholas-in-fairy-smut/",
+    "checkedAt": "2027-01-01"
+  },
+  "winni-wizard-micf-2027": {
+    "en": "Winni’s favourite teacher has lost her bottom. Armed with a homemade detective kit, Winni recruits young audience members to uncover clues in an adventure filled with songs and magic.",
+    "zh": "小巫师温妮最喜欢的老师竟然弄丢了屁股。温妮带上自制侦探套装，邀请小观众一起找线索、盘问嫌疑人，途中还有歌曲和魔法。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/winni-wizard-and-the-lost-bottom/",
+    "checkedAt": "2027-01-01"
+  },
+  "connor-burns-micf-2027": {
+    "en": "In his fifth solo show, Scottish comedian Connor Burns brings a sceptical eye and a sharp tongue to the everyday situations he shares with his audience.",
+    "zh": "苏格兰喜剧演员康纳·伯恩斯带来第五部个人作品，用尖刻又多疑的目光打量观众也曾遇过的日常小事。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/flow/",
+    "checkedAt": "2027-01-01"
+  },
+  "clara-cupcakes-micf-2027": {
+    "en": "Clara Cupcakes returns to the burlesque stage after a spell in comedy. She brings drag, jokes and her original performance style back together in one show.",
+    "zh": "克拉拉演了一阵子喜剧，决定回到自己出道的滑稽歌舞舞台。这一次，她把变装、笑话和拿手的歌舞放进了同一场演出。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/burlesque-show/",
+    "checkedAt": "2027-01-01"
+  },
+  "daniel-muggleton-micf-2027": {
+    "en": "Australian stand-up Daniel Muggleton brings an hour of his blunt, adult humour to the Swiss Club in Melbourne.",
+    "zh": "穿着运动服登台的澳大利亚喜剧演员丹尼尔·马格尔顿来到墨尔本瑞士俱乐部，带来一小时直言不讳的成人单口喜剧。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/the-price-is-white/",
+    "checkedAt": "2027-01-01"
+  },
+  "ben-knight-micf-2027": {
+    "en": "Ben Knight draws on nearly two decades of teaching to reveal what goes through a teacher’s mind while putting on a good face for pupils, parents and colleagues.",
+    "zh": "本·奈特教了将近二十年书。他把课堂里的故事讲给观众听，让大家知道一位老师面对学生、家长和同事时，笑脸背后都在想些什么。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/show-tell/",
+    "checkedAt": "2027-01-01"
+  },
+  "takashi-wakasugi-micf-2027": {
+    "en": "Takashi Wakasugi thinks in Japanese and tells his jokes in English. He takes the audience inside the small acts of translation that turn one into the other.",
+    "zh": "Takashi Wakasugi 用日语思考，用英语讲笑话。他带观众走进脑海，看看一个日语念头要经过怎样的翻译，才能变成英语包袱。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/japan-brain/",
+    "checkedAt": "2027-01-01"
+  },
+  "harry-jun-micf-2027": {
+    "en": "Both syllables of Harry Jun’s Korean name mean bright. He explores the limits of that optimism and wonders what good a half-full glass is when you aren’t thirsty.",
+    "zh": "Harry Jun 的韩文名字里，两个字都有明亮的意思。他偏要给这份乐观出道难题，要是根本不渴，杯子里还有半杯水又有什么用？",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/harry-jun-bright-brightness/",
+    "checkedAt": "2027-01-01"
+  },
+  "nick-robertson-micf-2027": {
+    "en": "Nick Robertson’s family has spent nearly forty Easters at the same beach in Hervey Bay. He turns a collection of photographs and memories from those holidays into a live story.",
+    "zh": "将近四十年来，尼克一家每逢复活节都到赫维湾的同一片海滩度假。他翻出一张张老照片，把年复一年的家庭回忆讲给观众听。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/like-all-good-stories/",
+    "checkedAt": "2027-01-01"
+  },
+  "kuah-jenhan-micf-2027": {
+    "en": "In 2014 Kuah Jenhan’s girlfriend told him she was a spy. He believed her and ran for his life. The comedian revisits the moment his love story turned into a thriller.",
+    "zh": "2014 年，女友告诉 Kuah Jenhan 自己是间谍。他信了，转身逃命。这场单口喜剧重访一段浪漫恋情突然变成惊险故事的时刻。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/kuah-jenhan-i-shouldn-t-have-fallen-in-love-with-a-spy/",
+    "checkedAt": "2027-01-01"
+  },
+  "full-as-a-goog-micf-2027": {
+    "en": "It’s 1979 and showbiz sweethearts Heartthrob Haigh and Little Larni have a new programme of songs and skits. The more the couple perform together, the more their private squabbles spill onto the stage.",
+    "zh": "回到 1979 年，一对形影不离的演艺圈情侣带着新歌和小品重返舞台。两人越演越投入，连私底下的争吵也一起演给了观众看。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/full-as-a-goog/",
+    "checkedAt": "2027-01-01"
+  },
+  "broden-kelly-micf-2027": {
+    "en": "Broden Kelly of Aunty Donna has kept a true story to himself for fifteen years. In this solo comedy hour, he’s finally ready to share it.",
+    "zh": "喜剧组合 Aunty Donna 的布罗登·凯利把一段真实经历藏了十五年。这一次，他准备用一小时的个人喜剧把故事讲出来。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/les-fleurs/",
+    "checkedAt": "2027-01-01"
+  },
+  "murder-village-micf-2027": {
+    "en": "The audience invents the suspects in a 1950s village murder mystery and votes in secret to decide their fates. The cast improvises a fresh investigation at every performance.",
+    "zh": "故事发生在二十世纪五十年代的小村庄。观众出点子塑造嫌疑人，再匿名投票决定人物的命运。演员每晚都要即兴侦破一桩新案子。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/murder-village-an-improvised-whodunnit/",
+    "checkedAt": "2027-01-01"
   }
 });

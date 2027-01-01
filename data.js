@@ -25071,9 +25071,19 @@ SHOWS.push({
   "bookingLabel": "查看场次与购票",
   "sessions": [
     [
+      "2027-01-08",
+      "18:00",
+      ""
+    ],
+    [
       "2027-01-09",
       "13:00",
       "Audio described"
+    ],
+    [
+      "2027-01-09",
+      "18:00",
+      ""
     ],
     [
       "2027-01-10",
@@ -25086,10 +25096,10 @@ SHOWS.push({
       "Auslan interpreted"
     ]
   ],
-  "sessionsComplete": false,
-  "schedule": "此条为 Wharf 1 演期，收录三场明确列出的无障碍演出。",
+  "sessionsComplete": true,
+  "schedule": "Wharf 1 售票日历列出五场，含三场无障碍演出。",
   "access": "提供口述影像、宽松场和澳洲手语场。",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2027-01-01",
   "evidenceUrls": [
     "https://griffintheatre.com.au/whats-on/a-loved-woman/",
     "https://www.sydneytheatre.com.au/whats-on/2027/productions/a-loved-woman"
@@ -34199,5 +34209,1175 @@ SHOWS.push(...[
     "verifiedAt": "2026-12-31",
     "sessionsComplete": true,
     "schedule": "Factory Theatre · 以场馆列出的逐场时间为准。"
+  }
+]);
+
+SHOWS.push(...[
+  {
+    "id": "concourse-beetlejuice-2027",
+    "title": "Beetlejuice The Musical",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "音乐剧",
+    "scale": "社区剧团",
+    "company": "Willoughby Theatre Company",
+    "start": "2027-09-18",
+    "end": "2027-10-03",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "少女莉迪娅搬进新家，碰上了一对新近去世的夫妇和爱捣乱的恶魔。威洛比剧团把这场鬼屋闹剧搬上舞台，庆祝剧团成立七十周年。",
+    "source": "https://www.theconcourse.com.au/event/beetlejuice/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/173216",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://braze-images.com/appboy/communication/assets/image_assets/images/6b10dd97fe2a5c008553d093/original.png?1796267414",
+    "imageSource": "https://www.theconcourse.com.au/event/beetlejuice/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/beetlejuice/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-09-18",
+        "12:00",
+        ""
+      ],
+      [
+        "2027-09-18",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-19",
+        "12:00",
+        ""
+      ],
+      [
+        "2027-09-19",
+        "17:30",
+        ""
+      ],
+      [
+        "2027-09-23",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-24",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-25",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-09-25",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-26",
+        "12:00",
+        ""
+      ],
+      [
+        "2027-09-26",
+        "17:30",
+        ""
+      ],
+      [
+        "2027-09-29",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-09-30",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-01",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-10-02",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-10-03",
+        "13:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · Theatre · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-dinosaur-world-live-2027",
+    "title": "Dinosaur World Live",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "亲子剧",
+    "scale": "商业巡演",
+    "company": "Dinosaur World Live",
+    "start": "2027-01-15",
+    "end": "2027-01-17",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "舞台上的巨型恐龙木偶带领一家人走进史前世界。演出结束后，还有十五分钟的恐龙见面会。",
+    "source": "https://www.theconcourse.com.au/event/dinosaur-world-live/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/168261",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/08/DinosaurWorld-Concourse-593×383-2.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/dinosaur-world-live/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/dinosaur-world-live/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-01-15",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-01-15",
+        "12:30",
+        ""
+      ],
+      [
+        "2027-01-15",
+        "15:00",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "12:30",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "15:00",
+        ""
+      ],
+      [
+        "2027-01-17",
+        "10:00",
+        ""
+      ],
+      [
+        "2027-01-17",
+        "12:30",
+        ""
+      ],
+      [
+        "2027-01-17",
+        "15:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · Theatre · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-coppelia-2027",
+    "title": "Coppelia",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "舞蹈",
+    "scale": "独立制作",
+    "company": "NSW Youth Ballet Company",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "新南威尔士青年芭蕾舞团的学生演绎两幕版古典芭蕾《葛蓓莉亚》。",
+    "source": "https://www.theconcourse.com.au/event/nsw-youth-ballet-company-coppelia/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172979",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/Website-picture.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/nsw-youth-ballet-company-coppelia/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/nsw-youth-ballet-company-coppelia/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-01-23",
+        "18:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · Theatre · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-emmanuel-sonubi-2027",
+    "title": "Emmanuel Sonubi — Now What?",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Emmanuel Sonubi",
+    "start": "2027-04-23",
+    "end": "2027-04-23",
+    "price": 49.9,
+    "priceText": "全价 A$49.90",
+    "duration": "请查剧院最新公告",
+    "desc": "走出心衰的阴影，也实现了曾经的目标。埃马纽埃尔在单口秀里追问，当人生清单上的大事都打了勾，接下来该干什么？",
+    "source": "https://www.theconcourse.com.au/event/emmanuelsonubi/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173969",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · The Lounge。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/EMSO27-SCF-1600x900-TEXTFREE.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/emmanuelsonubi/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/emmanuelsonubi/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-23",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · The Lounge · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-superwog-2027",
+    "title": "Superwog — Big Daddy Energy (Encore)",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Superwog",
+    "start": "2027-05-08",
+    "end": "2027-05-08",
+    "price": 79.9,
+    "priceText": "B 区 A$79.90，A 区 A$89.90，VIP A$150",
+    "duration": "请查剧院最新公告",
+    "desc": "喜剧双人组把荧幕上的招牌角色带回现场，在加演版里把日常摩擦变成一连串失控的闹剧。",
+    "source": "https://www.theconcourse.com.au/event/superwog-big-daddy-energy-encore-the-concourse-chatswood/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173359",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · Theatre。强烈建议 15 岁以上观众观看，含粗口与成人主题。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/SUPERWOG_2340-X-765_UPDATED.png",
+    "imageSource": "https://www.theconcourse.com.au/event/superwog-big-daddy-energy-encore-the-concourse-chatswood/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/superwog-big-daddy-energy-encore-the-concourse-chatswood/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-08",
+        "20:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · Theatre · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-japan-brain-2027",
+    "title": "Takashi Wakasugi — Japan Brain",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Takashi Wakasugi",
+    "start": "2027-05-15",
+    "end": "2027-05-15",
+    "price": 37,
+    "priceText": "全票 A$37，优惠及六人以上团体每人 A$34",
+    "duration": "请查剧院最新公告",
+    "desc": "用日语想出笑点，再用英语讲给观众听，中间会发生什么？Takashi 把脑内翻译的过程变成一整场单口喜剧。",
+    "source": "https://www.theconcourse.com.au/event/takashi-wakasugi-japan-brain-the-concourse-chatswood/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173596",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · The Lounge。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Untitled-Design-191.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/takashi-wakasugi-japan-brain-the-concourse-chatswood/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/takashi-wakasugi-japan-brain-the-concourse-chatswood/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-15",
+        "20:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · The Lounge · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-douglas-lim-2027",
+    "title": "Douglas Lim — Old Money",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Douglas Lim",
+    "start": "2027-02-26",
+    "end": "2027-02-26",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "马来西亚喜剧演员 Douglas Lim 用新作庆祝五十岁生日、入行三十年和登上单口舞台二十年。",
+    "source": "https://www.theconcourse.com.au/event/douglas-lim-3/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173390",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · Pat Reilly Concert Hall。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/douglas_lim-1600x900.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/douglas-lim-3/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/douglas-lim-3/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-02-26",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · Pat Reilly Concert Hall · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-daniel-muggleton-2027",
+    "title": "Daniel Muggleton — The Price Is White",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Daniel Muggleton",
+    "start": "2027-04-24",
+    "end": "2027-04-24",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "在澳洲各地巡演一年后，丹尼尔来到查茨伍德的小剧场，让观众近距离听他讲笑话。",
+    "source": "https://www.theconcourse.com.au/event/daniel-muggleton-the-price-is-white-the-concourse-chatswood/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172121",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · The Lounge。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/11/1600x900.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/daniel-muggleton-the-price-is-white-the-concourse-chatswood/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/daniel-muggleton-the-price-is-white-the-concourse-chatswood/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-04-24",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · The Lounge · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-sashi-perera-2027",
+    "title": "Sashi Perera — The People vs Sashi Perera",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Sashi Perera",
+    "start": "2027-05-08",
+    "end": "2027-05-08",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "一位律师误打误撞成了喜剧演员。如今她把自己的转行决定送上被告席，请观众一起评判。",
+    "source": "https://www.theconcourse.com.au/event/sashi-perera-the-people-vs-sashi-perera-the-concourse-chatswood/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/172476",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Search-Tile-1050px-x-520px2.png",
+    "imageSource": "https://www.theconcourse.com.au/event/sashi-perera-the-people-vs-sashi-perera-the-concourse-chatswood/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/sashi-perera-the-people-vs-sashi-perera-the-concourse-chatswood/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-08",
+        "18:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · Theatre · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-ivan-aristeguieta-2027",
+    "title": "Ivan Aristeguieta — Bob’s Not My Uncle",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Ivan Aristeguieta",
+    "start": "2027-05-09",
+    "end": "2027-05-09",
+    "price": 42,
+    "priceText": "全票 A$42，优惠 A$40，六人以上每人 A$38",
+    "duration": "请查剧院最新公告",
+    "desc": "澳洲人为什么总说鲍勃是他舅舅？委内瑞拉喜剧演员伊万从一句英语俗语说起，追问澳洲口头禅里那些神秘人物究竟是谁。",
+    "source": "https://www.theconcourse.com.au/event/ivan-aristeguieta-bobs-not-my-uncle-the-concourse-chatswood/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/172527",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/BOBS_SYCF-PCF_WEBSITE_1600x900.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/ivan-aristeguieta-bobs-not-my-uncle-the-concourse-chatswood/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/ivan-aristeguieta-bobs-not-my-uncle-the-concourse-chatswood/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-05-09",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · Theatre · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-amandeep-singh-2027",
+    "title": "Amandeep Singh — Dhak-Dhak",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "其他",
+    "scale": "独立制作",
+    "company": "Amandeep Singh",
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "印度说书人 Amandeep Singh 把故事和诗歌交织在一起，谈爱，也谈如何珍惜自己的每一次呼吸。",
+    "source": "https://www.theconcourse.com.au/event/amandeep-singh/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/166946",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · The Lounge。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/07/Main-image-4.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/amandeep-singh/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/amandeep-singh/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-02-27",
+        "17:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · The Lounge · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-sonu-venugopal-2027",
+    "title": "Sonu Venugopal — High Risk Low Return",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Sonu Venugopal",
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "从失败的投资到糟糕的人生选择，索努回看那些费尽力气却收获甚微的冒险。演出使用卡纳达语和英语。",
+    "source": "https://www.theconcourse.com.au/event/sonu-venugopal/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/166930",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · The Lounge。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/07/Main-image-3.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/sonu-venugopal/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/sonu-venugopal/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-02-27",
+        "20:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · The Lounge · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "concourse-joe-wong-2027",
+    "title": "Joe Wong — Go Back To America!",
+    "aliases": [],
+    "venue": "concourse",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Joe Wong",
+    "start": "2027-03-06",
+    "end": "2027-03-06",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "黄西以移民的亲身经历讲述文化碰撞和身份认同，也用幽默回应美国移民执法带来的压力。",
+    "source": "https://www.theconcourse.com.au/event/joe-wong-2/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/166232",
+    "bookingLabel": "官方购票",
+    "access": "The Concourse · Pat Reilly Concert Hall。建议 16 岁以上观众观看。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/06/Main-image-21.jpg",
+    "imageSource": "https://www.theconcourse.com.au/event/joe-wong-2/",
+    "imageCredit": "官方宣传图 · The Concourse",
+    "evidenceUrls": [
+      "https://www.theconcourse.com.au/event/joe-wong-2/",
+      "https://www.theconcourse.com.au/",
+      "https://www.theconcourse.com.au/visit/"
+    ],
+    "sessions": [
+      [
+        "2027-03-06",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "The Concourse · Pat Reilly Concert Hall · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "factory-will-gibb-trial-2027",
+    "title": "Will Gibb — Work in Progress",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Will Gibb",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "快到三十岁，威尔还是觉得自己像个没长大的少年。他在这场新作试演中尝试给观众的人生难题出主意。",
+    "source": "https://www.factorytheatre.com.au/event/will-gibb-trial-show/",
+    "booking": "https://aucentury.sales.ticketsearch.com/sales/salesevent/173797",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre · Terminal。19:00 开门，19:15 开演。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/Will-Gibb_HI_RES_by_Ian_laidlaw-2.JPG",
+    "imageSource": "https://www.factorytheatre.com.au/event/will-gibb-trial-show/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/will-gibb-trial-show/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-05",
+        "19:15",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · Terminal · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "factory-josh-wolf-2027",
+    "title": "Josh Wolf — Touring Hard",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "BOHM Presents",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "从波士顿起步，乔希在喜剧舞台和电视圈工作了三十多年。这次他带着巡演单口秀来到马里克维尔。",
+    "source": "https://www.factorytheatre.com.au/event/josh-wolf-2/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent?ev=170181",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。19:00 开门，19:30 开演。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-7509ceac79035a2b04422908c5c4f130/2026/10/JOSH-WOLF-CLEAN-800x600.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/josh-wolf-2/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/josh-wolf-2/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-21",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "factory-alexei-vhs-2027",
+    "title": "Alexei Toliopoulos — VHS",
+    "aliases": [],
+    "venue": "factory",
+    "genre": "喜剧",
+    "scale": "独立制作",
+    "company": "Alexei Toliopoulos",
+    "start": "2027-05-01",
+    "end": "2027-05-01",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "请查剧院最新公告",
+    "desc": "阿列克谢借不同电影类型讲自己的故事，拆解电影人如何用熟悉的手法让观众笑出来或掉眼泪。",
+    "source": "https://www.factorytheatre.com.au/event/alexei-toliopoulos/",
+    "booking": "https://AUCENTURY.sales.ticketsearch.com/sales/salesevent/173092",
+    "bookingLabel": "官方购票",
+    "access": "Factory Theatre。无障碍座位请提前向场馆确认。",
+    "image": "https://corewp.century.com.au/wp-content/uploads/gravity_forms/16-0c87153a9303bda2213411014124ec16/2026/12/ALT27_SCF_1600x900.jpg",
+    "imageSource": "https://www.factorytheatre.com.au/event/alexei-toliopoulos/",
+    "imageCredit": "官方宣传图 · Factory Theatre",
+    "evidenceUrls": [
+      "https://www.factorytheatre.com.au/event/alexei-toliopoulos/",
+      "https://www.factorytheatre.com.au/genre/comedy-stand-up/",
+      "https://www.factorytheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-01",
+        "17:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "Factory Theatre · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "state-lucy-darling-2027",
+    "title": "Lucy Darling — Cheers with Tom Cardy",
+    "aliases": [],
+    "venue": "state",
+    "genre": "卡巴莱",
+    "scale": "商业巡演",
+    "company": "Carisa Hendrix and Tom Cardy",
+    "start": "2027-02-20",
+    "end": "2027-02-21",
+    "price": 91.48,
+    "priceText": "C 区 A$91.48 起，可能另收手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "卡里莎化身爱喝鸡尾酒的社交名媛露西，和汤姆一起用魔术、机智的即兴回应和不靠谱的建议庆祝角色诞生十周年。",
+    "source": "https://www.statetheatre.com.au/show-calendar/lucy-darling-cheers/",
+    "booking": "https://www.ticketmaster.com.au/venueartist/155858/3675399?brand=statetheatre",
+    "bookingLabel": "官方购票",
+    "access": "State Theatre, Sydney。建议 15 岁以上观众观看。见面会不含演出票。",
+    "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/11/09080634/LucyDarling-StateTheatre-750x750-TF-1.jpg",
+    "imageSource": "https://www.statetheatre.com.au/show-calendar/lucy-darling-cheers/",
+    "imageCredit": "官方宣传图 · State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/lucy-darling-cheers/",
+      "https://www.statetheatre.com.au/show-calendar/",
+      "https://www.statetheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-20",
+        "17:30",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "State Theatre, Sydney · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "state-eireborne-2027",
+    "title": "Eireborne — The Irish Dance and Rock Spectacular",
+    "aliases": [],
+    "venue": "state",
+    "genre": "舞蹈",
+    "scale": "商业巡演",
+    "company": "Eireborne",
+    "start": "2027-04-10",
+    "end": "2027-04-10",
+    "price": 89.9,
+    "priceText": "成人 B 区 A$89.90 起，另有儿童票",
+    "duration": "请查剧院最新公告",
+    "desc": "爱尔兰舞者、歌手和现场乐队同台，以密集的脚步声回应摇滚节奏。",
+    "source": "https://www.statetheatre.com.au/show-calendar/eireborne/",
+    "booking": "https://www.ticketmaster.com.au/venueartist/155858/2768931?brand=statetheatre",
+    "bookingLabel": "官方购票",
+    "access": "State Theatre, Sydney。无障碍座位请提前向场馆确认。",
+    "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/12/07003955/Web_nologo_750x750px_v2_EB27.jpg",
+    "imageSource": "https://www.statetheatre.com.au/show-calendar/eireborne/",
+    "imageCredit": "官方宣传图 · State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/eireborne/",
+      "https://www.statetheatre.com.au/show-calendar/",
+      "https://www.statetheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-04-10",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "State Theatre, Sydney · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "state-wankernomics-2027",
+    "title": "Wankernomics",
+    "aliases": [],
+    "venue": "state",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Wankernomics",
+    "start": "2027-05-07",
+    "end": "2027-05-07",
+    "price": 59,
+    "priceText": "A 区 A$59，六人以上团体每人 A$49",
+    "duration": "请查剧院最新公告",
+    "desc": "两个管理顾问只剩六十分钟拆除炸弹，手边只有平时开会用的那套本事。一场企业话术的极限测试就此开始。",
+    "source": "https://www.statetheatre.com.au/show-calendar/wankernomics-2027/",
+    "booking": "https://www.ticketmaster.com.au/venueartist/155858/2955592?brand=statetheatre",
+    "bookingLabel": "官方购票",
+    "access": "State Theatre, Sydney。建议 15 岁以上观众观看。",
+    "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/12/01221332/28.jpg",
+    "imageSource": "https://www.statetheatre.com.au/show-calendar/wankernomics-2027/",
+    "imageCredit": "官方宣传图 · State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/wankernomics-2027/",
+      "https://www.statetheatre.com.au/show-calendar/",
+      "https://www.statetheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-07",
+        "20:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "State Theatre, Sydney · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "state-arj-barker-2027",
+    "title": "Arj Barker — The Eleventh Hour",
+    "aliases": [],
+    "venue": "state",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Arj Barker",
+    "start": "2027-05-08",
+    "end": "2027-05-08",
+    "price": 69,
+    "priceText": "成人紫区 A$69 起",
+    "duration": "请查剧院最新公告",
+    "desc": "阿吉把脑海里越积越多的紧迫问题整理成一小时的新段子，带到悉尼州立剧院。",
+    "source": "https://www.statetheatre.com.au/show-calendar/arj-barker/",
+    "booking": "https://www.ticketmaster.com.au/venueartist/155858/855923?brand=statetheatre",
+    "bookingLabel": "官方购票",
+    "access": "State Theatre, Sydney。无障碍座位请提前向场馆确认。",
+    "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/10/27132345/Arjbarker_Eleventhhour_750x750.jpg",
+    "imageSource": "https://www.statetheatre.com.au/show-calendar/arj-barker/",
+    "imageCredit": "官方宣传图 · State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/arj-barker/",
+      "https://www.statetheatre.com.au/show-calendar/",
+      "https://www.statetheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-08",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "State Theatre, Sydney · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "state-swan-lake-2027",
+    "title": "Swan Lake",
+    "aliases": [],
+    "venue": "state",
+    "genre": "舞蹈",
+    "scale": "专业制作",
+    "company": "Victorian State Ballet",
+    "start": "2027-07-30",
+    "end": "2027-08-01",
+    "price": 79,
+    "priceText": "成人 A$79 起，2 至 11 岁 A$59 起",
+    "duration": "请查剧院最新公告",
+    "desc": "维多利亚州芭蕾舞团以柴科夫斯基的音乐串起湖畔与宫廷舞会，讲述王子的誓言如何在一场骗局中受到考验。",
+    "source": "https://www.statetheatre.com.au/show-calendar/swan-lake/",
+    "booking": "https://www.ticketmaster.com.au/venueartist/155858/4726536?brand=statetheatre",
+    "bookingLabel": "官方购票",
+    "access": "State Theatre, Sydney。无障碍座位请提前向场馆确认。",
+    "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/10/08152521/VSB_Swan_Lake_750x750_Website_Image.jpg",
+    "imageSource": "https://www.statetheatre.com.au/show-calendar/swan-lake/",
+    "imageCredit": "官方宣传图 · State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/swan-lake/",
+      "https://www.statetheatre.com.au/show-calendar/",
+      "https://www.statetheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-07-30",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-07-31",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-07-31",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-08-01",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "State Theatre, Sydney · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "state-guy-montgomery-2027",
+    "title": "Guy Montgomery — What Do People Do All Day?",
+    "aliases": [],
+    "venue": "state",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Guy Montgomery",
+    "start": "2027-08-27",
+    "end": "2027-08-28",
+    "price": 50.9,
+    "priceText": "对号入座 A$50.90，可能另收手续费",
+    "duration": "请查剧院最新公告",
+    "desc": "别人整天都在忙什么？盖伊从这个看似简单的问题出发，连自己每天到底干了些什么都越想越糊涂。",
+    "source": "https://www.statetheatre.com.au/show-calendar/guy-montgomery/",
+    "booking": "https://www.ticketmaster.com.au/venueartist/155858/2085918?brand=statetheatre",
+    "bookingLabel": "官方购票",
+    "access": "State Theatre, Sydney。无障碍座位请提前向场馆确认。",
+    "image": "https://cdn.statetheatre.com.au/wp-content/uploads/2026/10/28160004/GM-SYD-750x750-1.jpg",
+    "imageSource": "https://www.statetheatre.com.au/show-calendar/guy-montgomery/",
+    "imageCredit": "官方宣传图 · State Theatre",
+    "evidenceUrls": [
+      "https://www.statetheatre.com.au/show-calendar/guy-montgomery/",
+      "https://www.statetheatre.com.au/show-calendar/",
+      "https://www.statetheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-08-27",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-08-28",
+        "20:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "State Theatre, Sydney · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "coliseum-xanadu-2027",
+    "title": "Xanadu",
+    "aliases": [],
+    "venue": "coliseum",
+    "genre": "音乐剧",
+    "scale": "专业制作",
+    "company": "Prospero Arts",
+    "start": "2027-03-04",
+    "end": "2027-03-07",
+    "price": null,
+    "priceText": "票价见官方售票页",
+    "duration": "约 90 分钟，无中场休息",
+    "desc": "一九八〇年的威尼斯海滩，希腊缪斯克莉奥穿上轮滑鞋，想给失意的艺术家送去灵感，却让自己也卷入一场浪漫冒险。",
+    "source": "https://coliseumtheatre.com.au/whats-on/xanadu/",
+    "booking": "https://premier.ticketek.com.au/shows/Show.aspx?sh=XANADU27",
+    "bookingLabel": "官方购票",
+    "access": "Coliseum Theatre, Rooty Hill。无障碍座位请提前向场馆确认。",
+    "image": "https://coliseumtheatre.com.au/wp-content/uploads/2026/10/XAN27-Sydney-Coliseum-1920x1080-Homepage-Carousel-1.jpg",
+    "imageSource": "https://coliseumtheatre.com.au/whats-on/xanadu/",
+    "imageCredit": "官方宣传图 · Coliseum Theatre",
+    "evidenceUrls": [
+      "https://coliseumtheatre.com.au/whats-on/xanadu/",
+      "https://coliseumtheatre.com.au/whats-on/",
+      "https://coliseumtheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-03-04",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-05",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-06",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-07",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-03-07",
+        "16:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "Coliseum Theatre, Rooty Hill · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "coliseum-cirque-empire-2027",
+    "title": "Cirque Empire",
+    "aliases": [],
+    "venue": "coliseum",
+    "genre": "马戏",
+    "scale": "专业制作",
+    "company": "Cirque Empire",
+    "start": "2027-01-10",
+    "end": "2027-01-16",
+    "price": 69,
+    "priceText": "C 区 A$69 起，B 区 A$99 起，A 区 A$129 起",
+    "duration": "约两小时，含 20 分钟中场休息",
+    "desc": "一九二二年，年轻的演出经理把继承的财富全押在纽约一家新夜场。来自世界各地的马戏演员轮番登台，撑起他的豪赌。",
+    "source": "https://coliseumtheatre.com.au/whats-on/cirque-empire/",
+    "booking": "https://premier.ticketek.com.au/shows/Show.aspx?sh=CIRQEMP27",
+    "bookingLabel": "官方购票",
+    "access": "Coliseum Theatre, Rooty Hill。建议 4 岁以上观众观看。",
+    "image": "https://coliseumtheatre.com.au/wp-content/uploads/2026/09/Cirque-Empire-1920x1080-1-1.jpg",
+    "imageSource": "https://coliseumtheatre.com.au/whats-on/cirque-empire/",
+    "imageCredit": "官方宣传图 · Coliseum Theatre",
+    "evidenceUrls": [
+      "https://coliseumtheatre.com.au/whats-on/cirque-empire/",
+      "https://coliseumtheatre.com.au/whats-on/",
+      "https://coliseumtheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-01-10",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-01-12",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-01-13",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-01-13",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-01-14",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-01-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "14:30",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "Coliseum Theatre, Rooty Hill · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "coliseum-bron-lewis-2027",
+    "title": "Bron Lewis — Brutal",
+    "aliases": [],
+    "venue": "coliseum",
+    "genre": "喜剧",
+    "scale": "商业巡演",
+    "company": "Bron Lewis",
+    "start": "2027-07-09",
+    "end": "2027-07-09",
+    "price": 50.9,
+    "priceText": "票价 A$50.90",
+    "duration": "约 60 分钟",
+    "desc": "家里的孩子越来越会顶嘴，社交场合又处处得忍住不发作。布朗把白天咽下的话留到台上，一口气讲出来。",
+    "source": "https://coliseumtheatre.com.au/whats-on/bron-lewis-brutal/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=LEWBRON27",
+    "bookingLabel": "官方购票",
+    "access": "Coliseum Theatre, Rooty Hill。建议 15 岁以上观看。所有观众须持票。与 Enmore 演出分开售票。",
+    "image": "https://coliseumtheatre.com.au/wp-content/uploads/2026/11/bronlewis_27_clean_1920x1080.jpg",
+    "imageSource": "https://coliseumtheatre.com.au/whats-on/bron-lewis-brutal/",
+    "imageCredit": "官方宣传图 · Coliseum Theatre",
+    "evidenceUrls": [
+      "https://coliseumtheatre.com.au/whats-on/bron-lewis-brutal/",
+      "https://coliseumtheatre.com.au/whats-on/",
+      "https://coliseumtheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-07-09",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "Coliseum Theatre, Rooty Hill · 场馆列出的逐场开演时间。"
+  },
+  {
+    "id": "coliseum-music-of-the-night-2027",
+    "title": "Music of the Night",
+    "aliases": [],
+    "venue": "coliseum",
+    "genre": "音乐剧",
+    "scale": "商业巡演",
+    "company": "Joey Fimmano",
+    "start": "2027-07-31",
+    "end": "2027-07-31",
+    "price": 89.95,
+    "priceText": "A 区 A$89.95，养老金领取者凭证 A$84.95",
+    "duration": "约 150 分钟，含 20 分钟中场休息",
+    "desc": "乔伊以音乐剧选段串起一场午后演出，回顾安德鲁·劳埃德·韦伯与伦敦西区的舞台作品。",
+    "source": "https://coliseumtheatre.com.au/whats-on/music-of-the-night/",
+    "booking": "https://premier.ticketek.com.au/shows/show.aspx?sh=MUSNIGH27",
+    "bookingLabel": "官方购票",
+    "access": "Coliseum Theatre, Rooty Hill。无障碍座位请提前向场馆确认。",
+    "image": "https://coliseumtheatre.com.au/wp-content/uploads/2026/10/MOTN_Coliseum-Theatre-Event-Hero-Homepage-Carousel-1920-X1080.jpg",
+    "imageSource": "https://coliseumtheatre.com.au/whats-on/music-of-the-night/",
+    "imageCredit": "官方宣传图 · Coliseum Theatre",
+    "evidenceUrls": [
+      "https://coliseumtheatre.com.au/whats-on/music-of-the-night/",
+      "https://coliseumtheatre.com.au/whats-on/",
+      "https://coliseumtheatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-07-31",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-01",
+    "sessionsComplete": true,
+    "schedule": "Coliseum Theatre, Rooty Hill · 场馆列出的逐场开演时间。"
   }
 ]);

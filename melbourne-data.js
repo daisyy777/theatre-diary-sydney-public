@@ -19929,3 +19929,4712 @@ Object.assign(MELBOURNE_SHOWS.find(show => show.id === "figaro-horti-vo"), {
   "bookingNote": "Victorian Opera’s current programme lists Ballarat and the Playhouse. Please confirm the March dates at Horti Hall with the box office before making plans.",
   "bookingNoteZh": "维多利亚歌剧院目前的节目表只列出巴拉瑞特和墨尔本艺术中心 Playhouse 的演出。计划前往 Horti Hall 观看三月场次前，请先向票房确认。"
 });
+
+// 1 January 2027 · Melbourne International Comedy Festival and local theatre updates
+MELBOURNE_VENUES.push(...[
+  {
+    "id": "mel-comics-lounge",
+    "name": "The Comic's Lounge",
+    "area": "North Melbourne",
+    "address": "26 Errol Street, North Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/dilruk-jayasinha/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-basement-comedy",
+    "name": "Basement Comedy Club (Morris House)",
+    "area": "Melbourne CBD",
+    "address": "120 Exhibition Street, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/luke-heggie/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-cardinia",
+    "name": "Cardinia Cultural Centre",
+    "area": "Pakenham",
+    "address": "40 Lakeside Boulevard, Pakenham VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-clocktower",
+    "name": "Clocktower Centre",
+    "area": "Moonee Ponds",
+    "address": "750 Mt Alexander Road, Moonee Ponds VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-plenty-ranges",
+    "name": "Plenty Ranges Arts & Convention Centre",
+    "area": "South Morang",
+    "address": "35 Ferres Boulevard, South Morang VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-ringwood",
+    "name": "George Wood Performing Arts Centre",
+    "area": "Ringwood",
+    "address": "Yarra Valley Grammar, Gate A, 84-90 Kalinda Road, Ringwood VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-town-hall",
+    "name": "Melbourne Town Hall",
+    "area": "Melbourne CBD",
+    "address": "100 Swanston Street, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/mel-buttle-well-sorry-i-asked/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-hamer-hall",
+    "name": "Arts Centre Melbourne - Hamer Hall",
+    "area": "Southbank",
+    "address": "100 St Kilda Road, Southbank VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-qvwc",
+    "name": "Underground Comedy (Queen Victoria Women's Centre)",
+    "area": "Melbourne CBD",
+    "address": "210 Lonsdale Street, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/red-dog-gangster/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-storyville",
+    "name": "Storyville Melbourne",
+    "area": "Melbourne CBD",
+    "address": "185 Lonsdale Street, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/lauren-edwards-and-the-bermuda-triangle/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-qt",
+    "name": "QT Melbourne",
+    "area": "Melbourne CBD",
+    "address": "133 Russell Street, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/a-beginner-s-guide-to-the-universe/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-carlton-club",
+    "name": "The Carlton Club",
+    "area": "Melbourne CBD",
+    "address": "193 Bourke Street, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/best-of-pals/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-greek",
+    "name": "The Greek",
+    "area": "Melbourne CBD",
+    "address": "168 Lonsdale Street, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/nonna-and-yiayia-live-on-stage/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-ballers",
+    "name": "Ballers Clubhouse",
+    "area": "Melbourne CBD",
+    "address": "2 Coverlid Place, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-coopers-inn",
+    "name": "Coopers Inn",
+    "area": "Melbourne CBD",
+    "address": "282 Exhibition Street, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-acmi",
+    "name": "ACMI",
+    "area": "Melbourne CBD",
+    "address": "Fed Square, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/winni-wizard-and-the-lost-bottom/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-chinese-museum",
+    "name": "Chinese Museum",
+    "area": "Melbourne CBD",
+    "address": "22 Cohen Place, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/burlesque-show/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-swiss",
+    "name": "Swiss Club",
+    "area": "Melbourne CBD",
+    "address": "89 Flinders Lane, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/the-price-is-white/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  },
+  {
+    "id": "mel-victoria-hotel",
+    "name": "The Victoria Hotel",
+    "area": "Melbourne CBD",
+    "address": "215 Little Collins Street, Melbourne VIC",
+    "url": "https://www.comedyfestival.com.au/browse-shows/japan-brain/",
+    "programme": "https://www.comedyfestival.com.au/browse-shows/",
+    "note": "Melbourne International Comedy Festival venue. See the event listing for room and access details."
+  }
+]);
+Object.assign(MELBOURNE_VENUE_NOTES_ZH, {
+  "mel-comics-lounge": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-basement-comedy": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-cardinia": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-clocktower": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-plenty-ranges": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-ringwood": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-town-hall": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-hamer-hall": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-qvwc": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-storyville": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-qt": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-carlton-club": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-greek": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-ballers": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-coopers-inn": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-acmi": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-chinese-museum": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-swiss": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。",
+  "mel-victoria-hotel": "墨尔本国际喜剧节演出场地。请在节目页确认具体演出厅与无障碍设施。"
+});
+MELBOURNE_SHOWS.push(...[
+  {
+    "id": "dilruk-jayasinha-micf-2027",
+    "title": "Dilruk Jayasinha — I Stand Corrected",
+    "company": "Dilruk Jayasinha",
+    "venue": "mel-comics-lounge",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-11",
+    "source": "https://www.comedyfestival.com.au/browse-shows/dilruk-jayasinha/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/dilruk-jayasinha/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/znqj3grs/25595-carouselcrop-hero.jpg?width=768&height=435&v=1dd80cc55e1d490&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/dilruk-jayasinha/",
+    "desc": "Dilruk Jayasinha moved from a Melbourne flat to a beach house in Mandurah. With sharks for neighbours, he looks again at what he thought he knew about relationships, mental health and his troublesome back.",
+    "descZh": "迪尔鲁克从墨尔本的公寓搬到曼杜拉的海滨小屋，和鲨鱼做了邻居。谈起感情、心理健康和老犯毛病的后背，他发现自己过去说过的话有不少得收回。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/dilruk-jayasinha/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/dilruk-jayasinha/",
+    "calendarCheckedAt": "2027-01-01T01:08:28.733743+00:00",
+    "priceText": "A$25–39",
+    "duration": "60 min",
+    "bookingNote": "Entry restricted to ages 18+.",
+    "bookingNoteZh": "仅限年满 18 岁的观众。"
+  },
+  {
+    "id": "luke-heggie-micf-2027",
+    "title": "Luke Heggie — Relic",
+    "company": "Luke Heggie",
+    "venue": "mel-basement-comedy",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-24",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/luke-heggie/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/luke-heggie/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/z15ncp5n/19332-carouselcrop-hero.jpg?width=768&height=435&v=1dd54897f986750&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/luke-heggie/",
+    "desc": "Luke Heggie tries to keep up with the times without giving up the old-fashioned insults he loves. His solution is an hour of barbed stand-up about the perils of staying relevant.",
+    "descZh": "卢克·赫吉既想跟上时代，又舍不得那些早已过时的挖苦话。他用一小时的单口喜剧，调侃自己为免被时代抛下所做的种种努力。",
+    "sessions": [
+      [
+        "2027-03-24",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-03-25",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-03-26",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "17:20",
+        ""
+      ],
+      [
+        "2027-03-29",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "17:20",
+        ""
+      ],
+      [
+        "2027-04-05",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "17:20",
+        ""
+      ],
+      [
+        "2027-04-12",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "17:20",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/luke-heggie/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/luke-heggie/",
+    "calendarCheckedAt": "2027-01-01T01:08:35.533891+00:00",
+    "priceText": "A$31.50–35.50",
+    "duration": "60 min",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "jimeoin-bunjil-micf-2027",
+    "title": "Jimeoin — Ballyhoo",
+    "company": "Jimeoin",
+    "venue": "mel-bunjil",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-02",
+    "end": "2027-04-02",
+    "source": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/refolobv/19357-carouselcrop-hero.jpg?width=768&height=435&v=1dd5ca691619180&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "desc": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "descZh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sessions": [
+      [
+        "2027-04-02",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "calendarCheckedAt": "2027-01-01T01:08:42.584165+00:00",
+    "priceText": "A$64–69",
+    "duration": "75 min",
+    "bookingNote": "Select Bunjil Place on the festival page.",
+    "bookingNoteZh": "请在喜剧节购票页选择 Bunjil Place。"
+  },
+  {
+    "id": "jimeoin-cardinia-micf-2027",
+    "title": "Jimeoin — Ballyhoo",
+    "company": "Jimeoin",
+    "venue": "mel-cardinia",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-03",
+    "end": "2027-04-03",
+    "source": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/refolobv/19357-carouselcrop-hero.jpg?width=768&height=435&v=1dd5ca691619180&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "desc": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "descZh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sessions": [
+      [
+        "2027-04-03",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "calendarCheckedAt": "2027-01-01T01:08:42.584165+00:00",
+    "priceText": "A$64–69",
+    "duration": "75 min",
+    "bookingNote": "Select Cardinia Cultural Centre on the festival page.",
+    "bookingNoteZh": "请在喜剧节购票页选择 Cardinia Cultural Centre。"
+  },
+  {
+    "id": "jimeoin-clocktower-micf-2027",
+    "title": "Jimeoin — Ballyhoo",
+    "company": "Jimeoin",
+    "venue": "mel-clocktower",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-10",
+    "end": "2027-04-10",
+    "source": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/refolobv/19357-carouselcrop-hero.jpg?width=768&height=435&v=1dd5ca691619180&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "desc": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "descZh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sessions": [
+      [
+        "2027-04-10",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "calendarCheckedAt": "2027-01-01T01:08:42.584165+00:00",
+    "priceText": "A$64–69",
+    "duration": "75 min",
+    "bookingNote": "Select Clocktower Centre on the festival page.",
+    "bookingNoteZh": "请在喜剧节购票页选择 Clocktower Centre。"
+  },
+  {
+    "id": "jimeoin-plenty-ranges-micf-2027",
+    "title": "Jimeoin — Ballyhoo",
+    "company": "Jimeoin",
+    "venue": "mel-plenty-ranges",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-11",
+    "end": "2027-04-11",
+    "source": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/refolobv/19357-carouselcrop-hero.jpg?width=768&height=435&v=1dd5ca691619180&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "desc": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "descZh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sessions": [
+      [
+        "2027-04-11",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "calendarCheckedAt": "2027-01-01T01:08:42.584165+00:00",
+    "priceText": "A$64–69",
+    "duration": "75 min",
+    "bookingNote": "Select Plenty Ranges Arts & Convention Centre on the festival page.",
+    "bookingNoteZh": "请在喜剧节购票页选择 Plenty Ranges Arts & Convention Centre。"
+  },
+  {
+    "id": "jimeoin-ringwood-micf-2027",
+    "title": "Jimeoin — Ballyhoo",
+    "company": "Jimeoin",
+    "venue": "mel-ringwood",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-17",
+    "end": "2027-04-17",
+    "source": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/refolobv/19357-carouselcrop-hero.jpg?width=768&height=435&v=1dd5ca691619180&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "desc": "A passing thought, a change of expression and a detour into the absurd. Jimeoin turns small observations about daily life into physical comedy, leaving room for the unexpected.",
+    "descZh": "一个闪过的念头、一瞬间的表情变化，就让寻常小事变得荒唐。Jimeoin 把日常观察融进肢体喜剧，随时可能即兴拐个弯。",
+    "sessions": [
+      [
+        "2027-04-17",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/jimeoin-ballyhoo/",
+    "calendarCheckedAt": "2027-01-01T01:08:42.584165+00:00",
+    "priceText": "A$64–69",
+    "duration": "75 min",
+    "bookingNote": "Select George Wood Performing Arts Centre on the festival page.",
+    "bookingNoteZh": "请在喜剧节购票页选择 George Wood Performing Arts Centre。"
+  },
+  {
+    "id": "lewis-garnham-micf-2027",
+    "title": "Lewis Garnham — Can They Just Be Moments",
+    "company": "Lewis Garnham",
+    "venue": "mel-basement-comedy",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/lewis-garnham-can-they-just-be-moments/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/lewis-garnham-can-they-just-be-moments/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/lg5n1xuz/19555-carouselcrop-hero.jpg?width=768&height=435&v=1dd5ca6926e94b0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/lewis-garnham-can-they-just-be-moments/",
+    "desc": "Lewis Garnham wants to take a walk without counting his steps. He asks what happens to loneliness and stress when every spare moment becomes another chance to improve yourself.",
+    "descZh": "刘易斯想散一次不用计步的步。当每一刻空闲都成了自我提升的机会，他开始追问，这种生活又给孤独和压力留下了多少空间。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-03-26",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "20:50",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "19:50",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/lewis-garnham-can-they-just-be-moments/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/lewis-garnham-can-they-just-be-moments/",
+    "calendarCheckedAt": "2027-01-01T01:08:49.154057+00:00",
+    "priceText": "A$32–37",
+    "duration": "60 min",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "the-gala-micf-2027",
+    "title": "The Gala",
+    "company": "Melbourne International Comedy Festival",
+    "venue": "mel-palais",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-17",
+    "end": "2027-03-17",
+    "source": "https://www.comedyfestival.com.au/browse-shows/the-gala/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/the-gala/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/bsgf1cwj/19386-carouselcrop-hero.jpg?width=768&height=435&v=1dd5f0218724c20&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/the-gala/",
+    "desc": "More than twenty comedians each bring five minutes of material to the Palais Theatre. This festival benefit raises funds for Oxfam Australia’s work against poverty.",
+    "descZh": "二十多位喜剧演员轮番登上帕莱剧院的舞台，每人拿出五分钟的拿手段子，为澳大利亚乐施会的扶贫项目筹款。",
+    "sessions": [
+      [
+        "2027-03-17",
+        "19:30",
+        "Filmed",
+        "现场录制"
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/the-gala/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/the-gala/",
+    "calendarCheckedAt": "2027-01-01T01:08:55.465781+00:00",
+    "priceText": "A$79–199",
+    "duration": "150 min"
+  },
+  {
+    "id": "mel-buttle-micf-2027",
+    "title": "Mel Buttle — Well, Sorry I Asked!",
+    "company": "Mel Buttle",
+    "venue": "mel-town-hall",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-04",
+    "source": "https://www.comedyfestival.com.au/browse-shows/mel-buttle-well-sorry-i-asked/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/mel-buttle-well-sorry-i-asked/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/dwik3rgo/19426-carouselcrop-hero.jpg?width=768&height=435&v=1dd5fcb3ba5bbe0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/mel-buttle-well-sorry-i-asked/",
+    "desc": "Mel Buttle has questions about perimenopause, the band East 17 and the price of broccolini. Her new stand-up hour follows those thoughts to some very dry conclusions.",
+    "descZh": "从围绝经期聊到英国男团 East 17，梅尔·巴特尔还有个疑问，西兰花苗是不是贵得离谱？她用一贯的冷幽默追究这些看似毫不相干的小事。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-27",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-28",
+        "18:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-30",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "18:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/mel-buttle-well-sorry-i-asked/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/mel-buttle-well-sorry-i-asked/",
+    "calendarCheckedAt": "2027-01-01T01:09:01.937279+00:00",
+    "priceText": "A$26–49",
+    "duration": "60 min",
+    "space": "Melb Town Hall - Lower Town Hall"
+  },
+  {
+    "id": "guy-montgomery-athenaeum-micf-2027",
+    "title": "Guy Montgomery — What Do People Do All Day?",
+    "company": "Guy Montgomery",
+    "venue": "mel-athenaeum",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/wiqlg3wg/20743-carouselcrop-hero.jpg?width=768&height=435&v=1dd6bdbbb16daf0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "desc": "Guy Montgomery can account for waking up and going to bed. In between lies a mystery. He takes a comic inventory of the things he and everyone else do to fill a day.",
+    "descZh": "盖伊·蒙哥马利能确定自己每天醒来，也会按时睡觉。可中间那段时间去了哪里？他把自己和旁人打发一天的方式逐一拿出来盘点。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "19:45",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "calendarCheckedAt": "2027-01-01T01:09:14.752902+00:00",
+    "priceText": "A$40.90–51",
+    "duration": "60 min",
+    "space": "Athenaeum Theatre One",
+    "bookingNote": "Select Athenaeum Theatre One on the festival page.",
+    "bookingNoteZh": "请在喜剧节购票页选择 Athenaeum Theatre One。"
+  },
+  {
+    "id": "guy-montgomery-hamer-hall-micf-2027",
+    "title": "Guy Montgomery — What Do People Do All Day?",
+    "company": "Guy Montgomery",
+    "venue": "mel-hamer-hall",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "source": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/wiqlg3wg/20743-carouselcrop-hero.jpg?width=768&height=435&v=1dd6bdbbb16daf0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "desc": "Guy Montgomery can account for waking up and going to bed. In between lies a mystery. He takes a comic inventory of the things he and everyone else do to fill a day.",
+    "descZh": "盖伊·蒙哥马利能确定自己每天醒来，也会按时睡觉。可中间那段时间去了哪里？他把自己和旁人打发一天的方式逐一拿出来盘点。",
+    "sessions": [
+      [
+        "2027-04-08",
+        "18:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/what-do-people-do-all-day/",
+    "calendarCheckedAt": "2027-01-01T01:09:14.752902+00:00",
+    "priceText": "A$45.90",
+    "duration": "60 min",
+    "bookingNote": "Select Arts Centre Melbourne - Hamer Hall on the festival page.",
+    "bookingNoteZh": "请在喜剧节购票页选择 Arts Centre Melbourne - Hamer Hall。"
+  },
+  {
+    "id": "amy-ruffle-micf-2027",
+    "title": "Amy Ruffle — Vampire",
+    "company": "Amy Ruffle",
+    "venue": "mel-fringe-theory-bar",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-07",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/vampire/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/vampire/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/5tif12ps/19435-carouselcrop-hero.jpg?width=768&height=435&v=1dd6c5debfbf7e0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/vampire/",
+    "desc": "Amy Ruffle revisits her debut comedy hour in an encore about brains, bodies and the worst possible place to find a burrito.",
+    "descZh": "艾米·拉夫尔带着首部个人喜剧重返舞台，话题从大脑和身体一路聊到最不该发现墨西哥卷饼的地方。",
+    "sessions": [
+      [
+        "2027-04-07",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:15",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "19:15",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/vampire/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/vampire/",
+    "calendarCheckedAt": "2027-01-01T01:09:21.417340+00:00",
+    "priceText": "A$27–30",
+    "duration": "55 min",
+    "space": "Theory Bar - Screening Room",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "pauline-hamster-micf-2027",
+    "title": "Pauline Hamster — Red Dog Gangster",
+    "company": "Pauline Hamster",
+    "venue": "mel-qvwc",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/red-dog-gangster/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/red-dog-gangster/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/cqsfpp32/19719-carouselcrop-hero.jpg?width=768&height=435&v=1dd6c5dedf3f750&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/red-dog-gangster/",
+    "desc": "Pauline Hamster brings her online persona into the room for a live mix of political rants, songs and guest appearances.",
+    "descZh": "保琳·哈姆斯特把网上的喜剧角色搬进现场，穿插政治吐槽、招牌歌曲和嘉宾表演。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "21:05",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-07",
+        "21:05",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-08",
+        "21:05",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "21:05",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "21:05",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "21:05",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "21:05",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "21:05",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "21:05",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "21:05",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "21:05",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "21:05",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/red-dog-gangster/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/red-dog-gangster/",
+    "calendarCheckedAt": "2027-01-01T01:09:27.858204+00:00",
+    "priceText": "A$22.50–29.50",
+    "duration": "50 min",
+    "space": "Underground Comedy (Queen Victoria Women's Centre) - Wayi Djerring"
+  },
+  {
+    "id": "lauren-edwards-micf-2027",
+    "title": "Lauren Edwards — ...and The Bermuda Triangle",
+    "company": "Lauren Edwards",
+    "venue": "mel-storyville",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/lauren-edwards-and-the-bermuda-triangle/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/lauren-edwards-and-the-bermuda-triangle/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/jvobjnl4/19686-carouselcrop-hero.jpg?width=768&height=435&v=1dd6c5df3525340&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/lauren-edwards-and-the-bermuda-triangle/",
+    "desc": "Lauren Edwards once worked in the Bermuda Triangle, a ride at Sea World on the Gold Coast. Malfunctioning mechanical aliens and big ambitions feature in her comic return to the theme park.",
+    "descZh": "劳伦曾在百慕大三角工作，那是黄金海岸海洋世界的一项游乐设施。她带观众重返这段青春往事，回忆远大抱负和动不动就罢工的机械外星人。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "21:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-07",
+        "21:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-08",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/lauren-edwards-and-the-bermuda-triangle/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/lauren-edwards-and-the-bermuda-triangle/",
+    "calendarCheckedAt": "2027-01-01T01:09:34.265165+00:00",
+    "priceText": "A$15–32",
+    "duration": "55 min",
+    "bookingNote": "Entry restricted to ages 18+.",
+    "bookingNoteZh": "仅限年满 18 岁的观众。"
+  },
+  {
+    "id": "business-womens-luncheon-micf-2027",
+    "title": "Sarah Bartolo & Lauren Edwards — Business Women's Luncheon: Level Up For Success!",
+    "company": "Sarah Bartolo & Lauren Edwards",
+    "venue": "mel-qvwc",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-30",
+    "end": "2027-04-04",
+    "source": "https://www.comedyfestival.com.au/browse-shows/business-women-s-luncheon-level-up-for-success/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/business-women-s-luncheon-level-up-for-success/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/spen5pqh/19694-carouselcrop-hero.jpg?width=768&height=435&v=1dd6d2704821910&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/business-women-s-luncheon-level-up-for-success/",
+    "desc": "Deidre and Pam are here to turn you into the boss of your own business. Sarah Bartolo and Lauren Edwards send up the promises of empowerment and easy money at a motivational seminar.",
+    "descZh": "黛德丽和帕姆要教你当老板。莎拉和劳伦把励志讲座演成一场骗局，拿那些让人重获自信、轻松致富的承诺开涮。",
+    "sessions": [
+      [
+        "2027-03-30",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "18:20",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/business-women-s-luncheon-level-up-for-success/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/business-women-s-luncheon-level-up-for-success/",
+    "calendarCheckedAt": "2027-01-01T01:09:40.678960+00:00",
+    "priceText": "A$20–35",
+    "duration": "50 min",
+    "space": "Underground Comedy (Queen Victoria Women's Centre) - Millarri Murnmut",
+    "bookingNote": "Entry restricted to ages 18+.",
+    "bookingNoteZh": "仅限年满 18 岁的观众。"
+  },
+  {
+    "id": "nicole-gulasekharam-micf-2027",
+    "title": "Nicole 'Niccy G' Gulasekharam — Don't Overthink It",
+    "company": "Nicole 'Niccy G' Gulasekharam",
+    "venue": "mel-qvwc",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/don-t-overthink-it/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/don-t-overthink-it/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/e04h5por/21312-carouselcrop-hero.jpg?width=768&height=435&v=1dd8c963659f0f0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/don-t-overthink-it/",
+    "desc": "When Nicole’s mother tells her she thinks too much, Nicole gives the matter plenty of thought. A family observation becomes the starting point for her stand-up show.",
+    "descZh": "母亲说妮可最大的问题是想得太多。听了这句话，妮可又认真想了很久。这场单口喜剧就从母女之间的这句闲话讲起。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "18:20",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "18:20",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/don-t-overthink-it/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/don-t-overthink-it/",
+    "calendarCheckedAt": "2027-01-01T01:09:46.978233+00:00",
+    "priceText": "A$25–35",
+    "duration": "60 min",
+    "space": "Underground Comedy (Queen Victoria Women's Centre) - Millarri Murnmut"
+  },
+  {
+    "id": "beginners-guide-universe-micf-2027",
+    "title": "AJ Lamarque & Dr Kirsten Banks — A Beginner's Guide to the Universe",
+    "company": "AJ Lamarque & Dr Kirsten Banks",
+    "venue": "mel-qt",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-04",
+    "source": "https://www.comedyfestival.com.au/browse-shows/a-beginner-s-guide-to-the-universe/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/a-beginner-s-guide-to-the-universe/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/fgsfkwlo/20032-carouselcrop-hero.jpg?width=768&height=435&v=1dd6d2706b39f10&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/a-beginner-s-guide-to-the-universe/",
+    "desc": "Comedian AJ Lamarque and Dr Kirsten Banks tackle black holes, time travel and the possibility of alien life in a comic tour of astronomy.",
+    "descZh": "喜剧演员 AJ Lamarque 与天文学家 Kirsten Banks 博士带观众畅游宇宙，从黑洞聊到时间旅行，还要探讨外星生命究竟存不存在。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "18:15",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "17:15",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "17:15",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/a-beginner-s-guide-to-the-universe/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/a-beginner-s-guide-to-the-universe/",
+    "calendarCheckedAt": "2027-01-01T01:09:53.494244+00:00",
+    "priceText": "A$32–37",
+    "duration": "60 min",
+    "space": "QT Melbourne - Paramount Room"
+  },
+  {
+    "id": "ashley-apap-micf-2027",
+    "title": "Ashley Apap — Well Spent",
+    "company": "Ashley Apap",
+    "venue": "mel-fringe-theory-bar",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-24",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/well-spent/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/well-spent/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/eegfhgso/19824-carouselcrop-hero.jpg?width=768&height=435&v=1dd6df039ef0fd0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/well-spent/",
+    "desc": "If you had all the time in the world, what would you do with it? Ashley Apap turns that question into an hour of comedy about paying attention to the present.",
+    "descZh": "假如有用不完的时间，你会拿它来做什么？阿什莉·阿帕普用一小时的喜剧，让观众留意眼下正在度过的每一刻。",
+    "sessions": [
+      [
+        "2027-03-24",
+        "17:45",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-25",
+        "17:45",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "16:45",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "16:45",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "16:45",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "17:45",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "16:45",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/well-spent/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/well-spent/",
+    "calendarCheckedAt": "2027-01-01T01:10:00.163558+00:00",
+    "priceText": "A$20–28",
+    "duration": "60 min",
+    "space": "Theory Bar - Screening Room",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "best-of-pals-micf-2027",
+    "title": "Samantha Hannah & Lesa MacLeod-Whiting — Best of Pals",
+    "company": "Samantha Hannah & Lesa MacLeod-Whiting",
+    "venue": "mel-carlton-club",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-13",
+    "end": "2027-04-17",
+    "source": "https://www.comedyfestival.com.au/browse-shows/best-of-pals/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/best-of-pals/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/kuwnjn41/20222-carouselcrop-hero.jpg?width=768&height=435&v=1dd6df03df68e50&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/best-of-pals/",
+    "desc": "Samantha Hannah and Lesa MacLeod-Whiting step away from the microphones of their podcast Are We Pals? to share a live stand-up bill.",
+    "descZh": "播客《Are We Pals?》的两位主持人萨曼莎与莱莎走出录音室，在同一个舞台上轮番表演单口喜剧。",
+    "sessions": [
+      [
+        "2027-04-13",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "18:15",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "18:15",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/best-of-pals/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/best-of-pals/",
+    "calendarCheckedAt": "2027-01-01T01:10:06.634054+00:00",
+    "priceText": "A$15–29",
+    "duration": "50 min",
+    "space": "The Carlton Club - Level 1",
+    "bookingNote": "Entry restricted to ages 18+.",
+    "bookingNoteZh": "仅限年满 18 岁的观众。"
+  },
+  {
+    "id": "noni-field-micf-2027",
+    "title": "Noni Field — Stage Hog",
+    "company": "Noni Field",
+    "venue": "mel-qvwc",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-11",
+    "source": "https://www.comedyfestival.com.au/browse-shows/stage-hog/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/stage-hog/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/hgobmhh5/20553-carouselcrop-hero.jpg?width=768&height=435&v=1dd6df03fcf9410&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/stage-hog/",
+    "desc": "In the near future, a theatrical police officer takes a rookie under her wing. Noni Field plays the officer in a character comedy about life on the force.",
+    "descZh": "在不远的将来，一名戏瘾十足的警察带着新手入行。诺妮·菲尔德扮演这位师傅，用角色喜剧揭开警队生活中荒诞又严酷的一面。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:40",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/stage-hog/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/stage-hog/",
+    "calendarCheckedAt": "2027-01-01T01:10:13.145271+00:00",
+    "priceText": "A$25.50–32",
+    "duration": "50 min",
+    "space": "Underground Comedy (Queen Victoria Women's Centre) - Millarri Murnmut"
+  },
+  {
+    "id": "nonna-and-yiayia-micf-2027",
+    "title": "Nonna and Yiayia Live on Stage",
+    "company": "George Kapiniaris and James Liotta",
+    "venue": "mel-greek",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-03-28",
+    "source": "https://www.comedyfestival.com.au/browse-shows/nonna-and-yiayia-live-on-stage/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/nonna-and-yiayia-live-on-stage/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/xtkbzitg/20183-carouselcrop-hero.jpg?width=768&height=435&v=1dd6df04102e3f0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/nonna-and-yiayia-live-on-stage/",
+    "desc": "George Kapiniaris and James Liotta bring an Italian nonna and a Greek yiayia together on stage to trade stories and compare family traditions.",
+    "descZh": "乔治和詹姆斯分别化身意大利奶奶和希腊奶奶，两位老人同台聊家常，比较各自家里的规矩。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "19:50",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "18:50",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/nonna-and-yiayia-live-on-stage/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/nonna-and-yiayia-live-on-stage/",
+    "calendarCheckedAt": "2027-01-01T01:10:19.454009+00:00",
+    "priceText": "A$30–40",
+    "duration": "60 min",
+    "space": "The Greek - Mezzanine"
+  },
+  {
+    "id": "freddie-arthur-micf-2027",
+    "title": "Freddie Arthur — Freddie or Not",
+    "company": "Freddie Arthur",
+    "venue": "mel-fringe-theory-bar",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-24",
+    "end": "2027-04-04",
+    "source": "https://www.comedyfestival.com.au/browse-shows/freddie-or-not/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/freddie-or-not/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/x1cez0sr/21027-carouselcrop-hero.jpg?width=768&height=435&v=1dd6df043991f30&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/freddie-or-not/",
+    "desc": "Freddie Arthur discovers that another comedian has released a diss track about her private life. She takes to the stage to tell her side of the story.",
+    "descZh": "弗雷迪发现一位喜剧同行把她的私生活写成了一首嘲讽说唱。现在轮到她登台，讲讲自己眼中的那段经历。",
+    "sessions": [
+      [
+        "2027-03-24",
+        "20:15",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-25",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-03-26",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "19:15",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "19:15",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/freddie-or-not/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/freddie-or-not/",
+    "calendarCheckedAt": "2027-01-01T01:10:25.786007+00:00",
+    "priceText": "A$20–30",
+    "duration": "55 min",
+    "space": "Theory Bar - Screening Room",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "jez-watts-ballers-micf-2027",
+    "title": "Jez Watts — Animal Magnetism",
+    "company": "Jez Watts",
+    "venue": "mel-ballers",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/cv0nljcl/21380-carouselcrop-hero.jpg?width=768&height=435&v=1dd6df0450be910&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "desc": "Jez Watts looks at the odd things people will do for the animals they love and for the people who love those animals.",
+    "descZh": "杰兹·沃茨聊起人们为心爱的动物做过的怪事，也聊那些爱上动物迷的人，日子过得有多热闹。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "19:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "calendarCheckedAt": "2027-01-01T01:10:32.203323+00:00",
+    "priceText": "A$15–27",
+    "duration": "50 min",
+    "bookingNote": "Entry restricted to ages 18+. Select Ballers Clubhouse on the festival page.",
+    "bookingNoteZh": "仅限年满 18 岁的观众。请在喜剧节购票页选择 Ballers Clubhouse。"
+  },
+  {
+    "id": "jez-watts-fringe-bard-s-apothecary-micf-2027",
+    "title": "Jez Watts — Animal Magnetism",
+    "company": "Jez Watts",
+    "venue": "mel-fringe-bard-s-apothecary",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-24",
+    "end": "2027-04-03",
+    "source": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/cv0nljcl/21380-carouselcrop-hero.jpg?width=768&height=435&v=1dd6df0450be910&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "desc": "Jez Watts looks at the odd things people will do for the animals they love and for the people who love those animals.",
+    "descZh": "杰兹·沃茨聊起人们为心爱的动物做过的怪事，也聊那些爱上动物迷的人，日子过得有多热闹。",
+    "sessions": [
+      [
+        "2027-03-24",
+        "20:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-25",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-26",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-29",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/jez-watts-animal-magnetism/",
+    "calendarCheckedAt": "2027-01-01T01:10:32.203323+00:00",
+    "priceText": "A$15–27",
+    "duration": "50 min",
+    "bookingNote": "Entry restricted to ages 18+. Select Bard's Apothecary on the festival page.",
+    "bookingNoteZh": "仅限年满 18 岁的观众。请在喜剧节购票页选择 Bard's Apothecary。"
+  },
+  {
+    "id": "josh-glanc-micf-2027",
+    "title": "Josh Glanc — The Race Car Musical",
+    "company": "Josh Glanc",
+    "venue": "mel-motley-bauhaus",
+    "scale": "独立制作",
+    "genre": "音乐剧",
+    "start": "2027-04-05",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/josh-glanc-the-race-car-musical/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/josh-glanc-the-race-car-musical/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/uttb22b4/20631-carouselcrop-hero.jpg?width=768&height=435&v=1dd704bbdb61db0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/josh-glanc-the-race-car-musical/",
+    "desc": "Josh Glanc has written a musical about motor racing. With Connor Morel beside him, he also turns the process of making that musical into part of the show.",
+    "descZh": "乔什写了一部赛车音乐剧。他与康纳一起演出，还把自己构思和排练这部音乐剧的过程也搬上了台。",
+    "sessions": [
+      [
+        "2027-04-05",
+        "20:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-06",
+        "20:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-07",
+        "20:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-08",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-12",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "20:30",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/josh-glanc-the-race-car-musical/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/josh-glanc-the-race-car-musical/",
+    "calendarCheckedAt": "2027-01-01T01:10:38.140483+00:00",
+    "priceText": "A$25–50",
+    "duration": "75 min",
+    "space": "The Motley Bauhaus - Theatrette",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "bell-woolley-micf-2027",
+    "title": "Bell Woolley — Unsolicited",
+    "company": "Bell Woolley",
+    "venue": "mel-fringe-keeper-brewing",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-01",
+    "end": "2027-04-03",
+    "source": "https://www.comedyfestival.com.au/browse-shows/unsolicited/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/unsolicited/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/r0tn2esz/20902-carouselcrop-hero.jpg?width=768&height=435&v=1dd704bc1f3ee70&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/unsolicited/",
+    "desc": "Bell Woolley tries to survive office life and get a full night of sleep while everyone else offers advice. In this stand-up set, she gives a few unsolicited opinions of her own.",
+    "descZh": "贝尔只想应付好办公室里的事，再睡足八个钟头。偏偏身边人人都有建议，于是她也决定在台上发表几句没人问过的意见。",
+    "sessions": [
+      [
+        "2027-04-01",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "20:15",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/unsolicited/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/unsolicited/",
+    "calendarCheckedAt": "2027-01-01T01:10:50.552437+00:00",
+    "priceText": "A$15–27",
+    "duration": "50 min",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "tegan-higginbotham-micf-2027",
+    "title": "Tegan Higginbotham — Follow That Turtle!",
+    "company": "Tegan Higginbotham",
+    "venue": "mel-qvwc",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/follow-that-turtle/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/follow-that-turtle/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/o15fupaj/19727-carouselcrop-hero.jpg?width=768&height=435&v=1dd7114ee14ad40&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/follow-that-turtle/",
+    "desc": "Tegan Higginbotham said yes to the wrong opportunity. In a stand-up account of what unravelled next, she revisits the choices people make in pursuit of a dream.",
+    "descZh": "蒂根答应了一个本该拒绝的邀约，生活从此乱了套。她用单口喜剧重走那条追梦路，回想自己为什么会在关键时刻点头。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-27",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-28",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-30",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/follow-that-turtle/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/follow-that-turtle/",
+    "calendarCheckedAt": "2027-01-01T01:10:57.293017+00:00",
+    "priceText": "A$25–35",
+    "duration": "55 min",
+    "space": "Underground Comedy (Queen Victoria Women's Centre) - Djirringu"
+  },
+  {
+    "id": "bron-lewis-micf-2027",
+    "title": "Bron Lewis — Brutal",
+    "company": "Bron Lewis",
+    "venue": "mel-athenaeum",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-24",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/brutal/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/brutal/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/cdcjyis0/20577-carouselcrop-hero.jpg?width=768&height=435&v=1dd7114f6cfa1b0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/brutal/",
+    "desc": "Bron Lewis spends her days holding back what she really wants to say to her family and friends. On stage she lets the sharpest of those thoughts out.",
+    "descZh": "孩子越来越会顶嘴，家里乱成一团，每次社交都让布朗筋疲力尽。白天忍住没说出口的那些刻薄话，到了台上终于能说个痛快。",
+    "sessions": [
+      [
+        "2027-03-24",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-25",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "18:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/brutal/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/brutal/",
+    "calendarCheckedAt": "2027-01-01T01:11:03.871187+00:00",
+    "priceText": "A$40.90–51",
+    "duration": "60 min",
+    "space": "Athenaeum Theatre One"
+  },
+  {
+    "id": "adrastea-jacobs-micf-2027",
+    "title": "Adrastea Jacobs — Damn Standing People!",
+    "company": "Adrastea Jacobs",
+    "venue": "mel-fringe-trainscendence-bio-cycle",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-12",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/damn-standing-people-2/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/damn-standing-people-2/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/m4ajkqzg/20147-carouselcrop-hero.jpg?width=768&height=435&v=1dd71754dc01850&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/damn-standing-people-2/",
+    "desc": "Adrastea Jacobs hosts a mock children’s lesson on disability, inaccessible public transport and the problem of strangers touching other people’s things. A sock puppet joins in.",
+    "descZh": "阿德拉斯蒂娅把舞台变成一间少儿课堂，带着袜子手偶聊残障用语、无障碍公交的难题，还有陌生人为什么总爱乱碰别人的东西。",
+    "sessions": [
+      [
+        "2027-04-12",
+        "19:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-13",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:00",
+        "Auslan interpreted",
+        "澳大利亚手语传译场"
+      ],
+      [
+        "2027-04-18",
+        "15:00",
+        "Relaxed performance",
+        "轻松场"
+      ],
+      [
+        "2027-04-18",
+        "19:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/damn-standing-people-2/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/damn-standing-people-2/",
+    "calendarCheckedAt": "2027-01-01T01:11:10.144330+00:00",
+    "priceText": "A$10–35",
+    "duration": "60 min",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "shrink-wrapped-micf-2027",
+    "title": "Shrink Wrapped: A Psychologist Analyses Comedians, Live",
+    "company": "Robyn Perkins",
+    "venue": "mel-storyville",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-23",
+    "end": "2027-04-04",
+    "source": "https://www.comedyfestival.com.au/browse-shows/shrink-wrapped-a-psychologist-analyses-comedians-live/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/shrink-wrapped-a-psychologist-analyses-comedians-live/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/slend1ry/20707-carouselcrop-hero.jpg?width=768&height=435&v=1dd71755ee919b0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/shrink-wrapped-a-psychologist-analyses-comedians-live/",
+    "desc": "Three comedians join a psychologist or therapist on stage. Robyn Perkins’ live format gives the audience a chance to hear what a practitioner makes of the comics’ stories.",
+    "descZh": "三名喜剧演员和一位心理学家或治疗师同台。观众一边听段子，一边听专业人士解读这些故事背后的想法。",
+    "sessions": [
+      [
+        "2027-03-23",
+        "19:45",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-24",
+        "19:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-03-25",
+        "19:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-03-26",
+        "19:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-03-27",
+        "18:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-03-28",
+        "18:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-03-29",
+        "19:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-03-30",
+        "19:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-03-31",
+        "19:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-04-01",
+        "19:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-04-02",
+        "19:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-04-03",
+        "18:45",
+        "Filmed",
+        "现场录制"
+      ],
+      [
+        "2027-04-04",
+        "18:45",
+        "Filmed",
+        "现场录制"
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/shrink-wrapped-a-psychologist-analyses-comedians-live/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/shrink-wrapped-a-psychologist-analyses-comedians-live/",
+    "calendarCheckedAt": "2027-01-01T01:11:22.783023+00:00",
+    "priceText": "A$27–30",
+    "duration": "60 min",
+    "bookingNote": "Entry restricted to ages 18+.",
+    "bookingNoteZh": "仅限年满 18 岁的观众。"
+  },
+  {
+    "id": "amna-bee-micf-2027",
+    "title": "Amna Bee — Sex, Death & Chkn Roll",
+    "company": "Amna Bee",
+    "venue": "mel-fringe-trainscendence-in-flight",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/sex-death-chkn-roll/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/sex-death-chkn-roll/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/robn24hq/21184-carouselcrop-hero.jpg?width=768&height=435&v=1dd71de2b512700&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/sex-death-chkn-roll/",
+    "desc": "Amna Bee, a divorced Pakistani woman without children, goes looking for joy while dating apps, social expectations and political hostility all try to tell her where she belongs.",
+    "descZh": "离异、没有孩子的巴基斯坦女性阿姆娜想给生活找点乐趣。约会软件、社会偏见和排外声浪却轮番来告诉她，她究竟该待在哪里。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-07",
+        "19:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-08",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/sex-death-chkn-roll/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/sex-death-chkn-roll/",
+    "calendarCheckedAt": "2027-01-01T01:11:28.974860+00:00",
+    "priceText": "A$20–30",
+    "duration": "55 min",
+    "space": "Trainscendence - In-Flight Entertainment",
+    "bookingNote": "Ages 16+ only. Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "仅限年满 16 岁的观众。未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "matt-stewart-bluestone-micf-2027",
+    "title": "Matt Stewart — Lapsed (Bluestone Room)",
+    "company": "Matt Stewart",
+    "venue": "mel-coopers-inn",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-29",
+    "end": "2027-04-05",
+    "source": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/cghjxt22/20483-carouselcrop-hero.jpg?width=768&height=435&v=1dd71de302f5670&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "desc": "Matt Stewart grew up Catholic and has a confession to make. He has drifted away from the church, leaving him with an hour’s worth of questions about faith and family life.",
+    "descZh": "马特在天主教家庭长大，如今却有一件事要告解。他已经渐渐远离教会，回头看儿时的信仰和家庭生活，难免有不少话想说。",
+    "sessions": [
+      [
+        "2027-03-29",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-05",
+        "19:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "calendarCheckedAt": "2027-01-01T01:11:35.327238+00:00",
+    "priceText": "A$20–26",
+    "duration": "50 min",
+    "space": "Coopers Inn 2 - Bluestone Room",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian. Select Coopers Inn 2 - Bluestone Room on the festival page.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。请在喜剧节购票页选择 Coopers Inn 2 - Bluestone Room。"
+  },
+  {
+    "id": "matt-stewart-heritage-micf-2027",
+    "title": "Matt Stewart — Lapsed (Heritage Room)",
+    "company": "Matt Stewart",
+    "venue": "mel-coopers-inn",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-24",
+    "end": "2027-04-04",
+    "source": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/cghjxt22/20483-carouselcrop-hero.jpg?width=768&height=435&v=1dd71de302f5670&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "desc": "Matt Stewart grew up Catholic and has a confession to make. He has drifted away from the church, leaving him with an hour’s worth of questions about faith and family life.",
+    "descZh": "马特在天主教家庭长大，如今却有一件事要告解。他已经渐渐远离教会，回头看儿时的信仰和家庭生活，难免有不少话想说。",
+    "sessions": [
+      [
+        "2027-03-24",
+        "19:10",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-25",
+        "19:10",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "19:10",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "19:10",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "19:10",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "19:10",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "19:10",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "19:10",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "19:10",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:10",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "19:10",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/lapsed/",
+    "calendarCheckedAt": "2027-01-01T01:11:35.327238+00:00",
+    "priceText": "A$20–30",
+    "duration": "50 min",
+    "space": "Coopers Inn 1 - Heritage Room",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian. Select Coopers Inn 1 - Heritage Room on the festival page.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。请在喜剧节购票页选择 Coopers Inn 1 - Heritage Room。"
+  },
+  {
+    "id": "rama-nicholas-micf-2027",
+    "title": "Rama Nicholas — Fairy Smut",
+    "company": "Rama Nicholas",
+    "venue": "mel-qvwc",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-04",
+    "source": "https://www.comedyfestival.com.au/browse-shows/rama-nicholas-in-fairy-smut/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/rama-nicholas-in-fairy-smut/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/rwadqfaz/21913-carouselcrop-hero.jpg?width=768&height=435&v=1dd71de38c00690&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/rama-nicholas-in-fairy-smut/",
+    "desc": "Rama Nicholas plays Thistle, an old fairy with a wicked imagination. Her bawdy fantasy puts warrior heroines, scheming villains and wisecracking dragons in the same adventure.",
+    "descZh": "拉玛扮演一位满嘴俏皮话的老仙女，给观众讲一段大胆的奇幻爱情故事。女战士、诡计多端的反派和爱插嘴的龙接连登场。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "19:50",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:50",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "19:50",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/rama-nicholas-in-fairy-smut/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/rama-nicholas-in-fairy-smut/",
+    "calendarCheckedAt": "2027-01-01T01:11:41.620628+00:00",
+    "priceText": "A$15–34",
+    "duration": "60 min",
+    "space": "Underground Comedy (Queen Victoria Women's Centre) - Balam-balam",
+    "bookingNote": "Ages 16+ only.",
+    "bookingNoteZh": "仅限年满 16 岁的观众。"
+  },
+  {
+    "id": "winni-wizard-micf-2027",
+    "title": "Winni Wizard and The Lost Bottom",
+    "company": "Winni Wizard",
+    "venue": "mel-acmi",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-30",
+    "end": "2027-04-11",
+    "source": "https://www.comedyfestival.com.au/browse-shows/winni-wizard-and-the-lost-bottom/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/winni-wizard-and-the-lost-bottom/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/em0nifzc/25616-carouselcrop-hero.jpg?width=768&height=435&v=1dd80cc57d9fb10&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/winni-wizard-and-the-lost-bottom/",
+    "desc": "Winni’s favourite teacher has lost her bottom. Armed with a homemade detective kit, Winni recruits young audience members to uncover clues in an adventure filled with songs and magic.",
+    "descZh": "小巫师温妮最喜欢的老师竟然弄丢了屁股。温妮带上自制侦探套装，邀请小观众一起找线索、盘问嫌疑人，途中还有歌曲和魔法。",
+    "sessions": [
+      [
+        "2027-03-30",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "13:10",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "13:10",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/winni-wizard-and-the-lost-bottom/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/winni-wizard-and-the-lost-bottom/",
+    "calendarCheckedAt": "2027-01-01T01:11:48.850079+00:00",
+    "priceText": "A$20–27",
+    "duration": "55 min",
+    "space": "ACMI - Gandel Lab"
+  },
+  {
+    "id": "connor-burns-micf-2027",
+    "title": "Connor Burns — Flow",
+    "company": "Connor Burns",
+    "venue": "mel-athenaeum",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/flow/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/flow/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/uleml43d/19418-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a74e5aeeb0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/flow/",
+    "desc": "In his fifth solo show, Scottish comedian Connor Burns brings a sceptical eye and a sharp tongue to the everyday situations he shares with his audience.",
+    "descZh": "苏格兰喜剧演员康纳·伯恩斯带来第五部个人作品，用尖刻又多疑的目光打量观众也曾遇过的日常小事。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/flow/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/flow/",
+    "calendarCheckedAt": "2027-01-01T01:11:55.291203+00:00",
+    "priceText": "A$36–46",
+    "duration": "60 min",
+    "space": "Athenaeum Theatre Two",
+    "bookingNote": "Ages 16+ only.",
+    "bookingNoteZh": "仅限年满 16 岁的观众。"
+  },
+  {
+    "id": "clara-cupcakes-micf-2027",
+    "title": "Clara Cupcakes — Burlesque Show",
+    "company": "Clara Cupcakes",
+    "venue": "mel-chinese-museum",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/burlesque-show/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/burlesque-show/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/pnjhpvr2/20166-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a74fe9a500&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/burlesque-show/",
+    "desc": "Clara Cupcakes returns to the burlesque stage after a spell in comedy. She brings drag, jokes and her original performance style back together in one show.",
+    "descZh": "克拉拉演了一阵子喜剧，决定回到自己出道的滑稽歌舞舞台。这一次，她把变装、笑话和拿手的歌舞放进了同一场演出。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "21:15",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-07",
+        "21:15",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-08",
+        "21:15",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "21:15",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "21:15",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "20:15",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "21:15",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "21:15",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "21:15",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "21:15",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "21:15",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "20:15",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/burlesque-show/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/burlesque-show/",
+    "calendarCheckedAt": "2027-01-01T01:12:05.653509+00:00",
+    "priceText": "A$26–32.50",
+    "duration": "60 min",
+    "space": "Chinese Museum - Jade Room",
+    "bookingNote": "Ages 16+ only.",
+    "bookingNoteZh": "仅限年满 16 岁的观众。"
+  },
+  {
+    "id": "daniel-muggleton-micf-2027",
+    "title": "Daniel Muggleton — The Price is White",
+    "company": "Daniel Muggleton",
+    "venue": "mel-swiss",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/the-price-is-white/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/the-price-is-white/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/uxnb2qnk/19531-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a753ef9ce0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/the-price-is-white/",
+    "desc": "Australian stand-up Daniel Muggleton brings an hour of his blunt, adult humour to the Swiss Club in Melbourne.",
+    "descZh": "穿着运动服登台的澳大利亚喜剧演员丹尼尔·马格尔顿来到墨尔本瑞士俱乐部，带来一小时直言不讳的成人单口喜剧。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-26",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "17:00",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "17:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/the-price-is-white/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/the-price-is-white/",
+    "calendarCheckedAt": "2027-01-01T01:12:12.268185+00:00",
+    "priceText": "A$30–42",
+    "duration": "60 min",
+    "bookingNote": "Ages 16+ only. Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "仅限年满 16 岁的观众。未满 18 岁的观众须由家长或监护人陪同。"
+  },
+  {
+    "id": "ben-knight-micf-2027",
+    "title": "Ben Knight — Show & Tell",
+    "company": "Ben Knight",
+    "venue": "mel-acmi",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/show-tell/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/show-tell/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/33tbohwj/19628-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a7566334f0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/show-tell/",
+    "desc": "Ben Knight draws on nearly two decades of teaching to reveal what goes through a teacher’s mind while putting on a good face for pupils, parents and colleagues.",
+    "descZh": "本·奈特教了将近二十年书。他把课堂里的故事讲给观众听，让大家知道一位老师面对学生、家长和同事时，笑脸背后都在想些什么。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "18:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/show-tell/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/show-tell/",
+    "calendarCheckedAt": "2027-01-01T01:12:18.629038+00:00",
+    "priceText": "A$35–45",
+    "duration": "60 min",
+    "space": "ACMI - Swinburne Studio"
+  },
+  {
+    "id": "takashi-wakasugi-micf-2027",
+    "title": "Takashi Wakasugi — Japan Brain",
+    "company": "Takashi Wakasugi",
+    "venue": "mel-victoria-hotel",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/japan-brain/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/japan-brain/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/zj2irr2u/26397-carouselcrop-hero.jpg?width=768&height=435&v=1dd8e28ba0049c0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/japan-brain/",
+    "desc": "Takashi Wakasugi thinks in Japanese and tells his jokes in English. He takes the audience inside the small acts of translation that turn one into the other.",
+    "descZh": "Takashi Wakasugi 用日语思考，用英语讲笑话。他带观众走进脑海，看看一个日语念头要经过怎样的翻译，才能变成英语包袱。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "20:45",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "20:45",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-27",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "20:45",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "19:45",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/japan-brain/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/japan-brain/",
+    "calendarCheckedAt": "2027-01-01T01:12:25.226658+00:00",
+    "priceText": "A$27–38",
+    "duration": "60 min",
+    "space": "The Victoria Hotel - Banquet Room"
+  },
+  {
+    "id": "harry-jun-micf-2027",
+    "title": "Harry Jun — Bright Brightness",
+    "company": "Harry Jun",
+    "venue": "mel-chinese-museum",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/harry-jun-bright-brightness/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/harry-jun-bright-brightness/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/czblqj31/20402-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a75ecb4e70&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/harry-jun-bright-brightness/",
+    "desc": "Both syllables of Harry Jun’s Korean name mean bright. He explores the limits of that optimism and wonders what good a half-full glass is when you aren’t thirsty.",
+    "descZh": "Harry Jun 的韩文名字里，两个字都有明亮的意思。他偏要给这份乐观出道难题，要是根本不渴，杯子里还有半杯水又有什么用？",
+    "sessions": [
+      [
+        "2027-03-25",
+        "19:40",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "19:40",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-27",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "18:40",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "18:40",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "18:40",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "18:40",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/harry-jun-bright-brightness/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/harry-jun-bright-brightness/",
+    "calendarCheckedAt": "2027-01-01T01:12:31.727096+00:00",
+    "priceText": "A$28–35",
+    "duration": "60 min",
+    "space": "Chinese Museum - Silk Room"
+  },
+  {
+    "id": "nick-robertson-micf-2027",
+    "title": "Nick Robertson — Like All Good Stories",
+    "company": "Nick Robertson",
+    "venue": "mel-storyville",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/like-all-good-stories/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/like-all-good-stories/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/sxulmkz0/19763-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a7611bce20&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/like-all-good-stories/",
+    "desc": "Nick Robertson’s family has spent nearly forty Easters at the same beach in Hervey Bay. He turns a collection of photographs and memories from those holidays into a live story.",
+    "descZh": "将近四十年来，尼克一家每逢复活节都到赫维湾的同一片海滩度假。他翻出一张张老照片，把年复一年的家庭回忆讲给观众听。",
+    "sessions": [
+      [
+        "2027-04-06",
+        "19:45",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-07",
+        "19:45",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-08",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:45",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "18:45",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "18:45",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/like-all-good-stories/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/like-all-good-stories/",
+    "calendarCheckedAt": "2027-01-01T01:12:38.010448+00:00",
+    "priceText": "A$15–29",
+    "duration": "50 min",
+    "bookingNote": "Entry restricted to ages 18+.",
+    "bookingNoteZh": "仅限年满 18 岁的观众。"
+  },
+  {
+    "id": "kuah-jenhan-micf-2027",
+    "title": "Kuah Jenhan — I Shouldn’t Have Fallen in Love with a Spy",
+    "company": "Kuah Jenhan",
+    "venue": "mel-chinese-museum",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/kuah-jenhan-i-shouldn-t-have-fallen-in-love-with-a-spy/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/kuah-jenhan-i-shouldn-t-have-fallen-in-love-with-a-spy/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/qg3h4y12/20170-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a762a1f8f0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/kuah-jenhan-i-shouldn-t-have-fallen-in-love-with-a-spy/",
+    "desc": "In 2014 Kuah Jenhan’s girlfriend told him she was a spy. He believed her and ran for his life. The comedian revisits the moment his love story turned into a thriller.",
+    "descZh": "2014 年，女友告诉 Kuah Jenhan 自己是间谍。他信了，转身逃命。这场单口喜剧重访一段浪漫恋情突然变成惊险故事的时刻。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "18:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "17:30",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "17:30",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "17:30",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "17:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/kuah-jenhan-i-shouldn-t-have-fallen-in-love-with-a-spy/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/kuah-jenhan-i-shouldn-t-have-fallen-in-love-with-a-spy/",
+    "calendarCheckedAt": "2027-01-01T01:12:44.377728+00:00",
+    "priceText": "A$15–30",
+    "duration": "60 min",
+    "space": "Chinese Museum - Jade Room"
+  },
+  {
+    "id": "full-as-a-goog-micf-2027",
+    "title": "Alanah Parkin & Isaac Haigh — Full as a Goog",
+    "company": "Alanah Parkin & Isaac Haigh",
+    "venue": "mel-fringe-hub",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-04-05",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/full-as-a-goog/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/full-as-a-goog/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/evvbfb1d/19994-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a763cb84d0&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/full-as-a-goog/",
+    "desc": "It’s 1979 and showbiz sweethearts Heartthrob Haigh and Little Larni have a new programme of songs and skits. The more the couple perform together, the more their private squabbles spill onto the stage.",
+    "descZh": "回到 1979 年，一对形影不离的演艺圈情侣带着新歌和小品重返舞台。两人越演越投入，连私底下的争吵也一起演给了观众看。",
+    "sessions": [
+      [
+        "2027-04-05",
+        "19:40",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-04-06",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "18:40",
+        ""
+      ],
+      [
+        "2027-04-12",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "19:40",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "18:40",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/full-as-a-goog/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/full-as-a-goog/",
+    "calendarCheckedAt": "2027-01-01T01:12:50.819629+00:00",
+    "priceText": "A$30–36",
+    "duration": "55 min",
+    "space": "Trades Hall - Music Room",
+    "bookingNote": "Ages 15+ only.",
+    "bookingNoteZh": "仅限年满 15 岁的观众。"
+  },
+  {
+    "id": "broden-kelly-micf-2027",
+    "title": "Broden Kelly — Les Fleurs",
+    "company": "Broden Kelly",
+    "venue": "mel-greek",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/les-fleurs/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/les-fleurs/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/4goni1q1/21708-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a765c69180&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/les-fleurs/",
+    "desc": "Broden Kelly of Aunty Donna has kept a true story to himself for fifteen years. In this solo comedy hour, he’s finally ready to share it.",
+    "descZh": "喜剧组合 Aunty Donna 的布罗登·凯利把一段真实经历藏了十五年。这一次，他准备用一小时的个人喜剧把故事讲出来。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "18:30",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-27",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "17:30",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "17:30",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "17:30",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "18:30",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "17:30",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/les-fleurs/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/les-fleurs/",
+    "calendarCheckedAt": "2027-01-01T01:12:58.155805+00:00",
+    "priceText": "A$32–40",
+    "duration": "60 min",
+    "space": "The Greek - Mezzanine"
+  },
+  {
+    "id": "murder-village-micf-2027",
+    "title": "Murder Village: An Improvised Whodunnit",
+    "company": "David Massingham",
+    "venue": "mel-fortyfive",
+    "scale": "独立制作",
+    "genre": "喜剧",
+    "start": "2027-03-25",
+    "end": "2027-04-18",
+    "source": "https://www.comedyfestival.com.au/browse-shows/murder-village-an-improvised-whodunnit/",
+    "booking": "https://www.comedyfestival.com.au/browse-shows/murder-village-an-improvised-whodunnit/",
+    "bookingLabel": "Official show / tickets",
+    "image": "https://micf-prod-cdn-d0bad2fug8bge2c4.a01.azurefd.net/media/1ovn3ejd/21001-carouselcrop-hero.jpg?width=768&height=435&v=1dd72a767596680&rmode=max&format=webp",
+    "imageSource": "https://www.comedyfestival.com.au/browse-shows/murder-village-an-improvised-whodunnit/",
+    "desc": "The audience invents the suspects in a 1950s village murder mystery and votes in secret to decide their fates. The cast improvises a fresh investigation at every performance.",
+    "descZh": "故事发生在二十世纪五十年代的小村庄。观众出点子塑造嫌疑人，再匿名投票决定人物的命运。演员每晚都要即兴侦破一桩新案子。",
+    "sessions": [
+      [
+        "2027-03-25",
+        "21:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-26",
+        "21:00",
+        "Preview",
+        "预演"
+      ],
+      [
+        "2027-03-27",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-03-28",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-03-30",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-03-31",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-01",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-02",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-03",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-04",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-06",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-07",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-08",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-09",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-10",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-11",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-04-13",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-14",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-15",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-16",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-17",
+        "21:00",
+        ""
+      ],
+      [
+        "2027-04-18",
+        "20:00",
+        ""
+      ]
+    ],
+    "calendarCoverage": "published",
+    "dateNeedsReview": false,
+    "detailChecked": true,
+    "checkedAt": "2027-01-01",
+    "evidenceUrls": [
+      "https://www.comedyfestival.com.au/browse-shows/murder-village-an-improvised-whodunnit/",
+      "https://www.comedyfestival.com.au/sitemap.xml",
+      "https://www.comedyfestival.com.au/browse-shows/"
+    ],
+    "festival": "Melbourne International Comedy Festival",
+    "calendarSource": "https://www.comedyfestival.com.au/browse-shows/murder-village-an-improvised-whodunnit/",
+    "calendarCheckedAt": "2027-01-01T01:13:04.514768+00:00",
+    "priceText": "A$30–39",
+    "duration": "60 min",
+    "bookingNote": "Under 18s must be accompanied by a parent or guardian.",
+    "bookingNoteZh": "未满 18 岁的观众须由家长或监护人陪同。"
+  }
+]);
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "grand-horizons-malvern-2027"), {
+  "price": 22,
+  "priceText": "Adult A$29, ages 25 and under A$22, groups of 10+ A$27 each",
+  "priceTextZh": "成人 A$29，25 岁及以下 A$22，十人及以上团体每人 A$27",
+  "bookingNote": "For the wheelchair space and companion seat, call the box office in advance.",
+  "bookingNoteZh": "预订轮椅位及陪同座位请提前致电票房。",
+  "checkedAt": "2027-01-01"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "temporal-snaps-malvern-2027"), {
+  "price": 22,
+  "priceText": "Adult A$29, ages 25 and under A$22, groups of 10+ A$27 each",
+  "priceTextZh": "成人 A$29，25 岁及以下 A$22，十人及以上团体每人 A$27",
+  "bookingNote": "For the wheelchair space and companion seat, call the box office in advance.",
+  "bookingNoteZh": "预订轮椅位及陪同座位请提前致电票房。",
+  "checkedAt": "2027-01-01"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "midnight-murder-at-hamlington-hall-malvern-2027"), {
+  "price": 22,
+  "priceText": "Adult A$29, ages 25 and under A$22, groups of 10+ A$27 each",
+  "priceTextZh": "成人 A$29，25 岁及以下 A$22，十人及以上团体每人 A$27",
+  "bookingNote": "For the wheelchair space and companion seat, call the box office in advance.",
+  "bookingNoteZh": "预订轮椅位及陪同座位请提前致电票房。",
+  "checkedAt": "2027-01-01"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "shakespeare-in-love-malvern-2027"), {
+  "price": 22,
+  "priceText": "Adult A$29, ages 25 and under A$22, groups of 10+ A$27 each",
+  "priceTextZh": "成人 A$29，25 岁及以下 A$22，十人及以上团体每人 A$27",
+  "bookingNote": "For the wheelchair space and companion seat, call the box office in advance.",
+  "bookingNoteZh": "预订轮椅位及陪同座位请提前致电票房。",
+  "checkedAt": "2027-01-01"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "bright-star-fortyfive"), {
+  "calendarCheckedAt": "2026-12-31T23:58:27.113593+00:00",
+  "sessions": [
+    [
+      "2027-02-17",
+      "19:30",
+      "Preview",
+      "预演"
+    ],
+    [
+      "2027-02-24",
+      "11:00",
+      "Schools performance",
+      "学校专场"
+    ],
+    [
+      "2027-03-03",
+      "11:00",
+      "Schools performance",
+      "学校专场"
+    ],
+    [
+      "2027-03-10",
+      "11:00",
+      "Schools performance",
+      "学校专场"
+    ]
+  ],
+  "bookingNote": "The 11am performances are for schools. For other public sessions, check the box office.",
+  "bookingNoteZh": "上午 11 点为学校专场，其他公众场次请向票房查询。",
+  "checkedAt": "2027-01-01"
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "emergence-stag-2027"), {
+  "price": 20,
+  "priceText": "Adult A$25, concession A$20",
+  "priceTextZh": "成人 A$25，优惠 A$20",
+  "checkedAt": "2027-01-01",
+  "evidenceUrls": [
+    "https://www.stagtheatre.org/",
+    "https://www.stagtheatre.org/emergence-one-act-plays",
+    "https://www.stagtheatre.org/tickets-memberships"
+  ]
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "pygmalion-stag-2027"), {
+  "price": 20,
+  "priceText": "Adult A$25, concession A$20",
+  "priceTextZh": "成人 A$25，优惠 A$20",
+  "checkedAt": "2027-01-01",
+  "evidenceUrls": [
+    "https://www.stagtheatre.org/",
+    "https://www.stagtheatre.org/pygmalion",
+    "https://www.stagtheatre.org/tickets-memberships"
+  ]
+});
+Object.assign(MELBOURNE_SHOWS.find(show => show.id === "amateur-rites-stag-2027"), {
+  "price": 20,
+  "priceText": "Adult A$25, concession A$20",
+  "priceTextZh": "成人 A$25，优惠 A$20",
+  "checkedAt": "2027-01-01",
+  "evidenceUrls": [
+    "https://www.stagtheatre.org/",
+    "https://www.stagtheatre.org/amateur-rites",
+    "https://www.stagtheatre.org/tickets-memberships"
+  ]
+});
