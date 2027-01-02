@@ -19614,12 +19614,207 @@ const SHOWS = [
         "2027-10-05",
         "18:30",
         ""
+      ],
+      [
+        "2027-10-06",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-07",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-07",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-08",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-09",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-10",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-10",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-13",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-13",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-14",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-15",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-16",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-16",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-17",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-17",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-20",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-20",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-21",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-22",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-23",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-23",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-24",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-24",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-27",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-27",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-28",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-29",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-30",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-30",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-31",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-31",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-11-03",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-11-03",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-11-04",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-11-05",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-11-06",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-11-06",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-11-07",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-11-07",
+        "19:00",
+        ""
       ]
     ],
-    "sessionsComplete": false,
-    "schedule": "只列出官方单独注明日期和时间的演出，完整排期请查售票页。",
+    "sessionsComplete": true,
+    "schedule": "售票页列出 40 场，10 月 13 日晚 7 点场含演后问答。",
     "access": "无障碍座位、迟到入场与观演提示请以官方售票页为准。",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2027-01-02",
     "image": "http://hayestheatre.com.au/wp-content/uploads/2026/09/Screenshot-2026-09-09-at-2.18.47-pm-725x1024.png",
     "imageCredit": "官方宣传图 © Hayes Theatre Co"
   },
@@ -35379,5 +35574,1086 @@ SHOWS.push(...[
     "verifiedAt": "2027-01-01",
     "sessionsComplete": true,
     "schedule": "Coliseum Theatre, Rooty Hill · 场馆列出的逐场开演时间。"
+  }
+]);
+
+VENUES.push({
+  "id": "campbelltown-town-hall",
+  "name": "Town Hall Theatre",
+  "area": "Campbelltown",
+  "region": "西区",
+  "address": "297 Queen Street, Campbelltown NSW 2560",
+  "url": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Facilities-for-Hire/Town-Hall-Theatre",
+  "programme": "https://www.ctgi.org.au/whats-on",
+  "note": "剧场位于 Queen Street 的历史市政厅内。"
+});
+SHOWS.push(...[
+  {
+    "id": "northnarrabeen-vanya-sonia-2027",
+    "title": "Vanya & Sonia & Masha & Spike",
+    "aliases": [],
+    "venue": "northnarrabeen",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Elanora Players",
+    "start": "2027-01-15",
+    "end": "2027-01-23",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "万尼亚和索尼娅在老家拌嘴度日，直到明星姐妹玛莎带着年轻男友回来，打算卖掉房子。韦德·奥思执导克里斯托弗·杜朗的家庭喜剧。",
+    "source": "https://elanoraplayers.com.au/",
+    "booking": "https://www.ticketebo.com.au/elanora-players-inc",
+    "bookingLabel": "官方购票",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://elanoraplayers.com.au/wp-content/uploads/2026/10/Vanya-Sonia-Postcard-DIGITAL-p.-1.jpg",
+    "imageSource": "https://elanoraplayers.com.au/",
+    "imageCredit": "官方宣传图 · Elanora Players",
+    "evidenceUrls": [
+      "https://elanoraplayers.com.au/",
+      "https://www.ticketebo.com.au/elanora-players-inc",
+      "https://www.ticketebo.com.au/elanora-players-inc/vanya-sonia-masha-spike-fri-15-jan-7-30pm",
+      "https://www.ticketebo.com.au/elanora-players-inc/vanya-sonia-masha-spike-sat-16-jan-3pm",
+      "https://www.ticketebo.com.au/elanora-players-inc/vanya-sonia-masha-spike-sat-16-jan-7-30pm",
+      "https://www.ticketebo.com.au/elanora-players-inc/vanya-sonia-masha-spike-sun-17-jan-11-00am",
+      "https://www.ticketebo.com.au/elanora-players-inc/vanya-sonia-masha-spike-sun-17-jan-3pm",
+      "https://www.ticketebo.com.au/elanora-players-inc/vanya-sonia-masha-spike-fri-22-jan-7-30pm",
+      "https://www.ticketebo.com.au/elanora-players-inc/vanya-sonia-masha-spike-sat-23-jan-3pm"
+    ],
+    "sessions": [
+      [
+        "2027-01-15",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "15:00",
+        ""
+      ],
+      [
+        "2027-01-16",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-01-17",
+        "11:00",
+        ""
+      ],
+      [
+        "2027-01-17",
+        "15:00",
+        ""
+      ],
+      [
+        "2027-01-22",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-01-23",
+        "15:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": true,
+    "schedule": "逐场时间见下方日历。"
+  },
+  {
+    "id": "rockdaletownhall-mamma-mia-2027",
+    "title": "Mamma Mia!",
+    "aliases": [
+      "妈妈咪呀"
+    ],
+    "venue": "rockdaletownhall",
+    "genre": "音乐剧",
+    "scale": "社区剧团",
+    "company": "Rockdale Musical Society",
+    "start": "2027-02-12",
+    "end": "2027-02-20",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "婚礼前夕，苏菲请来了三位可能是她父亲的男人。母亲唐娜的旧日恋情随着 ABBA 的歌声一一浮现。",
+    "source": "https://www.rockdalemusicalsociety.com/",
+    "booking": "https://www.rockdalemusicalsociety.com/",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://static.wixstatic.com/media/acf538_fa95981f7a084c27aa94aa355ed418ee~mv2.png/v1/fill/w_505,h_167,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MAMMAMIA_LOGO_1LINE_4C.png",
+    "imageSource": "https://www.rockdalemusicalsociety.com/",
+    "imageCredit": "官方宣传图 · Rockdale Musical Society",
+    "evidenceUrls": [
+      "https://www.rockdalemusicalsociety.com/",
+      "https://www.rockdalemusicalsociety.com/mamma-mia"
+    ],
+    "sessions": [
+      [
+        "2027-02-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-02-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-14",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-02-18",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "19:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": true,
+    "schedule": "逐场时间见下方日历。"
+  },
+  {
+    "id": "latviantheatre-movies-and-musicals-2027",
+    "title": "Movies and Musicals",
+    "aliases": [],
+    "venue": "latviantheatre",
+    "genre": "卡巴莱",
+    "scale": "社区剧团",
+    "company": "Strathfield Musical Society",
+    "start": "2027-05-28",
+    "end": "2027-05-30",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "从经典电影到当代百老汇，斯特拉斯菲尔德音乐剧社用独唱和重唱串起两幕舞台与银幕金曲。",
+    "source": "https://strathfieldmusicalsociety.com.au/bookings/",
+    "booking": "https://strathfieldmusicalsociety.com.au/bookings/",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://strathfieldmusicalsociety.com.au/sms/wp-content/uploads/2026/11/Cabaret_Movies-Musicals_Landscape-version-300x185.webp",
+    "imageSource": "https://strathfieldmusicalsociety.com.au/bookings/",
+    "imageCredit": "官方宣传图 · Strathfield Musical Society",
+    "evidenceUrls": [
+      "https://strathfieldmusicalsociety.com.au/bookings/",
+      "https://strathfieldmusicalsociety.com.au/current-productions/2027-may-season/",
+      "https://strathfieldmusicalsociety.com.au/movies-and-musicals/"
+    ],
+    "sessions": [
+      [
+        "2027-05-28",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-29",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-29",
+        "20:00",
+        ""
+      ],
+      [
+        "2027-05-30",
+        "14:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": true,
+    "schedule": "逐场时间见下方日历。"
+  },
+  {
+    "id": "campbelltown-town-hall-juliet-2027",
+    "title": "& Juliet",
+    "aliases": [],
+    "venue": "campbelltown-town-hall",
+    "genre": "音乐剧",
+    "scale": "社区剧团",
+    "company": "Campbelltown Theatre Group",
+    "start": "2027-03-12",
+    "end": "2027-03-21",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "约 2 小时 40 分钟，含中场休息",
+    "desc": "朱丽叶决定继续活下去，给自己的故事另写一个结局。坎贝尔敦剧团以马克斯·马丁等人创作的流行歌曲为她的新旅程伴奏。",
+    "source": "https://www.ctgi.org.au/and-juliet",
+    "booking": "https://www.ctgi.org.au/ticketinfo",
+    "bookingLabel": "演出与订票信息",
+    "access": "建议 12 岁以上观看，含舞台烟雾、烟火与闪光。N、O、P 排可经坡道到达。",
+    "image": "https://static.wixstatic.com/media/94d264_d5b44f6d56db4e3f8e71f3ae0b0b9a8d~mv2.png/v1/fill/w_400,h_266,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%26%20Juliet%20-%20Hero%20Logo.png",
+    "imageSource": "https://www.ctgi.org.au/and-juliet",
+    "imageCredit": "官方宣传图 · Campbelltown Theatre Group",
+    "evidenceUrls": [
+      "https://www.ctgi.org.au/and-juliet",
+      "https://www.ctgi.org.au/whats-on",
+      "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Facilities-for-Hire/Town-Hall-Theatre",
+      "https://www.ctgi.org.au/our-story",
+      "https://www.ctgi.org.au/ticketinfo"
+    ],
+    "sessions": [
+      [
+        "2027-03-12",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-13",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-14",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-03-14",
+        "18:00",
+        ""
+      ],
+      [
+        "2027-03-17",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-03-20",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-03-21",
+        "13:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": true,
+    "schedule": "逐场时间见下方日历。"
+  },
+  {
+    "id": "petershamtownhall-42nd-street-2027",
+    "title": "42nd Street",
+    "aliases": [],
+    "venue": "petershamtownhall",
+    "genre": "音乐剧",
+    "scale": "社区剧团",
+    "company": "Inner West Theatre Company",
+    "start": "2027-05-14",
+    "end": "2027-05-22",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "大萧条时期，初到纽约的佩姬刚挤进百老汇的歌舞队，女主角却在首演前受伤。她有机会从群舞队伍走到台前。",
+    "source": "https://www.innerwesttheatre.com.au/productions/42nd-street-2027",
+    "booking": "https://www.innerwesttheatre.com.au/productions/42nd-street-2027",
+    "bookingLabel": "官方节目与开票公告",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://images.squarespace-cdn.com/content/v1/64a0f4ce1048530c118e7e15/238b4ae4-c88b-4951-ab8f-8935341b5ecc/42S_Launch.png",
+    "imageSource": "https://www.innerwesttheatre.com.au/productions/42nd-street-2027",
+    "imageCredit": "官方宣传图 · Inner West Theatre Company",
+    "evidenceUrls": [
+      "https://www.innerwesttheatre.com.au/productions/42nd-street-2027",
+      "https://www.innerwesttheatre.com.au/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "petershamtownhall-school-of-rock-2027",
+    "title": "School of Rock: The Musical",
+    "aliases": [],
+    "venue": "petershamtownhall",
+    "genre": "音乐剧",
+    "scale": "社区剧团",
+    "company": "Inner West Theatre Company",
+    "start": "2027-10-15",
+    "end": "2027-10-23",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "摇滚乐手杜威冒充代课老师，在一所预备学校发现了一群音乐好手。他打算带着学生参加乐队大赛。",
+    "source": "https://www.innerwesttheatre.com.au/productions/school-of-rock-2027",
+    "booking": "https://www.innerwesttheatre.com.au/productions/school-of-rock-2027",
+    "bookingLabel": "官方节目与开票公告",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://images.squarespace-cdn.com/content/v1/64a0f4ce1048530c118e7e15/ecb9c7e2-83c3-4e4e-9713-6ed483b51c03/SOR_Launch.png",
+    "imageSource": "https://www.innerwesttheatre.com.au/productions/school-of-rock-2027",
+    "imageCredit": "官方宣传图 · Inner West Theatre Company",
+    "evidenceUrls": [
+      "https://www.innerwesttheatre.com.au/productions/school-of-rock-2027",
+      "https://www.innerwesttheatre.com.au/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "pavilioncastlehill-murder-announced-2027",
+    "title": "A Murder is Announced",
+    "aliases": [],
+    "venue": "pavilioncastlehill",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Castle Hill Players",
+    "start": "2027-02-05",
+    "end": "2027-02-27",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "小镇报纸预告了一场谋杀，邻居们准时登门看热闹。马普尔小姐循着村民话里的破绽，追查一桩与遗产有关的谜案。",
+    "source": "https://paviliontheatre.org.au/a-murder-is-announced/",
+    "booking": "https://CHP1.sales.ticketsearch.com/sales/salesevent?ev=169485",
+    "bookingLabel": "官方购票",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://paviliontheatre.org.au/wp-content/uploads/2026/10/Murder-Ticketsearch-sm.jpg",
+    "imageSource": "https://paviliontheatre.org.au/a-murder-is-announced/",
+    "imageCredit": "官方宣传图 · Castle Hill Players",
+    "evidenceUrls": [
+      "https://paviliontheatre.org.au/a-murder-is-announced/",
+      "https://paviliontheatre.org.au/season-2027/",
+      "https://paviliontheatre.org.au/getting-to-the-pavilion/",
+      "https://paviliontheatre.org.au/howtobook/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "pavilioncastlehill-journeys-end-2027",
+    "title": "Journey’s End",
+    "aliases": [],
+    "venue": "pavilioncastlehill",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Castle Hill Players",
+    "start": "2027-04-02",
+    "end": "2027-04-24",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "1918 年春，新任少尉罗利来到法国前线，见到昔日崇拜的斯坦霍普。德军进攻在即，战壕里漫长的等待考验着两人的关系。",
+    "source": "https://paviliontheatre.org.au/journeys-end/",
+    "booking": "https://CHP1.sales.ticketsearch.com/sales/salesevent?ev=169486",
+    "bookingLabel": "官方购票",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://paviliontheatre.org.au/wp-content/uploads/2026/10/Journey-Ticketsearch-scaled.jpg",
+    "imageSource": "https://paviliontheatre.org.au/journeys-end/",
+    "imageCredit": "官方宣传图 · Castle Hill Players",
+    "evidenceUrls": [
+      "https://paviliontheatre.org.au/journeys-end/",
+      "https://paviliontheatre.org.au/season-2027/",
+      "https://paviliontheatre.org.au/getting-to-the-pavilion/",
+      "https://paviliontheatre.org.au/howtobook/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "pavilioncastlehill-plaza-suite-2027",
+    "title": "Plaza Suite",
+    "aliases": [],
+    "venue": "pavilioncastlehill",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Castle Hill Players",
+    "start": "2027-05-28",
+    "end": "2027-06-19",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "纽约广场饭店的 719 号套房迎来三拨客人。尼尔·西蒙把婚姻危机、旧情重逢和婚礼闹剧都装进同一间客房。",
+    "source": "https://paviliontheatre.org.au/plaza-suite/",
+    "booking": "https://CHP1.sales.ticketsearch.com/sales/salesevent?ev=169487",
+    "bookingLabel": "官方购票",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://paviliontheatre.org.au/wp-content/uploads/2026/10/Plaza-Ticketsearch-scaled.jpg",
+    "imageSource": "https://paviliontheatre.org.au/plaza-suite/",
+    "imageCredit": "官方宣传图 · Castle Hill Players",
+    "evidenceUrls": [
+      "https://paviliontheatre.org.au/plaza-suite/",
+      "https://paviliontheatre.org.au/season-2027/",
+      "https://paviliontheatre.org.au/getting-to-the-pavilion/",
+      "https://paviliontheatre.org.au/howtobook/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "pavilioncastlehill-these-shining-lives-2027",
+    "title": "These Shining Lives",
+    "aliases": [],
+    "venue": "pavilioncastlehill",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Castle Hill Players",
+    "start": "2027-09-17",
+    "end": "2027-10-09",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "凯瑟琳和三位女工靠给表盘涂上夜光漆谋生。当工作开始损害健康，她们决定让公司承担责任。",
+    "source": "https://paviliontheatre.org.au/these-shining-lives/",
+    "booking": "https://CHP1.sales.ticketsearch.com/sales/salesevent?ev=169488",
+    "bookingLabel": "官方购票",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://paviliontheatre.org.au/wp-content/uploads/2026/10/Shining-Ticketsearch-scaled.jpg",
+    "imageSource": "https://paviliontheatre.org.au/these-shining-lives/",
+    "imageCredit": "官方宣传图 · Castle Hill Players",
+    "evidenceUrls": [
+      "https://paviliontheatre.org.au/these-shining-lives/",
+      "https://paviliontheatre.org.au/season-2027/",
+      "https://paviliontheatre.org.au/getting-to-the-pavilion/",
+      "https://paviliontheatre.org.au/howtobook/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "pavilioncastlehill-miser-2027",
+    "title": "The Miser",
+    "aliases": [],
+    "venue": "pavilioncastlehill",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Castle Hill Players",
+    "start": "2027-11-12",
+    "end": "2027-12-04",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "守财奴把金钱看得比子女的婚事还重。菲尔·波特与肖恩·福利改编莫里哀的喜剧，让一家人的爱情计划撞上父亲的铁算盘。",
+    "source": "https://paviliontheatre.org.au/the-miser/",
+    "booking": "https://CHP1.sales.ticketsearch.com/sales/salesevent?ev=169489",
+    "bookingLabel": "官方购票",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://paviliontheatre.org.au/wp-content/uploads/2026/10/TM-Ticketsearch-sm.jpg",
+    "imageSource": "https://paviliontheatre.org.au/the-miser/",
+    "imageCredit": "官方宣传图 · Castle Hill Players",
+    "evidenceUrls": [
+      "https://paviliontheatre.org.au/the-miser/",
+      "https://paviliontheatre.org.au/season-2027/",
+      "https://paviliontheatre.org.au/getting-to-the-pavilion/",
+      "https://paviliontheatre.org.au/howtobook/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "guild-jack-jill-2027",
+    "title": "Jack and Jill and the Beanstalk",
+    "aliases": [],
+    "venue": "guild",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "The Guild Theatre",
+    "start": "2027-01-15",
+    "end": "2027-01-17",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "杰克为了逞勇又爬上了豆茎，落到饥饿的巨怪手里。吉尔请来童话里的伙伴，想把哥哥救回家。",
+    "source": "https://www.guildtheatre.com.au/2027-season/jack-and-jill-and-the-beanstalk/",
+    "booking": "https://www.guildtheatre.com.au/reserve-tickets/",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.guildtheatre.com.au/site/wp-content/uploads/2026/11/Jack-Jill.jpg",
+    "imageSource": "https://www.guildtheatre.com.au/",
+    "imageCredit": "官方宣传图 · The Guild Theatre",
+    "evidenceUrls": [
+      "https://www.guildtheatre.com.au/2027-season/jack-and-jill-and-the-beanstalk/",
+      "https://www.guildtheatre.com.au/",
+      "https://www.guildtheatre.com.au/reserve-tickets/",
+      "https://www.guildtheatre.com.au/contact-us/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "guild-gazebo-2027",
+    "title": "The Gazebo",
+    "aliases": [],
+    "venue": "guild",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "The Guild Theatre",
+    "start": "2027-02-26",
+    "end": "2027-03-21",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "电视编剧埃利奥特想出一条妙计，打算摆脱勒索者。可当他把纸上的完美犯罪搬进自家花园，麻烦才刚开始。",
+    "source": "https://www.guildtheatre.com.au/2027-season/the-gazebo/",
+    "booking": "https://www.guildtheatre.com.au/reserve-tickets/",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.guildtheatre.com.au/site/wp-content/uploads/2026/11/The-Gazebo.jpg",
+    "imageSource": "https://www.guildtheatre.com.au/",
+    "imageCredit": "官方宣传图 · The Guild Theatre",
+    "evidenceUrls": [
+      "https://www.guildtheatre.com.au/2027-season/the-gazebo/",
+      "https://www.guildtheatre.com.au/",
+      "https://www.guildtheatre.com.au/reserve-tickets/",
+      "https://www.guildtheatre.com.au/contact-us/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "guild-midnight-murder-2027",
+    "title": "Midnight Murder at Hamlington Hall",
+    "aliases": [],
+    "venue": "guild",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "The Guild Theatre",
+    "start": "2027-05-14",
+    "end": "2027-06-06",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "社区剧团的推理剧即将首演，大半演员却病倒了。剩下的人只好临场补位，让台下观众看到一出始料未及的喜剧。",
+    "source": "https://www.guildtheatre.com.au/2027-season/midnight-murder-at-hamlington-hall/",
+    "booking": "https://www.guildtheatre.com.au/reserve-tickets/",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.guildtheatre.com.au/site/wp-content/uploads/2026/11/Midnight-Murder.jpg",
+    "imageSource": "https://www.guildtheatre.com.au/",
+    "imageCredit": "官方宣传图 · The Guild Theatre",
+    "evidenceUrls": [
+      "https://www.guildtheatre.com.au/2027-season/midnight-murder-at-hamlington-hall/",
+      "https://www.guildtheatre.com.au/",
+      "https://www.guildtheatre.com.au/reserve-tickets/",
+      "https://www.guildtheatre.com.au/contact-us/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "guild-mums-gift-2027",
+    "title": "Mum’s Gift",
+    "aliases": [],
+    "venue": "guild",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "The Guild Theatre",
+    "start": "2027-07-30",
+    "end": "2027-08-22",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "妈妈去世十一个月后，突然出现在丈夫的生日会上。只有女儿看得见她，也只有女儿能帮她完成最后的任务。",
+    "source": "https://www.guildtheatre.com.au/2027-season/mums-gift/",
+    "booking": "https://www.guildtheatre.com.au/reserve-tickets/",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.guildtheatre.com.au/site/wp-content/uploads/2026/11/Mums-Gift.jpg",
+    "imageSource": "https://www.guildtheatre.com.au/",
+    "imageCredit": "官方宣传图 · The Guild Theatre",
+    "evidenceUrls": [
+      "https://www.guildtheatre.com.au/2027-season/mums-gift/",
+      "https://www.guildtheatre.com.au/",
+      "https://www.guildtheatre.com.au/reserve-tickets/",
+      "https://www.guildtheatre.com.au/contact-us/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "guild-cosi-2027",
+    "title": "Cosi",
+    "aliases": [],
+    "venue": "guild",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "The Guild Theatre",
+    "start": "2027-11-05",
+    "end": "2027-11-28",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "1971 年，刚毕业的刘易斯受聘到精神病院排戏。街上是反战示威，排练室里，演员们一心想演莫扎特的歌剧。",
+    "source": "https://www.guildtheatre.com.au/2027-season/cosi/",
+    "booking": "https://www.guildtheatre.com.au/reserve-tickets/",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.guildtheatre.com.au/site/wp-content/uploads/2026/11/Cosi.jpg",
+    "imageSource": "https://www.guildtheatre.com.au/",
+    "imageCredit": "官方宣传图 · The Guild Theatre",
+    "evidenceUrls": [
+      "https://www.guildtheatre.com.au/2027-season/cosi/",
+      "https://www.guildtheatre.com.au/",
+      "https://www.guildtheatre.com.au/reserve-tickets/",
+      "https://www.guildtheatre.com.au/contact-us/"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "chester-memory-of-water-2027",
+    "title": "The Memory of Water",
+    "aliases": [],
+    "venue": "chester",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Theatre on Chester",
+    "start": "2027-04-09",
+    "end": "2027-05-01",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "三姐妹为母亲的葬礼回到老家。她们一边整理遗物，一边为童年的琐事争论不休，同一个家庭竟有三套往事。",
+    "source": "https://www.theatreonchester.com.au/post/the-memory-of-water",
+    "booking": "https://www.theatreonchester.com.au/post/the-memory-of-water",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://static.wixstatic.com/media/12ee53_c28dfe4f77dc4522bcd581b727fad5e4~mv2.jpg/v1/fill/w_147,h_193,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12ee53_c28dfe4f77dc4522bcd581b727fad5e4~mv2.jpg",
+    "imageSource": "https://www.theatreonchester.com.au/post/the-memory-of-water",
+    "imageCredit": "官方宣传图 · Theatre on Chester",
+    "evidenceUrls": [
+      "https://www.theatreonchester.com.au/post/the-memory-of-water",
+      "https://www.theatreonchester.com.au/",
+      "https://www.theatreonchester.com.au/contact"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "chester-beautiful-future-2027",
+    "title": "The Beautiful Future is Coming",
+    "aliases": [],
+    "venue": "chester",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Theatre on Chester",
+    "start": "2027-07-23",
+    "end": "2027-08-14",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "1856 年、2027 年与 2100 年的三段故事彼此交错。气候的变化也改变着人们恋爱、工作和照顾家人的方式。",
+    "source": "https://www.theatreonchester.com.au/post/the-beautiful-future-is-coming",
+    "booking": "https://www.theatreonchester.com.au/post/the-beautiful-future-is-coming",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://static.wixstatic.com/media/12ee53_db02d643d9f74a6f8e01f1cbcf7422a7~mv2.jpg/v1/fill/w_147,h_182,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12ee53_db02d643d9f74a6f8e01f1cbcf7422a7~mv2.jpg",
+    "imageSource": "https://www.theatreonchester.com.au/post/the-beautiful-future-is-coming",
+    "imageCredit": "官方宣传图 · Theatre on Chester",
+    "evidenceUrls": [
+      "https://www.theatreonchester.com.au/post/the-beautiful-future-is-coming",
+      "https://www.theatreonchester.com.au/",
+      "https://www.theatreonchester.com.au/contact"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "chester-brief-encounter-2027",
+    "title": "Brief Encounter",
+    "aliases": [],
+    "venue": "chester",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Theatre on Chester",
+    "start": "2027-11-05",
+    "end": "2027-11-27",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "一对各有家庭的陌生人在火车站相遇。艾玛·赖斯将诺埃尔·考沃德的独幕剧和同名电影改编成一段关于渴望与克制的舞台恋曲。",
+    "source": "https://www.theatreonchester.com.au/post/brief-encounter",
+    "booking": "https://www.theatreonchester.com.au/post/brief-encounter",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://static.wixstatic.com/media/12ee53_0f0b0aa37fd343d482e3c1cf3ce96347~mv2.jpg/v1/fill/w_147,h_208,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12ee53_0f0b0aa37fd343d482e3c1cf3ce96347~mv2.jpg",
+    "imageSource": "https://www.theatreonchester.com.au/post/brief-encounter",
+    "imageCredit": "官方宣传图 · Theatre on Chester",
+    "evidenceUrls": [
+      "https://www.theatreonchester.com.au/post/brief-encounter",
+      "https://www.theatreonchester.com.au/",
+      "https://www.theatreonchester.com.au/contact"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "clubryde-bloody-murder-2027",
+    "title": "Bloody Murder",
+    "aliases": [],
+    "venue": "clubryde",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Hunters Hill Theatre",
+    "start": "2027-03-05",
+    "end": "2027-03-21",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "乡间庄园的周末聚会接连闹出人命。少校、演员和神秘伯爵夫人都像是推理小说里的人物，究竟谁在安排他们的命运？",
+    "source": "https://www.huntershilltheatre.com.au/",
+    "booking": "https://www.huntershilltheatre.com.au/productions.html",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.huntershilltheatre.com.au/uploads/1/3/1/4/131416027/bloody-murder_orig.jpg",
+    "imageSource": "https://www.huntershilltheatre.com.au/productions.html",
+    "imageCredit": "官方宣传图 · Hunters Hill Theatre",
+    "evidenceUrls": [
+      "https://www.huntershilltheatre.com.au/",
+      "https://www.huntershilltheatre.com.au/productions.html",
+      "https://www.huntershilltheatre.com.au/contact.html"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "clubryde-stage-kiss-2027",
+    "title": "Stage Kiss",
+    "aliases": [],
+    "venue": "clubryde",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Hunters Hill Theatre",
+    "start": "2027-05-28",
+    "end": "2027-06-20",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "一对分手多年的演员重逢，得在一出老派爱情戏里扮演恋人。排练越深入，那些吻就越难说清是戏里还是戏外的。",
+    "source": "https://www.huntershilltheatre.com.au/",
+    "booking": "https://www.huntershilltheatre.com.au/productions.html",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.huntershilltheatre.com.au/uploads/1/3/1/4/131416027/stage-kiss_orig.jpg",
+    "imageSource": "https://www.huntershilltheatre.com.au/productions.html",
+    "imageCredit": "官方宣传图 · Hunters Hill Theatre",
+    "evidenceUrls": [
+      "https://www.huntershilltheatre.com.au/",
+      "https://www.huntershilltheatre.com.au/productions.html",
+      "https://www.huntershilltheatre.com.au/contact.html",
+      "https://www.huntershilltheatre.com.au/uploads/1/3/1/4/131416027/published/hht-presentation-season-2027-3_1.jpg"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "clubryde-quartet-2027",
+    "title": "Quartet",
+    "aliases": [],
+    "venue": "clubryde",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Hunters Hill Theatre",
+    "start": "2027-08-20",
+    "end": "2027-09-12",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "四位退休歌剧明星准备为威尔第的生日庆典重唱《弄臣》四重唱。重聚让他们面对旧日恩怨，也面对变了样的嗓音。",
+    "source": "https://www.huntershilltheatre.com.au/",
+    "booking": "https://www.huntershilltheatre.com.au/productions.html",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.huntershilltheatre.com.au/uploads/1/3/1/4/131416027/quartet_orig.jpg",
+    "imageSource": "https://www.huntershilltheatre.com.au/productions.html",
+    "imageCredit": "官方宣传图 · Hunters Hill Theatre",
+    "evidenceUrls": [
+      "https://www.huntershilltheatre.com.au/",
+      "https://www.huntershilltheatre.com.au/productions.html",
+      "https://www.huntershilltheatre.com.au/contact.html",
+      "https://www.huntershilltheatre.com.au/uploads/1/3/1/4/131416027/published/hht-presentation-season-2027-4_1.jpg"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  },
+  {
+    "id": "clubryde-stepping-out-2027",
+    "title": "Stepping Out",
+    "aliases": [],
+    "venue": "clubryde",
+    "genre": "话剧",
+    "scale": "社区剧团",
+    "company": "Hunters Hill Theatre",
+    "start": "2027-11-12",
+    "end": "2027-12-05",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "一群来自不同行业的学员每周相约上踢踏舞课。脚步逐渐合拍的同时，舞室里的友谊与摩擦也慢慢浮现。",
+    "source": "https://www.huntershilltheatre.com.au/",
+    "booking": "https://www.huntershilltheatre.com.au/productions.html",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.huntershilltheatre.com.au/uploads/1/3/1/4/131416027/stepping-out_orig.jpg",
+    "imageSource": "https://www.huntershilltheatre.com.au/productions.html",
+    "imageCredit": "官方宣传图 · Hunters Hill Theatre",
+    "evidenceUrls": [
+      "https://www.huntershilltheatre.com.au/",
+      "https://www.huntershilltheatre.com.au/productions.html",
+      "https://www.huntershilltheatre.com.au/contact.html",
+      "https://www.huntershilltheatre.com.au/uploads/1/3/1/4/131416027/published/hht-presentation-season-2027-5_1.jpg"
+    ],
+    "sessions": [],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": false,
+    "schedule": "剧团已公布演期，具体开演时间请查官方页面。"
+  }
+]);
+
+SHOWS.push(...[
+  {
+    "id": "zenith-hadestown-teen-2027",
+    "title": "Hadestown Teen Edition",
+    "aliases": [],
+    "venue": "zenith",
+    "genre": "音乐剧",
+    "scale": "社区剧团",
+    "company": "North Shore Theatre Company",
+    "start": "2027-05-07",
+    "end": "2027-05-15",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "北岸剧团的青年演员以民谣和爵士乐讲述两对恋人的故事。俄耳甫斯走入冥界寻找欧律狄刻，旅途中遇上冥王与珀耳塞福涅。",
+    "source": "https://www.zeniththeatre.com.au/Whats-on/Events/NSTC-Hadestown-Teen",
+    "booking": "https://www.zeniththeatre.com.au/Whats-on/Events/NSTC-Hadestown-Teen",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.zeniththeatre.com.au/files/assets/zenith/v/1/event-images/ht-zenith-2.png?dimension=pageimage&w=480",
+    "imageSource": "https://www.zeniththeatre.com.au/Whats-on/Events/NSTC-Hadestown-Teen",
+    "imageCredit": "官方宣传图 · North Shore Theatre Company",
+    "evidenceUrls": [
+      "https://www.zeniththeatre.com.au/Whats-on/Events/NSTC-Hadestown-Teen",
+      "https://www.zeniththeatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-05-07",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "14:00",
+        ""
+      ],
+      [
+        "2027-05-08",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-14",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-05-15",
+        "18:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": true,
+    "schedule": "逐场时间见下方日历。"
+  },
+  {
+    "id": "zenith-we-will-rock-you-2027",
+    "title": "We Will Rock You",
+    "aliases": [],
+    "venue": "zenith",
+    "genre": "音乐剧",
+    "scale": "社区剧团",
+    "company": "Stage Artz Theatre Company",
+    "start": "2027-02-19",
+    "end": "2027-02-27",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "请查剧团最新公告",
+    "desc": "在一个禁止现场音乐的未来世界，伽利略和斯卡拉穆什加入反叛者的行列，寻找失落的摇滚乐。Stage Artz 剧团用皇后乐队的歌曲讲述这场冒险。",
+    "source": "https://www.zeniththeatre.com.au/Whats-on/Events/WWRY-Stage-Artz",
+    "booking": "https://www.zeniththeatre.com.au/Whats-on/Events/WWRY-Stage-Artz",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.zeniththeatre.com.au/files/assets/zenith/v/1/event-images/satc-wwry-zenith-search-image.png?dimension=pageimage&w=480",
+    "imageSource": "https://www.zeniththeatre.com.au/Whats-on/Events/WWRY-Stage-Artz",
+    "imageCredit": "官方宣传图 · Stage Artz Theatre Company",
+    "evidenceUrls": [
+      "https://www.zeniththeatre.com.au/Whats-on/Events/WWRY-Stage-Artz",
+      "https://www.zeniththeatre.com.au/"
+    ],
+    "sessions": [
+      [
+        "2027-02-19",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-20",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-02-21",
+        "16:00",
+        ""
+      ],
+      [
+        "2027-02-25",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-26",
+        "19:30",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "13:00",
+        ""
+      ],
+      [
+        "2027-02-27",
+        "19:00",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": true,
+    "schedule": "逐场时间见下方日历。"
+  },
+  {
+    "id": "smithauditorium-gondoliers-2027",
+    "title": "The Gondoliers",
+    "aliases": [],
+    "venue": "smithauditorium",
+    "genre": "歌剧",
+    "scale": "社区剧团",
+    "company": "Gilbert & Sullivan Opera Sydney",
+    "start": "2027-10-08",
+    "end": "2027-10-10",
+    "price": null,
+    "priceText": "票价见剧团公告",
+    "duration": "2 小时 50 分钟",
+    "desc": "威尼斯两位刚新婚的船夫得知，其中一人可能是失散多年的王位继承人。北悉尼的四场演出由完整管弦乐团伴奏。",
+    "source": "https://www.gsosydney.com.au/current-show.html",
+    "booking": "https://www.gsosydney.com.au/booking.html",
+    "bookingLabel": "演出与订票信息",
+    "access": "如需无障碍座位，请提前联系剧场。",
+    "image": "https://www.gsosydney.com.au/uploads/5/4/2/8/54283925/thegondoliers-2027-announcement_orig.jpg",
+    "imageSource": "https://www.gsosydney.com.au/current-show.html",
+    "imageCredit": "官方宣传图 · Gilbert & Sullivan Opera Sydney",
+    "evidenceUrls": [
+      "https://www.gsosydney.com.au/current-show.html",
+      "https://www.gsosydney.com.au/booking.html"
+    ],
+    "sessions": [
+      [
+        "2027-10-08",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-09",
+        "13:30",
+        ""
+      ],
+      [
+        "2027-10-09",
+        "19:00",
+        ""
+      ],
+      [
+        "2027-10-10",
+        "13:30",
+        ""
+      ]
+    ],
+    "verifiedAt": "2027-01-02",
+    "sessionsComplete": true,
+    "schedule": "逐场时间见下方日历。"
   }
 ]);

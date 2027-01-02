@@ -5293,7 +5293,7 @@ Object.assign(EN_SHOWS["rapunzel"], {"bookingLabel": "Official tickets", "schedu
 Object.assign(EN_SHOWS["hay-fever"], {"bookingLabel": "Official tickets (sold out)", "priceText": "A$33–36 · standard", "priceNote": "The producer lists A$33 for Wednesday/Sunday and A$36 for Friday/Saturday. The official booking page currently says sold out.", "schedule": "The official booking page says sold out. Confirmed individual performances are listed below, including the final performance on 28 November at 8pm. Other dates have not been inferred from the weekly pattern.", "desc": "Each member of the unconventional Bliss family invites a guest for a country weekend. Their visitors become caught in a domestic melodrama of flirtation, mismatched affections and unexpected revelations."});
 Object.assign(SHOW_SYNOPSES, {"rapunzel": {"en": "A princess trapped in a tower and her chameleon companion meet Flynn, a podcaster investigating its mystery. Their search for her parents becomes a family pantomime filled with reworked songs, jokes and audience participation.", "zh": "被困高塔的长发公主与她的变色龙伙伴，遇上了想揭开“空塔”秘密的播客主持人 Flynn。两人试图逃离女巫、找到公主的亲生父母；熟悉的童话在歌曲改编、笑料和观众互动中变成一出家庭哑剧。", "sourceUrl": "https://beams.org.au/", "checkedAt": "2026-11-26"}, "hay-fever": {"en": "Each member of the unconventional Bliss family invites a guest for a country weekend. Their visitors become caught in a domestic melodrama of flirtation, mismatched affections and unexpected revelations.", "zh": "Bliss 一家各自邀请客人到乡间度周末，却把来访者卷进一场情感闹剧。暗中的调情、错配的关系和突如其来的揭露，让宾客在这个毫无顾忌的家庭面前手足无措。", "sourceUrl": "https://www.artstheatrecronulla.com.au/2026season", "checkedAt": "2026-11-26"}});
 
-Object.assign(EN_SHOWS["mack-the-knife"], {"bookingLabel": "Official performances and tickets", "desc": "An immersive musical inspired by The Beggar’s Opera and The Threepenny Opera brings the audience into the Peachums’ bar and criminal world, where Polly, Macheath and Mayor Tiger Brown pursue love, power and shifting loyalties.", "schedule": "Only performances with individually confirmed dates and times are listed. Check the box office for the full schedule."});
+Object.assign(EN_SHOWS["mack-the-knife"], {"bookingLabel": "Official performances and tickets", "desc": "An immersive musical inspired by The Beggar’s Opera and The Threepenny Opera brings the audience into the Peachums’ bar and criminal world, where Polly, Macheath and Mayor Tiger Brown pursue love, power and shifting loyalties.", "schedule": "Ticketmaster lists 40 performances. The 7 pm performance on 13 October includes a post-show Q&A."});
 
 Object.assign(EN_SHOWS["lucky-stiff"], {"bookingLabel": "Official performances and tickets", "desc": "English shoe salesman Harry Witherspoon can inherit his uncle’s fortune only by taking the embalmed body on holiday to Monte Carlo. Pretending his uncle is alive, he tries to evade an armed former lover and a determined animal-shelter representative in this musical farce.", "schedule": "12 February–13 March 2027. An official ticket link is available; check the box office for individual performances."});
 
@@ -9173,5 +9173,716 @@ Object.assign(SHOW_SYNOPSES, {
     "zh": "故事发生在二十世纪五十年代的小村庄。观众出点子塑造嫌疑人，再匿名投票决定人物的命运。演员每晚都要即兴侦破一桩新案子。",
     "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/murder-village-an-improvised-whodunnit/",
     "checkedAt": "2027-01-01"
+  }
+});
+
+Object.assign(EN_VENUES, {
+  "campbelltown-town-hall": "Located in the historic town hall on Queen Street."
+});
+Object.assign(EN_SHOWS, {
+  "northnarrabeen-vanya-sonia-2027": {
+    "desc": "Vanya and Sonia’s quiet routine unravels when their movie-star sister Masha arrives with her younger boyfriend and talk of selling the family home. Wade Orth directs Christopher Durang’s comedy.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Official tickets",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Elanora Players",
+    "schedule": "See individual starts below."
+  },
+  "rockdaletownhall-mamma-mia-2027": {
+    "desc": "Sophie invites three possible fathers to her island wedding. Her mother Donna suddenly has to face her past in this musical built around ABBA songs.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Rockdale Musical Society",
+    "schedule": "See individual starts below."
+  },
+  "latviantheatre-movies-and-musicals-2027": {
+    "desc": "Strathfield Musical Society brings cinema and theatre together in a two-act cabaret featuring solo and ensemble numbers from classic films and Broadway shows.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Strathfield Musical Society",
+    "schedule": "See individual starts below."
+  },
+  "campbelltown-town-hall-juliet-2027": {
+    "desc": "Juliet takes charge of her story after Romeo. Campbelltown Theatre Group stages David West Read’s musical with a pop score by Max Martin and collaborators.",
+    "priceText": "Check with the company",
+    "duration": "About 2 hours 40 minutes including interval",
+    "bookingLabel": "Show and booking information",
+    "access": "Recommended for ages 12+. Haze, pyrotechnics and flashing lights. Ramp access to rows N, O and P.",
+    "imageCredit": "Official artwork · Campbelltown Theatre Group",
+    "schedule": "See individual starts below."
+  },
+  "petershamtownhall-42nd-street-2027": {
+    "desc": "Peggy Sawyer joins the chorus of a Broadway show during the Depression. When its star is injured, the newcomer gets a chance to lead the company.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and ticket announcements",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Inner West Theatre Company",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "petershamtownhall-school-of-rock-2027": {
+    "desc": "Dewey Finn takes a substitute teaching job under false pretences. His pupils turn out to have just the talent he needs to form a rock band.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and ticket announcements",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Inner West Theatre Company",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "pavilioncastlehill-murder-announced-2027": {
+    "desc": "A newspaper notice invites a village to witness a murder. Miss Marple listens closely as the neighbours gather and a tangled story of inheritance emerges.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Official tickets",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Castle Hill Players",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "pavilioncastlehill-journeys-end-2027": {
+    "desc": "A young officer joins his former school hero in a British trench in France. Over four days in 1918 the men wait for the German offensive.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Official tickets",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Castle Hill Players",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "pavilioncastlehill-plaza-suite-2027": {
+    "desc": "Three sets of guests check into the same New York hotel room. Neil Simon uses Suite 719 for a troubled anniversary, a reunion and a wedding crisis.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Official tickets",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Castle Hill Players",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "pavilioncastlehill-these-shining-lives-2027": {
+    "desc": "Catherine and her friends find well-paid work painting watch dials in Illinois. When their health begins to fail, the women take on their employer.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Official tickets",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Castle Hill Players",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "pavilioncastlehill-miser-2027": {
+    "desc": "An obsessive miser has plans for his children’s marriages. The children have plans of their own in Phil Porter and Sean Foley’s adaptation of Molière.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Official tickets",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Castle Hill Players",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "guild-jack-jill-2027": {
+    "desc": "Jack climbs a beanstalk to prove his courage and meets a hungry troll. Jill enlists Hansel, Gretel and a genie to bring her brother home.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Guild Theatre",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "guild-gazebo-2027": {
+    "desc": "A television writer thinks he can script the perfect crime to stop a blackmailer. Getting it to work in his garden proves rather harder.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Guild Theatre",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "guild-midnight-murder-2027": {
+    "desc": "Illness wipes out much of the cast on opening night. A community theatre company scrambles to keep its murder mystery on stage.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Guild Theatre",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "guild-mums-gift-2027": {
+    "desc": "Eleven months after her death, Mum returns for her husband’s birthday. Only her daughter can see her or help her finish an unexpected assignment.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Guild Theatre",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "guild-cosi-2027": {
+    "desc": "In 1971 Lewis takes a job directing a play at a psychiatric hospital. Outside, protests against the Vietnam War gather pace. Inside, his cast wants Mozart.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · The Guild Theatre",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "chester-memory-of-water-2027": {
+    "desc": "Three sisters come home for their mother’s funeral. As they sort through the things she left behind, their memories of childhood refuse to agree.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Theatre on Chester",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "chester-beautiful-future-2027": {
+    "desc": "Flora Wilson Brown interweaves three stories set in 1856, 2027 and 2100. Changes in the climate reshape the most intimate decisions of work, love and family.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Theatre on Chester",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "chester-brief-encounter-2027": {
+    "desc": "Two married strangers meet at a railway station. Emma Rice draws on Noël Coward’s play and the film Brief Encounter to tell the story of their growing attachment.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Theatre on Chester",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "clubryde-bloody-murder-2027": {
+    "desc": "A country weekend turns deadly. The major, the fading actor and the mysterious countess start to question who is writing the rules of their murder mystery.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Hunters Hill Theatre",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "clubryde-stage-kiss-2027": {
+    "desc": "Two actors who were once lovers are cast opposite each other in a period melodrama. An awkward audition leads to stage kisses that feel increasingly real.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Hunters Hill Theatre",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "clubryde-quartet-2027": {
+    "desc": "Four retired opera singers consider reuniting for a quartet from Rigoletto at a Verdi gala. Old rivalries resurface as they test what their voices can still do.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Hunters Hill Theatre",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  },
+  "clubryde-stepping-out-2027": {
+    "desc": "An unlikely group of adults meet for weekly tap lessons. As they learn to keep time together, the routines reveal friendships and tensions beyond the dance floor.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Hunters Hill Theatre",
+    "schedule": "Season dates announced. Check the official listing for individual times."
+  }
+});
+Object.assign(SHOW_SYNOPSES, {
+  "northnarrabeen-vanya-sonia-2027": {
+    "en": "Vanya and Sonia’s quiet routine unravels when their movie-star sister Masha arrives with her younger boyfriend and talk of selling the family home. Wade Orth directs Christopher Durang’s comedy.",
+    "zh": "万尼亚和索尼娅在老家拌嘴度日，直到明星姐妹玛莎带着年轻男友回来，打算卖掉房子。韦德·奥思执导克里斯托弗·杜朗的家庭喜剧。",
+    "sourceUrl": "https://elanoraplayers.com.au/",
+    "checkedAt": "2027-01-02"
+  },
+  "rockdaletownhall-mamma-mia-2027": {
+    "en": "Sophie invites three possible fathers to her island wedding. Her mother Donna suddenly has to face her past in this musical built around ABBA songs.",
+    "zh": "婚礼前夕，苏菲请来了三位可能是她父亲的男人。母亲唐娜的旧日恋情随着 ABBA 的歌声一一浮现。",
+    "sourceUrl": "https://www.rockdalemusicalsociety.com/",
+    "checkedAt": "2027-01-02"
+  },
+  "latviantheatre-movies-and-musicals-2027": {
+    "en": "Strathfield Musical Society brings cinema and theatre together in a two-act cabaret featuring solo and ensemble numbers from classic films and Broadway shows.",
+    "zh": "从经典电影到当代百老汇，斯特拉斯菲尔德音乐剧社用独唱和重唱串起两幕舞台与银幕金曲。",
+    "sourceUrl": "https://strathfieldmusicalsociety.com.au/bookings/",
+    "checkedAt": "2027-01-02"
+  },
+  "campbelltown-town-hall-juliet-2027": {
+    "en": "Juliet takes charge of her story after Romeo. Campbelltown Theatre Group stages David West Read’s musical with a pop score by Max Martin and collaborators.",
+    "zh": "朱丽叶决定继续活下去，给自己的故事另写一个结局。坎贝尔敦剧团以马克斯·马丁等人创作的流行歌曲为她的新旅程伴奏。",
+    "sourceUrl": "https://www.ctgi.org.au/and-juliet",
+    "checkedAt": "2027-01-02"
+  },
+  "petershamtownhall-42nd-street-2027": {
+    "en": "Peggy Sawyer joins the chorus of a Broadway show during the Depression. When its star is injured, the newcomer gets a chance to lead the company.",
+    "zh": "大萧条时期，初到纽约的佩姬刚挤进百老汇的歌舞队，女主角却在首演前受伤。她有机会从群舞队伍走到台前。",
+    "sourceUrl": "https://www.innerwesttheatre.com.au/productions/42nd-street-2027",
+    "checkedAt": "2027-01-02"
+  },
+  "petershamtownhall-school-of-rock-2027": {
+    "en": "Dewey Finn takes a substitute teaching job under false pretences. His pupils turn out to have just the talent he needs to form a rock band.",
+    "zh": "摇滚乐手杜威冒充代课老师，在一所预备学校发现了一群音乐好手。他打算带着学生参加乐队大赛。",
+    "sourceUrl": "https://www.innerwesttheatre.com.au/productions/school-of-rock-2027",
+    "checkedAt": "2027-01-02"
+  },
+  "pavilioncastlehill-murder-announced-2027": {
+    "en": "A newspaper notice invites a village to witness a murder. Miss Marple listens closely as the neighbours gather and a tangled story of inheritance emerges.",
+    "zh": "小镇报纸预告了一场谋杀，邻居们准时登门看热闹。马普尔小姐循着村民话里的破绽，追查一桩与遗产有关的谜案。",
+    "sourceUrl": "https://paviliontheatre.org.au/a-murder-is-announced/",
+    "checkedAt": "2027-01-02"
+  },
+  "pavilioncastlehill-journeys-end-2027": {
+    "en": "A young officer joins his former school hero in a British trench in France. Over four days in 1918 the men wait for the German offensive.",
+    "zh": "1918 年春，新任少尉罗利来到法国前线，见到昔日崇拜的斯坦霍普。德军进攻在即，战壕里漫长的等待考验着两人的关系。",
+    "sourceUrl": "https://paviliontheatre.org.au/journeys-end/",
+    "checkedAt": "2027-01-02"
+  },
+  "pavilioncastlehill-plaza-suite-2027": {
+    "en": "Three sets of guests check into the same New York hotel room. Neil Simon uses Suite 719 for a troubled anniversary, a reunion and a wedding crisis.",
+    "zh": "纽约广场饭店的 719 号套房迎来三拨客人。尼尔·西蒙把婚姻危机、旧情重逢和婚礼闹剧都装进同一间客房。",
+    "sourceUrl": "https://paviliontheatre.org.au/plaza-suite/",
+    "checkedAt": "2027-01-02"
+  },
+  "pavilioncastlehill-these-shining-lives-2027": {
+    "en": "Catherine and her friends find well-paid work painting watch dials in Illinois. When their health begins to fail, the women take on their employer.",
+    "zh": "凯瑟琳和三位女工靠给表盘涂上夜光漆谋生。当工作开始损害健康，她们决定让公司承担责任。",
+    "sourceUrl": "https://paviliontheatre.org.au/these-shining-lives/",
+    "checkedAt": "2027-01-02"
+  },
+  "pavilioncastlehill-miser-2027": {
+    "en": "An obsessive miser has plans for his children’s marriages. The children have plans of their own in Phil Porter and Sean Foley’s adaptation of Molière.",
+    "zh": "守财奴把金钱看得比子女的婚事还重。菲尔·波特与肖恩·福利改编莫里哀的喜剧，让一家人的爱情计划撞上父亲的铁算盘。",
+    "sourceUrl": "https://paviliontheatre.org.au/the-miser/",
+    "checkedAt": "2027-01-02"
+  },
+  "guild-jack-jill-2027": {
+    "en": "Jack climbs a beanstalk to prove his courage and meets a hungry troll. Jill enlists Hansel, Gretel and a genie to bring her brother home.",
+    "zh": "杰克为了逞勇又爬上了豆茎，落到饥饿的巨怪手里。吉尔请来童话里的伙伴，想把哥哥救回家。",
+    "sourceUrl": "https://www.guildtheatre.com.au/2027-season/jack-and-jill-and-the-beanstalk/",
+    "checkedAt": "2027-01-02"
+  },
+  "guild-gazebo-2027": {
+    "en": "A television writer thinks he can script the perfect crime to stop a blackmailer. Getting it to work in his garden proves rather harder.",
+    "zh": "电视编剧埃利奥特想出一条妙计，打算摆脱勒索者。可当他把纸上的完美犯罪搬进自家花园，麻烦才刚开始。",
+    "sourceUrl": "https://www.guildtheatre.com.au/2027-season/the-gazebo/",
+    "checkedAt": "2027-01-02"
+  },
+  "guild-midnight-murder-2027": {
+    "en": "Illness wipes out much of the cast on opening night. A community theatre company scrambles to keep its murder mystery on stage.",
+    "zh": "社区剧团的推理剧即将首演，大半演员却病倒了。剩下的人只好临场补位，让台下观众看到一出始料未及的喜剧。",
+    "sourceUrl": "https://www.guildtheatre.com.au/2027-season/midnight-murder-at-hamlington-hall/",
+    "checkedAt": "2027-01-02"
+  },
+  "guild-mums-gift-2027": {
+    "en": "Eleven months after her death, Mum returns for her husband’s birthday. Only her daughter can see her or help her finish an unexpected assignment.",
+    "zh": "妈妈去世十一个月后，突然出现在丈夫的生日会上。只有女儿看得见她，也只有女儿能帮她完成最后的任务。",
+    "sourceUrl": "https://www.guildtheatre.com.au/2027-season/mums-gift/",
+    "checkedAt": "2027-01-02"
+  },
+  "guild-cosi-2027": {
+    "en": "In 1971 Lewis takes a job directing a play at a psychiatric hospital. Outside, protests against the Vietnam War gather pace. Inside, his cast wants Mozart.",
+    "zh": "1971 年，刚毕业的刘易斯受聘到精神病院排戏。街上是反战示威，排练室里，演员们一心想演莫扎特的歌剧。",
+    "sourceUrl": "https://www.guildtheatre.com.au/2027-season/cosi/",
+    "checkedAt": "2027-01-02"
+  },
+  "chester-memory-of-water-2027": {
+    "en": "Three sisters come home for their mother’s funeral. As they sort through the things she left behind, their memories of childhood refuse to agree.",
+    "zh": "三姐妹为母亲的葬礼回到老家。她们一边整理遗物，一边为童年的琐事争论不休，同一个家庭竟有三套往事。",
+    "sourceUrl": "https://www.theatreonchester.com.au/post/the-memory-of-water",
+    "checkedAt": "2027-01-02"
+  },
+  "chester-beautiful-future-2027": {
+    "en": "Flora Wilson Brown interweaves three stories set in 1856, 2027 and 2100. Changes in the climate reshape the most intimate decisions of work, love and family.",
+    "zh": "1856 年、2027 年与 2100 年的三段故事彼此交错。气候的变化也改变着人们恋爱、工作和照顾家人的方式。",
+    "sourceUrl": "https://www.theatreonchester.com.au/post/the-beautiful-future-is-coming",
+    "checkedAt": "2027-01-02"
+  },
+  "chester-brief-encounter-2027": {
+    "en": "Two married strangers meet at a railway station. Emma Rice draws on Noël Coward’s play and the film Brief Encounter to tell the story of their growing attachment.",
+    "zh": "一对各有家庭的陌生人在火车站相遇。艾玛·赖斯将诺埃尔·考沃德的独幕剧和同名电影改编成一段关于渴望与克制的舞台恋曲。",
+    "sourceUrl": "https://www.theatreonchester.com.au/post/brief-encounter",
+    "checkedAt": "2027-01-02"
+  },
+  "clubryde-bloody-murder-2027": {
+    "en": "A country weekend turns deadly. The major, the fading actor and the mysterious countess start to question who is writing the rules of their murder mystery.",
+    "zh": "乡间庄园的周末聚会接连闹出人命。少校、演员和神秘伯爵夫人都像是推理小说里的人物，究竟谁在安排他们的命运？",
+    "sourceUrl": "https://www.huntershilltheatre.com.au/",
+    "checkedAt": "2027-01-02"
+  },
+  "clubryde-stage-kiss-2027": {
+    "en": "Two actors who were once lovers are cast opposite each other in a period melodrama. An awkward audition leads to stage kisses that feel increasingly real.",
+    "zh": "一对分手多年的演员重逢，得在一出老派爱情戏里扮演恋人。排练越深入，那些吻就越难说清是戏里还是戏外的。",
+    "sourceUrl": "https://www.huntershilltheatre.com.au/",
+    "checkedAt": "2027-01-02"
+  },
+  "clubryde-quartet-2027": {
+    "en": "Four retired opera singers consider reuniting for a quartet from Rigoletto at a Verdi gala. Old rivalries resurface as they test what their voices can still do.",
+    "zh": "四位退休歌剧明星准备为威尔第的生日庆典重唱《弄臣》四重唱。重聚让他们面对旧日恩怨，也面对变了样的嗓音。",
+    "sourceUrl": "https://www.huntershilltheatre.com.au/",
+    "checkedAt": "2027-01-02"
+  },
+  "clubryde-stepping-out-2027": {
+    "en": "An unlikely group of adults meet for weekly tap lessons. As they learn to keep time together, the routines reveal friendships and tensions beyond the dance floor.",
+    "zh": "一群来自不同行业的学员每周相约上踢踏舞课。脚步逐渐合拍的同时，舞室里的友谊与摩擦也慢慢浮现。",
+    "sourceUrl": "https://www.huntershilltheatre.com.au/",
+    "checkedAt": "2027-01-02"
+  }
+});
+Object.assign(SHOW_SYNOPSES, {
+  "nosebleeds-micf-2027": {
+    "en": "Three improvisers turn old horror films into a string of sketches. Each new character makes the world a little stranger and the nightmare harder to take seriously.",
+    "zh": "三位即兴演员把老恐怖片拆成一段段小品。怪人接连登场，噩梦越演越荒诞，观众也越难忍住笑。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/nosebleeds/",
+    "checkedAt": "2027-01-02"
+  },
+  "big-dog-micf-2027": {
+    "en": "Maddy Weeks has had enough of pretending everything is fine. Petty grievances and spectacularly bad decisions fuel this stand-up show about putting yourself first.",
+    "zh": "麦迪·威克斯不想再假装一切都好。台上从日常琐事一路抱怨到自己做过的糊涂决定，也试着把自己的需要放在第一位。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/big-dog/",
+    "checkedAt": "2027-01-02"
+  },
+  "definitions-of-toast-2-micf-2027": {
+    "en": "Why does anger take so long to arrive? Amy Matthews traces a trail from a pigeon to an autism diagnosis and a first queer relationship at thirty.",
+    "zh": "为什么总要过很久才生得起气？艾米·马修斯从一只鸽子讲起，说到三十岁时确诊自闭症，也说到自己的第一段酷儿恋情。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/definitions-of-toast-2/",
+    "checkedAt": "2027-01-02"
+  },
+  "casey-filips-what-a-character-micf-2027": {
+    "en": "Is being called a character a compliment or a warning? Casey Filips plays with both meanings in an hour of character comedy returning to Melbourne after Edinburgh and London.",
+    "zh": "别人说你真是个妙人，究竟在夸你还是提醒旁人小心？凯西·菲利普斯带着在爱丁堡和伦敦演过的角色喜剧重返墨尔本。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/casey-filips-what-a-character/",
+    "checkedAt": "2027-01-02"
+  },
+  "swoon-micf-2027": {
+    "en": "Bebe Cave steps into Victorian England to examine the painters of the Pre-Raphaelite Brotherhood. Her comedy gives their muses a chance to answer back.",
+    "zh": "贝贝·凯夫化身维多利亚时代的女性，走进拉斐尔前派画家的世界。这回，画里的缪斯有机会反过来品评画家。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/swoon/",
+    "checkedAt": "2027-01-02"
+  },
+  "the-completely-improvised-musical-micf-2027": {
+    "en": "Give Impromptunes a title and the lights go down. The performers invent the plot, songs and dialogue of an entire musical on the spot.",
+    "zh": "观众只需想个剧名。灯光暗下，演员便从零开始，现场编出一整部音乐剧的故事、歌词和对白。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/the-completely-improvised-musical/",
+    "checkedAt": "2027-01-02"
+  },
+  "h-r-the-musical-micf-2027": {
+    "en": "An office performance review becomes a musical revue. Colleagues sing and rap their way through restructures, artificial intelligence and the perils of workplace communication.",
+    "zh": "办公室的绩效考核变成了一场歌舞秀。同事们用蓝调、说唱和流行歌应付部门重组、人工智能和职场沟通难题。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/h-r-the-musical/",
+    "checkedAt": "2027-01-02"
+  },
+  "cal-dibbert-me-myself-ibs-micf-2027": {
+    "en": "Cal Dibbert is trying to make plans with an unpredictable gut. A stand-up hour about irritable bowel syndrome takes detours into growing up poor and the online manosphere.",
+    "zh": "卡尔·迪伯特想好好安排生活，偏偏肠胃从不配合。他从肠易激综合征聊到拮据的童年，再讲到网络上的男性至上社群。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/cal-dibbert-me-myself-ibs/",
+    "checkedAt": "2027-01-02"
+  },
+  "jenny-gorelick-sorry-micf-2027": {
+    "en": "Jenny Gorelick offers an advance apology to anyone who has dated her, past or future. In her debut comedy hour she revisits the decisions that turned dates into material.",
+    "zh": "珍妮·戈雷利克先向过去和未来的约会对象道个歉。她在首部单口专场里重温那些糟糕的决定，讲述约会如何成了喜剧素材。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/jenny-gorelick-sorry/",
+    "checkedAt": "2027-01-02"
+  },
+  "robyn-reynolds-is-better-than-ever-micf-2027": {
+    "en": "The security of married life brings childhood memories flooding back for Robyn Reynolds. A singing exam at eleven and a rare day out with Dad look different in hindsight.",
+    "zh": "婚后的安全感让罗宾·雷诺兹想起了许多童年往事。十一岁时遭人起哄的声乐考试，以及难得与爸爸出游的一天，如今回想起来都有了另一番滋味。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/robyn-reynolds-is-better-than-ever/",
+    "checkedAt": "2027-01-02"
+  },
+  "do-you-love-me-now-mom-micf-2027": {
+    "en": "Anh Nguyen and Katie Sulatycki mix sketches, stories and improvisation to ask how two daughters in their thirties can still be chasing their mothers’ approval.",
+    "zh": "两个三十多岁的女儿为何还在努力争取妈妈的认可？两位演员用小品、即兴和亲身故事讲述母女间的爱与拉扯。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/do-you-love-me-now-mom/",
+    "checkedAt": "2027-01-02"
+  },
+  "stories-from-the-office-of-a-sex-dungeon-2-micf-2027": {
+    "en": "While starting out in New York stand-up, Katharyn Henson managed a BDSM dungeon by day. She tells its stories from the office desk where clients and staff brought their problems.",
+    "zh": "凯瑟琳·亨森刚到纽约说单口时，白天在一家成人俱乐部做经理。她从办公室的视角讲述客人和员工找上门来的种种难题。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/stories-from-the-office-of-a-sex-dungeon-2/",
+    "checkedAt": "2027-01-02"
+  },
+  "sam-eley-is-basil-crumbwick-soul-sewage-micf-2027": {
+    "en": "Sam Eley takes the stage as Basil Crumbwick. This late-night character comedy hands the microphone to a villain with a deeply unsettling imagination.",
+    "zh": "萨姆·伊利化身巴兹尔·克朗威克，在这场深夜角色喜剧里，把麦克风交给一个想象力令人不安的反派。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/sam-eley-is-basil-crumbwick-soul-sewage/",
+    "checkedAt": "2027-01-02"
+  },
+  "upfront-micf-2027": {
+    "en": "Jess Fuchs and Kate Dolan host a bill of twenty acts, bringing established women and non-binary comedians together with new faces from the festival.",
+    "zh": "杰丝·富克斯与凯特·多兰联袂主持，二十组女性及非二元性别喜剧人轮番上场，既有熟面孔也有喜剧节新人。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/upfront/",
+    "checkedAt": "2027-01-02"
+  },
+  "asian-allstars-gala-micf-2027": {
+    "en": "Comedians from India, Malaysia, Singapore, Japan, China and beyond share the stage for one night. The gala pairs touring headliners with emerging Asian performers.",
+    "zh": "来自印度、马来西亚、新加坡、日本、中国等地的喜剧人齐聚一晚。亚洲喜剧新秀与巡演主打演员同台献艺。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/asian-allstars-gala/",
+    "checkedAt": "2027-01-02"
+  },
+  "the-great-debate-micf-2027": {
+    "en": "Six comedians argue a question they may know very little about. A moderator keeps order while the audience decides whose case is most convincing.",
+    "zh": "六位喜剧演员就一个自己未必懂的话题展开辩论。主持人负责维持秩序，观众负责判断哪一方说得更有道理。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/the-great-debate/",
+    "checkedAt": "2027-01-02"
+  },
+  "the-messy-magic-adventure-micf-2027": {
+    "en": "Spray and Wipe make a mess wherever they clean. A job at a magician’s house adds teetering ladders, spinning brooms and confetti to this family circus comedy.",
+    "zh": "两位清洁工越打扫越乱，这次还接到了魔术师家的活。摇晃的梯子、飞旋的扫帚和漫天彩纸，组成一场亲子杂技喜剧。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/the-messy-magic-adventure/",
+    "checkedAt": "2027-01-02"
+  },
+  "nan-man-micf-2027": {
+    "en": "Hunter Smith grew up devoted to his nan. In a stand-up tribute to grandmothers and the kids who love them, he finds room for laughter even in saying goodbye.",
+    "zh": "亨特·史密斯从小最黏奶奶。他把这场单口献给祖母们和爱她们的孩子，讲着讲着，连告别时也能笑出来。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/nan-man/",
+    "checkedAt": "2027-01-02"
+  },
+  "the-people-vs-sashi-perera-micf-2027": {
+    "en": "Sashi Perera left the law for comedy almost by accident. Now she puts that career decision on trial and asks whether life with a microphone really beats life with a boss.",
+    "zh": "萨希·佩雷拉阴差阳错从律师转行做了喜剧演员。她把这次职业选择送上被告席，追问拿起话筒是不是就比给老板打工强。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/the-people-vs-sashi-perera/",
+    "checkedAt": "2027-01-02"
+  },
+  "the-late-nite-powerpoint-comedy-showcase-micf-2027": {
+    "en": "Six comedians take turns at the projector with six very different slide decks. The late-night showcase brings its own brand of office chaos back to Melbourne.",
+    "zh": "六位喜剧演员带着六份风格迥异的幻灯片，轮番接手投影仪。这场深夜拼盘秀把办公室里的混乱带回墨尔本舞台。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/the-late-nite-powerpoint-comedy-showcase/",
+    "checkedAt": "2027-01-02"
+  },
+  "5-mistakes-that-changed-history-micf-2027": {
+    "en": "Historian and comedian Paul Coulter tells the stories of five people who got things wrong. Some errors were tiny, yet each sent history off in a new direction.",
+    "zh": "历史学家兼喜剧人保罗·库尔特重述五个人犯错的经过。有些失误小得不起眼，却都改变了历史的走向。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/5-mistakes-that-changed-history/",
+    "checkedAt": "2027-01-02"
+  },
+  "fully-hectic-micf-2027": {
+    "en": "Fresh from a summer performing in Canada and the United States, Peter Josip opens his first solo show with stories of travel, cultural identity and puppetry.",
+    "zh": "彼得·约西普带着在加拿大和美国巡演的见闻，推出首部单人专场。他从旅途聊到文化认同，还谈起了操偶的经历。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/fully-hectic/",
+    "checkedAt": "2027-01-02"
+  },
+  "sweeney-preston-petal-to-the-metal-micf-2027": {
+    "en": "A text from home catches Sweeney Preston eating pizza on the Las Vegas Strip. Then a giant shopping trolley full of tourists rolls by. Preston explains how the two belong in the same story.",
+    "zh": "斯威尼·普雷斯顿在拉斯维加斯街头吃披萨时收到家里的一条短信，紧接着一辆装满游客的巨型购物车飞驰而过。他要解释这两件事究竟有什么联系。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/sweeney-preston-petal-to-the-metal/",
+    "checkedAt": "2027-01-02"
+  },
+  "bahaa-a-lucky-refugee-micf-2027": {
+    "en": "Bahaa fled a war zone with his cat Sasha. The cat’s passport worked better than his, leaving her free to tour Europe while he pondered what people meant by calling him lucky.",
+    "zh": "巴哈带着猫咪萨莎逃离战区，结果猫的护照比他的还好用。萨莎一路游遍欧洲，巴哈却在琢磨，为什么人人都说他走运。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/bahaa-a-lucky-refugee/",
+    "checkedAt": "2027-01-02"
+  },
+  "what-s-new-micf-2027": {
+    "en": "Melbourne performer Oscar Robertson moves between quick-fire stand-up and the piano, answering the question in his title with a fresh set of comedy songs.",
+    "zh": "墨尔本演员奥斯卡·罗伯逊一会儿站着抛出连珠炮般的笑话，一会儿坐回钢琴前，用一组新写的喜剧歌曲回答剧名里的提问。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/what-s-new/",
+    "checkedAt": "2027-01-02"
+  },
+  "the-big-animal-quiz-micf-2027": {
+    "en": "Kirsty Webeck and Ivan Aristeguieta put two friends’ knowledge of wildlife to the test. The family quiz turns the stranger corners of animal life into comedy.",
+    "zh": "两位主持人邀请两名好友上台，考考他们对野生动物了解多少。这场亲子问答秀的笑料全藏在动物王国的奇闻里。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/the-big-animal-quiz/",
+    "checkedAt": "2027-01-02"
+  },
+  "moosehead-benefit-2027-micf-2027": {
+    "en": "A festival finale marks forty years of the Moosehead Benefit. Comedians share the bill to raise money for Australian artists developing new festival shows.",
+    "zh": "喜剧节闭幕演出迎来穆斯黑德义演四十周年。喜剧演员们同台筹款，资助澳大利亚创作者为喜剧节排演新作。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/moosehead-benefit-2027/",
+    "checkedAt": "2027-01-02"
+  },
+  "keeper-comedy-micf-2027": {
+    "en": "Keeper Brewing opens its Brunswick East taproom to a festival showcase. A selection of comedians joins the brewery’s regular offerings over three performances.",
+    "zh": "布伦瑞克东区的酿酒厂在喜剧节期间迎来三场拼盘演出，几位喜剧演员轮番登台，为酒客们加一道笑料。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/keeper-comedy/",
+    "checkedAt": "2027-01-02"
+  },
+  "a-singaporean-lah-ughter-exam-micf-2027": {
+    "en": "Jacky Ng turns our appetite for qualifications into a stand-up exam. At the end of the show the audience answers ten questions about what they have just watched.",
+    "zh": "Jacky Ng 把人们对证书的执着搬上单口舞台。演出结束时，全场观众都得参加一场十道题的考试，考的正是刚刚看过的内容。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/a-singaporean-lah-ughter-exam/",
+    "checkedAt": "2027-01-02"
+  },
+  "fountain-lakes-y2k-micf-2027": {
+    "en": "This drag parody rewinds Fountain Lakes to 1999. Kath is looking for love and Kim has a wedding to think about as the new millennium approaches.",
+    "zh": "这出变装戏仿喜剧把时钟拨回一九九九年。新千年就要到来，凯丝正四处寻找意中人，金则为即将到来的婚礼操心。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/fountain-lakes-y2k/",
+    "checkedAt": "2027-01-02"
+  },
+  "can-i-be-honest-micf-2027": {
+    "en": "Fin McLachlan insists he has never told a lie. As the metaphors pile up, his comedy asks just how much invention an honest person can get away with.",
+    "zh": "芬·麦克拉克伦坚持自己从没说过谎。比喻一个接一个冒出来，观众开始怀疑，一个诚实的人到底可以编出多少故事？",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/can-i-be-honest/",
+    "checkedAt": "2027-01-02"
+  },
+  "i-m-sick-of-looking-at-ya-i-hate-you-micf-2027": {
+    "en": "Jack Knight looks back on art school, a brush with military life and a rough childhood. His comedy follows the unlikely path that left him feeling out of step with everyone else.",
+    "zh": "杰克·奈特回顾坎坷的童年、艺术学校的日子和短暂的军旅经历。他用单口喜剧讲述自己如何一步步成了与周围格格不入的人。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/i-m-sick-of-looking-at-ya-i-hate-you/",
+    "checkedAt": "2027-01-02"
+  },
+  "opening-night-comedy-allstars-supershow-micf-2027": {
+    "en": "The Palais Theatre opens its doors to Australian favourites and visiting headliners for one night. Short sets give a taste of the comedy festival ahead.",
+    "zh": "澳大利亚喜剧名家与海外巡演演员齐聚圣基尔达的帕莱剧院。开幕夜里，每个人都献上一小段表演，让观众先尝一尝本届喜剧节的滋味。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/opening-night-comedy-allstars-supershow/",
+    "checkedAt": "2027-01-02"
+  },
+  "charlie-mulliner-love-hunt-micf-2027": {
+    "en": "Charlie Mulliner plays Amber, whose messy break-up sets off a frantic search for love. Picking up the pieces soon proves as chaotic as getting dumped.",
+    "zh": "查莉·马利纳扮演刚被甩的安珀。她迫不及待地想再谈一场恋爱，却发现收拾残局和分手当天一样混乱。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/charlie-mulliner-love-hunt/",
+    "checkedAt": "2027-01-02"
+  },
+  "new-dad-who-dis-micf-2027": {
+    "en": "Rowan Thambar looks at parents who still feel like children and grown children who look after their parents. His stand-up brings mixed-race and immigrant family life into the conversation.",
+    "zh": "罗恩·坦巴尔讲起自己还像个孩子的父母，以及反过来照顾爸妈的成年子女。跨族裔和移民家庭的日常也成了他的单口素材。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/new-dad-who-dis/",
+    "checkedAt": "2027-01-02"
+  },
+  "blak-out-an-indigenous-comedy-showcase-micf-2027": {
+    "en": "Emerging and established First Nations comedians share the bill at The Motley Bauhaus. Each brings a personal perspective on Indigenous history and life in Australia.",
+    "zh": "澳大利亚原住民喜剧新秀与资深演员同台登场。每位演员从自己的经历出发，讲述原住民的历史与当下生活。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/blak-out-an-indigenous-comedy-showcase/",
+    "checkedAt": "2027-01-02"
+  },
+  "asian-squat-micf-2027": {
+    "en": "Suren Jayemanne takes a laid-back trip through childhood memories, fatherhood and kitchen appliances. Eastern philosophy finds its way into the punchlines.",
+    "zh": "苏伦·贾亚曼尼不紧不慢地从童年往事讲到初为人父，还绕到了厨房的抽油烟机。就连东方哲学也成了包袱。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/asian-squat/",
+    "checkedAt": "2027-01-02"
+  },
+  "celebrity-social-worker-micf-2027": {
+    "en": "By day Esky Escandor works with young people in Western Sydney. At night he gets on stage and asks a roomful of strangers for the approval he craves.",
+    "zh": "埃斯基·埃斯坎多白天在悉尼西区做青少年工作，晚上登台说单口。他把助人的职业和自己对陌生人掌声的渴望摆在了一起。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/celebrity-social-worker/",
+    "checkedAt": "2027-01-02"
+  },
+  "class-hole-micf-2027": {
+    "en": "Jon Walpole plays Horace Barraclough II, an aristocrat sent by his mother to teach good manners. The lesson soon puts the teacher’s own credentials to the test.",
+    "zh": "乔恩·沃波尔扮演一位奉母命来教礼仪的贵族。他有名校背景和讲究的衣着，能否做个真正的绅士，却成了课堂上最大的问题。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/class-hole/",
+    "checkedAt": "2027-01-02"
+  },
+  "oh-shit-was-that-a-cult-micf-2027": {
+    "en": "Katie Wainhouse spent part of her twenties in an American programme she now describes as brainwashing. Looking back, she asks when self-improvement crossed the line into a cult.",
+    "zh": "凯蒂·温豪斯二十多岁时在美国参加了一个她如今称为洗脑的项目。回过头看，她想知道追求自我提升究竟从何时起变成了盲目追随。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/oh-shit-was-that-a-cult/",
+    "checkedAt": "2027-01-02"
+  },
+  "3-minutes-inside-my-brain-micf-2027": {
+    "en": "Jennifer Jordan takes the audience inside her head with puppets, bingo and a ball pit. Her comic tour of the brain asks how the same organ can guide us and trip us up.",
+    "zh": "珍妮弗·乔丹用木偶、宾果游戏和海洋球池带观众走进自己的大脑。这场喜剧导览要弄清楚，大脑如何一边帮忙一边给人添乱。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/3-minutes-inside-my-brain/",
+    "checkedAt": "2027-01-02"
+  },
+  "i-am-being-calm-micf-2027": {
+    "en": "Nazeem Hussain insists he is keeping his cool. A new stand-up hour puts that claim through its paces with outrageous stories and a parade of unruly characters.",
+    "zh": "纳齐姆·侯赛因再三强调自己很冷静。新单口专场里，一个个离奇故事和难以管束的角色，要让观众亲自检验这句话。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/i-am-being-calm/",
+    "checkedAt": "2027-01-02"
+  },
+  "a-beginner-s-guide-to-ancient-egypt-encore-micf-2027": {
+    "en": "Comedian and amateur Egyptologist AJ Lamarque returns with an introduction to ancient Egypt. Pyramids and hieroglyphs share the syllabus with spells and burial customs.",
+    "zh": "喜剧演员兼埃及学爱好者艾杰·拉马克再开古埃及入门课。除了金字塔和象形文字，课程还涉及咒语和古人的丧葬习俗。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/a-beginner-s-guide-to-ancient-egypt-encore/",
+    "checkedAt": "2027-01-02"
+  },
+  "i-have-all-the-answers-micf-2027": {
+    "en": "Jess Budin has spent almost five years hosting pub trivia. In this solo show she turns quiz night into a game designed to leave the audience asking more questions.",
+    "zh": "杰丝·布丁做了将近五年的酒吧问答主持人。这一次，她把知识竞赛搬上个人专场，打定主意让观众带着更多问题离开。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/i-have-all-the-answers/",
+    "checkedAt": "2027-01-02"
+  },
+  "parasocial-micf-2027": {
+    "en": "Emerson Brophy sings about the one-sided intimacy of fandom. His solo musical comedy follows the stars, podcasters and fictional crushes we know by heart but who have never met us.",
+    "zh": "埃默森·布罗菲用歌声讲述追星时的单向亲密感。这部独角音乐喜剧里，有我们熟悉的明星、播客主持人和虚构的初恋对象，却没有谁认识我们。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/parasocial/",
+    "checkedAt": "2027-01-02"
+  },
+  "arj-barker-the-eleventh-hour-micf-2027": {
+    "en": "After more than twenty-five years touring Australia, Arj Barker is back on the road as an Australian citizen. He brings the paperwork and a new comedy hour to his eleventh national tour.",
+    "zh": "阿吉·巴克在澳大利亚巡演了二十五年有余，如今终于拿到了公民身份证明。他带着这份文件和一小时新段子，开启第十一次全国巡演。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/arj-barker-the-eleventh-hour/",
+    "checkedAt": "2027-01-02"
+  },
+  "brent-would-s-got-wood-micf-2027": {
+    "en": "Brent works a market stall in Basildon and dreams of pop stardom. This one-person comedy follows his adventures in dating and his self-appointed mission to bring more sensuality to the world.",
+    "zh": "布伦特在巴西尔登摆摊，心里却装着流行歌星梦。这出独角喜剧跟着他四处约会，看他如何完成自己定下的浪漫使命。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/brent-would-s-got-wood/",
+    "checkedAt": "2027-01-02"
+  },
+  "australia-s-funniest-lawyers-micf-2027": {
+    "en": "Practising lawyers and comedians with law degrees swap the courtroom for a comedy bill. Each has a story about the Australian legal profession to put before the audience.",
+    "zh": "执业律师和拿着法律学位的喜剧演员走出法庭，同台说起单口。他们各自带来一段澳大利亚法律界的故事，交给观众评判。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/australia-s-funniest-lawyers/",
+    "checkedAt": "2027-01-02"
+  },
+  "mrsnotbottom-vs-the-zombie-boogers-the-science-of-snot-micf-2027": {
+    "en": "Mr Snotbottom leads a miniature expedition through the nose. Children take part in messy experiments to discover what mucus does and why we sneeze.",
+    "zh": "鼻涕先生带小朋友缩小身体，钻进鼻腔去探险。大家一边和鼻涕怪交手，一边做有点恶心的实验，弄懂黏液的作用和打喷嚏的原因。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/mrsnotbottom-vs-the-zombie-boogers-the-science-of-snot/",
+    "checkedAt": "2027-01-02"
+  },
+  "queerly-beloved-micf-2027": {
+    "en": "Queerly Beloved returns for a seventh year with a different bill at each performance. Queer comedians from across the festival come together in the same room.",
+    "zh": "这场酷儿喜剧拼盘迎来第七年。散布在喜剧节各个舞台的酷儿演员齐聚一室，每一场都换一套阵容。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/queerly-beloved/",
+    "checkedAt": "2027-01-02"
+  },
+  "well-well-well-the-book-tour-micf-2027": {
+    "en": "Judith Lucy brings her book about the search for wellness to the stage. Readings and true stories revisit psychics, a trip to the Amazon and a meditation session with a horse.",
+    "zh": "朱迪思·露西把自己四处寻求身心健康的经历写成书，又搬上舞台。她穿插朗读与亲身故事，讲到拜访通灵师、远赴亚马孙雨林，还和一匹马一起冥想。",
+    "sourceUrl": "https://www.comedyfestival.com.au/browse-shows/well-well-well-the-book-tour/",
+    "checkedAt": "2027-01-02"
+  }
+});
+
+Object.assign(EN_SHOWS, {
+  "zenith-hadestown-teen-2027": {
+    "desc": "North Shore Theatre Company’s young cast takes Orpheus into the underworld in search of Eurydice. Their story intertwines with that of Hades and Persephone in this folk and jazz musical.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · North Shore Theatre Company",
+    "schedule": "See individual starts below."
+  },
+  "zenith-we-will-rock-you-2027": {
+    "desc": "Galileo and Scaramouche join a band of rebels in a future that has banished live music. Stage Artz Theatre Company sends them in search of rock with a score of Queen songs.",
+    "priceText": "Check with the company",
+    "duration": "Check with the company",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Stage Artz Theatre Company",
+    "schedule": "See individual starts below."
+  },
+  "smithauditorium-gondoliers-2027": {
+    "desc": "Two newly married Venetian gondoliers discover that one of them may be a long-lost heir to a throne. A full orchestra accompanies the four North Sydney performances.",
+    "priceText": "Check with the company",
+    "duration": "2 hours 50 minutes",
+    "bookingLabel": "Show and booking information",
+    "access": "Contact the theatre in advance for accessible seating.",
+    "imageCredit": "Official artwork · Gilbert & Sullivan Opera Sydney",
+    "schedule": "See individual starts below."
+  }
+});
+Object.assign(SHOW_SYNOPSES, {
+  "zenith-hadestown-teen-2027": {
+    "en": "North Shore Theatre Company’s young cast takes Orpheus into the underworld in search of Eurydice. Their story intertwines with that of Hades and Persephone in this folk and jazz musical.",
+    "zh": "北岸剧团的青年演员以民谣和爵士乐讲述两对恋人的故事。俄耳甫斯走入冥界寻找欧律狄刻，旅途中遇上冥王与珀耳塞福涅。",
+    "sourceUrl": "https://www.zeniththeatre.com.au/Whats-on/Events/NSTC-Hadestown-Teen",
+    "checkedAt": "2027-01-02"
+  },
+  "zenith-we-will-rock-you-2027": {
+    "en": "Galileo and Scaramouche join a band of rebels in a future that has banished live music. Stage Artz Theatre Company sends them in search of rock with a score of Queen songs.",
+    "zh": "在一个禁止现场音乐的未来世界，伽利略和斯卡拉穆什加入反叛者的行列，寻找失落的摇滚乐。Stage Artz 剧团用皇后乐队的歌曲讲述这场冒险。",
+    "sourceUrl": "https://www.zeniththeatre.com.au/Whats-on/Events/WWRY-Stage-Artz",
+    "checkedAt": "2027-01-02"
+  },
+  "smithauditorium-gondoliers-2027": {
+    "en": "Two newly married Venetian gondoliers discover that one of them may be a long-lost heir to a throne. A full orchestra accompanies the four North Sydney performances.",
+    "zh": "威尼斯两位刚新婚的船夫得知，其中一人可能是失散多年的王位继承人。北悉尼的四场演出由完整管弦乐团伴奏。",
+    "sourceUrl": "https://www.gsosydney.com.au/current-show.html",
+    "checkedAt": "2027-01-02"
   }
 });
